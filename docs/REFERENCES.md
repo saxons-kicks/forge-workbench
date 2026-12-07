@@ -69,6 +69,109 @@ Areas: `ai-automation`
 | [upstash/context7](https://github.com/upstash/context7) | repository | ai-automation | - | 2026-11-28 ([MIT \(MCP package\)](https://github.com/upstash/context7/blob/master/packages/mcp/LICENSE)) |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | repository | ai-automation, qa-testing | - | 2026-12-04 |
 | [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) | repository | qa-testing, ai-automation, frontend | - | 2026-11-29 ([MIT \(Midscene 1.18.3 repository code\)](https://github.com/web-infra-dev/midscene/blob/v1.18.3/LICENSE)) |
+| Cited by RAG_Techniques: [D-Star-AI/dsRAG](https://github.com/D-Star-AI/dsRAG) | repository | ai-automation | - | 2026-12-07 |
+| Cited by RAG_Techniques: [NirDiamant/Agent_Memory_Techniques](https://github.com/NirDiamant/Agent_Memory_Techniques) | repository | ai-automation | - | 2026-12-07 |
+| Cited by RAG_Techniques: [NirDiamant/Controllable-RAG-Agent](https://github.com/NirDiamant/Controllable-RAG-Agent) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by RAG_Techniques: [NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by RAG_Techniques: [NirDiamant/Prompt_Engineering](https://github.com/NirDiamant/Prompt_Engineering) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by ai-agents-for-beginners: [microsoft/edgeai-for-beginners](https://github.com/microsoft/edgeai-for-beginners) | course | ai-automation | - | 2026-12-07 |
+| Cited by ai-agents-for-beginners: [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | repository | ai-automation | - | 2026-12-07 |
+| Cited by ai-agents-for-beginners: [microsoft/Generative-AI-for-beginners-dotnet](https://github.com/microsoft/Generative-AI-for-beginners-dotnet) | repository | ai-automation | - | 2026-12-07 |
+| Cited by ai-agents-for-beginners: [microsoft/generative-ai-with-javascript](https://github.com/microsoft/generative-ai-with-javascript) | repository | ai-automation | - | 2026-12-07 |
+| Cited by ai-agents-for-beginners: [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) | course | ai-automation, backend | - | 2026-12-07 |
+| Cited by awesome-claude-code: [earendil-works/pi](https://github.com/earendil-works/pi) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code: [openai/codex](https://github.com/openai/codex) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [automazeio/ccpm](https://github.com/automazeio/ccpm) | repository | ai-automation, product-management | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | repository | ai-automation, product-management | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [conorluddy/ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) | repository | ai-automation, backend, mobile-app | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [disler/claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | repository | ai-automation, desktop | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [kbwo/ccmanager](https://github.com/kbwo/ccmanager) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | repository | ai-automation, marketing | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [PeonPing/peon-ping](https://github.com/PeonPing/peon-ping) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge) | repository | ai-automation, desktop | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | list | ai-automation, marketing | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | list | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | repository | ai-automation, frontend | licensing-check | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [stellarlinkco/myclaude](https://github.com/stellarlinkco/myclaude) | repository | ai-automation | licensing-check | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [The-Vibe-Company/companion](https://github.com/The-Vibe-Company/companion) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit (+1): [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit (+1): [garrytan/gstack](https://github.com/garrytan/gstack) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit (+1): [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit (+1): [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit (+2): [wshobson/agents](https://github.com/wshobson/agents) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-mcp-servers: [ezyang/codemcp](https://github.com/ezyang/codemcp) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-mcp-servers: [TencentCloudBase/CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) | repository | backend, ai-automation, cloud-infrastructure | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-reverse-engineering (morluto): [alextnetto/res](https://github.com/alextnetto/res) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, claude-code-best-practice: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, claude-code-best-practice: [anthropics/claude-code](https://github.com/anthropics/claude-code) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, claude-code-best-practice: [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, claude-code-best-practice (+1): [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, vinta/awesome-python: [getsentry/skills](https://github.com/getsentry/skills) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by awesome-claude-code, vinta/awesome-python: [trailofbits/skills](https://github.com/trailofbits/skills) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [adithya-s-k/manim_skill](https://github.com/adithya-s-k/manim_skill) | repository | ai-automation, content-creation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) | repository | ai-automation, content-creation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) | repository | ai-automation, content-creation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [diffusionstudio/lottie](https://github.com/diffusionstudio/lottie) | repository | ai-automation, content-creation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [echris6/motion-video-kit](https://github.com/echris6/motion-video-kit) | repository | ai-automation, content-creation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [gnipbao/story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video) | repository | ai-automation, content-creation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [howseen-ai/claude-motion-design](https://github.com/howseen-ai/claude-motion-design) | repository | ai-automation, qa-testing | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | repository | ai-automation, content-creation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [moguzbulbul/blueprint-animation](https://github.com/moguzbulbul/blueprint-animation) | repository | ai-automation, content-creation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [pireel/pireel](https://github.com/pireel/pireel) | repository | ai-automation | licensing-check | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills: [ythx-101/live-panel-skill](https://github.com/ythx-101/live-panel-skill) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code-toolkit: [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | list | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code-toolkit: [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | list | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code-toolkit: [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code-toolkit: [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | repository | ai-automation, api-integration | - | 2026-12-07 |
+| Cited by awesome-claude-code-toolkit, claude-code-best-practice: [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | list | ai-automation | - | 2026-12-07 |
+| Cited by awesome-llm-apps: [accomplish-ai/coworker](https://github.com/accomplish-ai/coworker) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-mcp-servers: [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | repository | ai-automation, desktop | - | 2026-12-07 |
+| Cited by awesome-mcp-servers: [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-mcp-servers: [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | repository | backend, frontend, ai-automation | - | 2026-12-07 |
+| Cited by awesome-mcp-servers: [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-mcp-servers: [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-mcp-servers, awesome-claude-code-toolkit: [sipyourdrink-ltd/bernstein](https://github.com/sipyourdrink-ltd/bernstein) | repository | ai-automation | - | 2026-12-07 |
+| Cited by awesome-quant: [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | repository | quant-finance, ai-automation, data-analytics | licensing-check, financial-risk | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything, awesome-reverse-engineering (morluto): [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) | repository | reverse-engineering, ai-automation, backend | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything, awesome-reverse-engineering (morluto) (+1): [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp) | repository | reverse-engineering, ai-automation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything, rea-gems: [Fanqi89/dsh-rea](https://github.com/Fanqi89/dsh-rea) | repository | reverse-engineering, ai-automation, backend | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything, zhuyansen/awesome-claude-video-skills: [JimLiu/baocut](https://github.com/JimLiu/baocut) | repository | reverse-engineering, ai-automation, desktop | - | 2026-12-07 |
+| Cited by awesome-reverse-engineered: [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | repository | reverse-engineering, ai-automation | tos-check | 2026-12-07 |
+| Cited by awesome-reverse-engineered, awesome-claude-code (+1): [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | repository | ai-automation | tos-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted: [ollama/ollama](https://github.com/ollama/ollama) | repository | cloud-infrastructure, ai-automation, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [activepieces/activepieces](https://github.com/activepieces/activepieces) | repository | cloud-infrastructure, ai-automation, operations | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [apioo/fusio](https://github.com/apioo/fusio) | repository | cloud-infrastructure, api-integration, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | repository | cloud-infrastructure, ai-automation, frontend | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | repository | cloud-infrastructure, ai-automation | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, llm-course: [langfuse/langfuse](https://github.com/langfuse/langfuse) | repository | cloud-infrastructure, ai-automation, data-analytics | - | 2026-12-07 |
+| Cited by awesome-webos: [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) | repository | frontend, ai-automation, mobile-app | - | 2026-12-07 |
+| Cited by build-your-own-x: [DoctorWkt/acwj](https://github.com/DoctorWkt/acwj) | repository | ai-automation | licensing-check | 2026-12-07 |
+| Cited by build-your-own-x: [langchain-ai/rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch) | repository | ai-automation | - | 2026-12-07 |
+| Cited by build-your-own-x: [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by build-your-own-x, practical-tutorials/project-based-learning: [ssloy/tinyrenderer](https://github.com/ssloy/tinyrenderer) | course | ai-automation, fullstack | - | 2026-12-07 |
+| Cited by build-your-own-x, practical-tutorials/project-based-learning (+1): [cfenollosa/os-tutorial](https://github.com/cfenollosa/os-tutorial) | repository | ai-automation, fullstack | authorized-only | 2026-12-07 |
+| Cited by claude-code-best-practice, trimstray/the-book-of-secret-knowledge (+1): [tmux/tmux](https://github.com/tmux/tmux) | repository | ai-automation, security | authorized-only | 2026-12-07 |
+| Cited by llm-course: [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by llm-course: [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) | repository | ai-automation, devops | - | 2026-12-07 |
+| Cited by llm-course: [oobabooga/textgen](https://github.com/oobabooga/textgen) | repository | ai-automation | licensing-check | 2026-12-07 |
+| Cited by llm-course: [verl-project/verl](https://github.com/verl-project/verl) | repository | ai-automation | - | 2026-12-07 |
+| Cited by llm-course, awesome-freellm-apis: [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | repository | ai-automation | experimental, tos-check | 2026-12-07 |
+| Cited by llm-course, vinta/awesome-python: [vllm-project/vllm](https://github.com/vllm-project/vllm) | repository | ai-automation | - | 2026-12-07 |
+| Cited by zhuyansen/awesome-claude-video-skills: [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | repository | content-creation, ai-automation | - | 2026-12-07 |
+| Cited by zhuyansen/awesome-claude-video-skills: [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | repository | content-creation, ai-automation | - | 2026-12-07 |
+| Cited by zhuyansen/awesome-claude-video-skills: [FireRedTeam/FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) | repository | content-creation, ai-automation | - | 2026-12-07 |
+| Cited by zhuyansen/awesome-claude-video-skills: [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | repository | content-creation, ai-automation | - | 2026-12-07 |
+| Cited by zhuyansen/awesome-claude-video-skills: [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | repository | content-creation, ai-automation | - | 2026-12-07 |
 | Code understanding: [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | list | ai-automation | - | - |
 | Code understanding: [craft-anything](https://github.com/storytold/craft-anything) | repository | ai-automation | - | 2026-11-29 ([MIT OR Apache-2.0, with both license texts shipped in the repository.](https://github.com/storytold/craft-anything/blob/14c502c55751b04a7ed15833cbd2cfe8296f60f0/Cargo.toml)) |
 | Code understanding: [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | repository | ai-automation | - | 2026-11-29 ([MIT.](https://github.com/Egonex-AI/Understand-Anything/blob/b232f356446295e4eaa05b9b285e08ce5cd5e8a0/LICENSE)) |
@@ -159,6 +262,12 @@ Areas: `security`, `qa-testing`
 | Audits and pentest automation: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | repository | security, qa-testing | - | - |
 | Audits and pentest automation: [guardian-cli](https://github.com/zakirkun/guardian-cli) | repository | security, qa-testing | authorized-only | - |
 | Audits and pentest automation: [Shannon](https://github.com/KeygraphHQ/shannon) | repository | security, qa-testing | authorized-only | - |
+| Cited by ai-agents-for-beginners: [microsoft/Security-101](https://github.com/microsoft/Security-101) | repository | ai-automation, security | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [e-m-b-a/emba](https://github.com/e-m-b-a/emba) | repository | reverse-engineering, security | licensing-check | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge: [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | list | security, mobile-app | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge: [junegunn/fzf](https://github.com/junegunn/fzf) | repository | security, devops | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge: [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | list | security, fullstack | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python: [laixintao/iredis](https://github.com/laixintao/iredis) | repository | security, devops | authorized-only | 2026-12-07 |
 | Learning path: [The-BlackHAT-roadmap](https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap) | list | security, qa-testing | - | - |
 
 ## Reverse engineering with agents
@@ -167,6 +276,49 @@ Areas: `reverse-engineering`, `decompilation`
 
 | Reference | Kind | Areas | Risk | Reviewed |
 |---|---|---|---|---|
+| Cited by awesome-reverse-engineer-anything: [storytold/artcraft](https://github.com/storytold/artcraft) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything: [storytold/cadcraft](https://github.com/storytold/cadcraft) | repository | reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything: [storytold/figcraft](https://github.com/storytold/figcraft) | repository | reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything: [storytold/gridcraft](https://github.com/storytold/gridcraft) | repository | reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything: [storytold/vectorcraft](https://github.com/storytold/vectorcraft) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything: [storytold/wordcraft](https://github.com/storytold/wordcraft) | repository | reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything, Awesome-REA: [songshikang0111/awesome-REA-cases](https://github.com/songshikang0111/awesome-REA-cases) | list | reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineered: [commaai/openpilot](https://github.com/commaai/openpilot) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineered: [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | repository | reverse-engineering, decompilation | licensing-check, tos-check | 2026-12-07 |
+| Cited by awesome-reverse-engineered: [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | repository | reverse-engineering, decompilation | licensing-check, tos-check | 2026-12-07 |
+| Cited by awesome-reverse-engineered: [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | repository | reverse-engineering, decompilation | tos-check | 2026-12-07 |
+| Cited by awesome-reverse-engineered, awesome-selfhosted/awesome-selfhosted: [arendst/Tasmota](https://github.com/arendst/Tasmota) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineered, awesome-selfhosted/awesome-selfhosted: [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineered, awesome-selfhosted/awesome-selfhosted (+1): [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | repository | devops, reverse-engineering | licensing-check, authorized-only | 2026-12-07 |
+| Cited by awesome-reverse-engineered, claude-code-best-practice: [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | repository | reverse-engineering, decompilation | tos-check, licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto): [winsiderss/systeminformer](https://github.com/winsiderss/systeminformer) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto): [Z3Prover/z3](https://github.com/Z3Prover/z3) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [4sval/FModel](https://github.com/4sval/FModel) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [AssetRipper/AssetRipper](https://github.com/AssetRipper/AssetRipper) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [bytecodealliance/wasm-tools](https://github.com/bytecodealliance/wasm-tools) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [capstone-engine/capstone](https://github.com/capstone-engine/capstone) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [fkie-cad/FACT_core](https://github.com/fkie-cad/FACT_core) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [GDRETools/gdsdecomp](https://github.com/GDRETools/gdsdecomp) | repository | reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [GlasgowEmbedded/glasgow](https://github.com/GlasgowEmbedded/glasgow) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [google/bindiff](https://github.com/google/bindiff) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [greatscottgadgets/packetry](https://github.com/greatscottgadgets/packetry) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [joxeankoret/diaphora](https://github.com/joxeankoret/diaphora) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [LongSoft/UEFITool](https://github.com/LongSoft/UEFITool) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [pr0v3rbs/FirmAE](https://github.com/pr0v3rbs/FirmAE) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [qilingframework/qiling](https://github.com/qilingframework/qiling) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [redballoonsecurity/ofrak](https://github.com/redballoonsecurity/ofrak) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [revng/revng](https://github.com/revng/revng) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [rizinorg/rizin](https://github.com/rizinorg/rizin) | repository | reverse-engineering | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [rr-debugger/rr](https://github.com/rr-debugger/rr) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [WebAssembly/wabt](https://github.com/WebAssembly/wabt) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA (+2): [unicorn-engine/unicorn](https://github.com/unicorn-engine/unicorn) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), awesome-reversing (+1): [BinaryAnalysisPlatform/bap](https://github.com/BinaryAnalysisPlatform/bap) | repository | reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), trimstray/the-book-of-secret-knowledge: [hasherezade/pe-sieve](https://github.com/hasherezade/pe-sieve) | repository | reverse-engineering, decompilation | authorized-only | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), trimstray/the-book-of-secret-knowledge: [pwndbg/pwndbg](https://github.com/pwndbg/pwndbg) | repository | backend, reverse-engineering | authorized-only | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), trimstray/the-book-of-secret-knowledge: [strace/strace](https://github.com/strace/strace) | repository | reverse-engineering, decompilation | authorized-only | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), trimstray/the-book-of-secret-knowledge: [VirusTotal/yara](https://github.com/VirusTotal/yara) | repository | reverse-engineering, decompilation | authorized-only | 2026-12-07 |
+| Cited by awesome-reversing, reverse-engineering (wtsxDev): [Rurik/Noriben](https://github.com/Rurik/Noriben) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reversing, reverse-engineering (wtsxDev): [vivisect/vivisect](https://github.com/vivisect/vivisect) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
 | Example rebuilds: [dx-ball](https://github.com/N0zoM1z0/dx-ball) | repository | reverse-engineering, decompilation | - | - |
 | Example rebuilds: [rec-rs](https://github.com/michaelshimeles/rec-rs) | repository | reverse-engineering, decompilation | - | - |
 | Game modding: [decomp.wtf](https://github.com/i12bp8/decomp.wtf) | repository | reverse-engineering, decompilation | - | - |
@@ -269,6 +421,13 @@ Areas: `content-creation`, `marketing`
 | Audio and speech: [suno-ai/bark](https://github.com/suno-ai/bark) | repository | content-creation | - | 2026-11-29 ([MIT \(code and released Bark model weights\)](https://huggingface.co/suno/bark)) |
 | Audio and speech: [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) | repository | content-creation | - | 2026-11-28 ([MIT \(repository code\)](https://github.com/SYSTRAN/faster-whisper/blob/v1.2.1/LICENSE)) |
 | Audio and speech: [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js) | repository | content-creation | - | 2026-11-29 ([MIT \(Tone.js 15.1.22 repository code\).](https://github.com/Tonejs/Tone.js/blob/15.1.22/LICENSE.md)) |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | repository | marketing, ai-automation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | repository | marketing, ai-automation, content-creation | - | 2026-12-07 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | repository | marketing, ai-automation, ecommerce | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [matomo-org/matomo](https://github.com/matomo-org/matomo) | repository | cloud-infrastructure, data-analytics, marketing | licensing-check | 2026-12-07 |
+| Cited by joeseesun/opus-video-prompts: [riba2534/claude-opus-5-5-demo](https://github.com/riba2534/claude-opus-5-5-demo) | repository | content-creation, ai-automation | - | 2026-12-07 |
+| Cited by joeseesun/opus-video-prompts, zhuyansen/awesome-claude-video-skills: [JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo) | repository | content-creation, ai-automation | - | 2026-12-07 |
+| Cited by joeseesun/opus-video-prompts, zhuyansen/awesome-claude-video-skills: [opusvideo/awesome-claude-video](https://github.com/opusvideo/awesome-claude-video) | list | content-creation, ai-automation | - | 2026-12-07 |
 | Downloads/media: [OpenSelena/libreget](https://github.com/OpenSelena/libreget) | repository | content-creation | tos-check, licensing-check | - |
 | Media and file utilities: [AnyConv](https://anyconv.com/) | site | content-creation | - | - |
 | Media and file utilities: [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) | repository | content-creation | - | 2026-11-29 ([MIT.](https://github.com/chidiwilliams/buzz/blob/v1.4.5/LICENSE)) |
@@ -396,6 +555,11 @@ Areas: `quant-finance`
 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | repository | quant-finance, ai-automation | financial-risk | 2026-12-04 |
 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | repository | quant-finance | financial-risk | 2026-11-29 ([Apache-2.0.](https://github.com/TauricResearch/TradingAgents/blob/v0.7.0/LICENSE)) |
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | repository | quant-finance | financial-risk | 2026-11-29 ([MIT.](https://github.com/HKUDS/Vibe-Trading/blob/main/LICENSE)) |
+| Cited by awesome-quant: [microsoft/qlib](https://github.com/microsoft/qlib) | repository | backend, quant-finance | financial-risk | 2026-12-07 |
+| Cited by awesome-quant: [vnpy/vnpy](https://github.com/vnpy/vnpy) | repository | backend, quant-finance | financial-risk | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-quant: [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) | repository | cloud-infrastructure, quant-finance, backend | licensing-check, financial-risk | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-quant: [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) | repository | cloud-infrastructure, backend, frontend | licensing-check, financial-risk | 2026-12-07 |
+| Cited by vinta/awesome-python, awesome-quant: [akfamily/akshare](https://github.com/akfamily/akshare) | repository | quant-finance, backend | financial-risk | 2026-12-07 |
 
 ## QA (Portuguese-language)
 
@@ -410,6 +574,8 @@ Areas: `qa-testing`
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | repository | qa-testing, ai-automation | - | 2026-11-28 ([Apache-2.0](https://github.com/microsoft/playwright-mcp/blob/main/LICENSE)) |
 | [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) | repository | qa-testing, mobile-app | - | 2026-11-29 ([Apache-2.0 \(Mobile MCP 1.0.20 repository code\)](https://github.com/mobile-next/mobile-mcp/blob/1.0.20/LICENSE)) |
 | [QAInsights/k6-mcp-server](https://github.com/QAInsights/k6-mcp-server) | repository | qa-testing | - | 2026-11-29 ([MIT \(QAInsights MCP server code\)](https://github.com/QAInsights/k6-mcp-server/blob/883c1157ed7318afe5702546bf12b5688ab83d18/LICENSE)) |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) | repository | qa-testing, ai-automation | - | 2026-12-07 |
+| Cited by awesome-mcp-servers, vinta/awesome-python: [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | repository | ai-automation, qa-testing, backend | - | 2026-12-07 |
 | QA tools: [4Devs test data](https://www.4devs.com.br/) | site | qa-testing | - | - |
 | QA tools: [AChecker](https://achecker.achecks.ca/checker/index.php) | site | qa-testing | - | 2026-11-29 ([GNU GPL version 2 for the original AChecker source.](https://github.com/inclusive-design/AChecker/blob/main/LICENSE)) |
 | QA tools: [Android core app quality](https://developer.android.com/docs/quality-guidelines/core-app-quality) | site | qa-testing | - | 2026-11-29 ([The Android Developers site licenses documentation under Apache-2.0 unless otherwise noted, with documented exceptions for designated content.](https://developer.android.com/license)) |
@@ -530,6 +696,29 @@ Areas: `desktop`, `mobile-app`
 | Android/TV: [FreeMyTvWebOS](https://github.com/danielthejoker18/FreeMyTvWebOS) | repository | desktop, mobile-app | - | - |
 | Android/TV: [ImageToolbox](https://github.com/T8RIN/ImageToolbox) | repository | desktop, mobile-app | - | 2026-11-29 ([Apache-2.0.](https://github.com/T8RIN/ImageToolbox/blob/4.2.0/LICENSE)) |
 | Browser: [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) | list | desktop, mobile-app, browser-extension | - | - |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [Shpigford/chops](https://github.com/Shpigford/chops) | repository | desktop, ai-automation | - | 2026-12-07 |
+| Cited by awesome-mcp-servers, awesome-oss-alternatives: [nhost/nhost](https://github.com/nhost/nhost) | repository | ai-automation, backend, mobile-app | - | 2026-12-07 |
+| Cited by awesome-oss-alternatives: [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | repository | product-management, mobile-app, cloud-infrastructure | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [androguard/androguard](https://github.com/androguard/androguard) | repository | mobile-app, reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [blacktop/ipsw](https://github.com/blacktop/ipsw) | repository | reverse-engineering, backend, mobile-app | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [fkie-cad/friTap](https://github.com/fkie-cad/friTap) | repository | mobile-app, reverse-engineering | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | repository | reverse-engineering, mobile-app | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [nowsecure/r2frida](https://github.com/nowsecure/r2frida) | repository | mobile-app, reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [worawit/blutter](https://github.com/worawit/blutter) | repository | mobile-app, reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reversing, reverse-engineering (wtsxDev): [jtsylve/LiME](https://github.com/jtsylve/LiME) | repository | reverse-engineering, mobile-app | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [appwrite/appwrite](https://github.com/appwrite/appwrite) | repository | mobile-app, cloud-infrastructure, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [laurent22/joplin](https://github.com/laurent22/joplin) | repository | cloud-infrastructure, desktop, mobile-app | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [tinode/chat](https://github.com/tinode/chat) | repository | cloud-infrastructure, backend, mobile-app | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [zulip/zulip](https://github.com/zulip/zulip) | repository | cloud-infrastructure, backend, desktop | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-webos: [xbmc/xbmc](https://github.com/xbmc/xbmc) | repository | devops, mobile-app, backend | licensing-check | 2026-12-07 |
+| Cited by awesome-userscripts: [adsbypasser/adsbypasser](https://github.com/adsbypasser/adsbypasser) | repository | desktop, mobile-app | - | 2026-12-07 |
+| Cited by awesome-userscripts: [hoothin/UserScripts](https://github.com/hoothin/UserScripts) | repository | desktop, mobile-app | - | 2026-12-07 |
+| Cited by awesome-userscripts: [immersive-translate/immersive-translate](https://github.com/immersive-translate/immersive-translate) | repository | desktop, mobile-app | - | 2026-12-07 |
+| Cited by awesome-userscripts: [lisonge/vite-plugin-monkey](https://github.com/lisonge/vite-plugin-monkey) | repository | desktop, mobile-app | - | 2026-12-07 |
+| Cited by awesome-userscripts: [pionxzh/chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | repository | desktop, mobile-app | - | 2026-12-07 |
+| Cited by awesome-userscripts: [victornpb/undiscord](https://github.com/victornpb/undiscord) | repository | desktop, mobile-app | - | 2026-12-07 |
+| Cited by awesome-userscripts: [xcanwin/KeepChatGPT](https://github.com/xcanwin/KeepChatGPT) | repository | desktop, mobile-app | licensing-check | 2026-12-07 |
+| Cited by awesome-userscripts: [xxxily/h5player](https://github.com/xxxily/h5player) | repository | desktop, mobile-app | licensing-check | 2026-12-07 |
 | Downloads/media: [omniget](https://github.com/OpenSelena/omniget) | repository | desktop, mobile-app | licensing-check, tos-check | - |
 | Downloads/media: [yoinks](https://github.com/pablostanley/yoinks) | repository | desktop, mobile-app | licensing-check, tos-check | - |
 | General utilities: [0xCodez/DuoDesk](https://github.com/0xCodez/DuoDesk) | repository | desktop | experimental | 2026-11-29 ([GPL-3.0.](https://github.com/0xCodez/DuoDesk/blob/main/LICENSE)) |
@@ -602,6 +791,7 @@ Areas: `game-modding`, `game-port`
 | 3D and game-engine agents: [JannisX11/blockbench](https://github.com/JannisX11/blockbench) | repository | game-modding, ux-design | - | 2026-11-29 ([GPL-3.0.](https://github.com/JannisX11/blockbench/blob/v5.2.3/LICENSE.MD)) |
 | Additional ports/runtimes: [cuesta4/shadPS4](https://github.com/cuesta4/shadPS4) | repository | game-modding, game-port | experimental | - |
 | Additional ports/runtimes: [Supermedo/bloodborne_pc](https://github.com/Supermedo/bloodborne_pc) | repository | game-modding, game-port | experimental | - |
+| Cited by awesome-reverse-engineer-anything: [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) | repository | reverse-engineering, recompilation, game-port | - | 2026-12-07 |
 | Launchers/catalogs (verify content licensing): [Hydra Launcher](https://github.com/hydralauncher/hydra) | repository | game-modding, game-port | licensing-check | - |
 | Launchers/catalogs (verify content licensing): [PS3-Game-Scraper](https://github.com/NookieAI/PS3-Game-Scraper) | repository | game-modding, game-port | licensing-check | - |
 | Mods and community: [Mundo Guitar Hero](https://mundoguitarhero.blogspot.com) | guide | game-modding, game-port | - | - |
@@ -626,6 +816,9 @@ Areas: `reverse-engineering`
 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | list | fullstack, backend, frontend | - | 2026-12-05 |
 | [Reverse Engineering com Opus](https://x.com/0xMovez/status/2109604520770548146) | guide | reverse-engineering | - | - |
 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | repository | data-engineering, backend | - | 2026-12-04 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [discourse/discourse](https://github.com/discourse/discourse) | course | cloud-infrastructure, backend | licensing-check | 2026-12-07 |
+| Cited by build-your-own-x: [pomber/didact](https://github.com/pomber/didact) | guide | ai-automation, frontend | - | 2026-12-07 |
+| Cited by llm-course: [milanm/DevOps-Roadmap](https://github.com/milanm/DevOps-Roadmap) | guide | ai-automation, devops, api-integration | - | 2026-12-07 |
 
 ## Other projects
 
@@ -650,6 +843,112 @@ Areas: `operations`
 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | list | operations, backend, frontend | - | 2026-12-05 |
 | [stanlll-cloud/edu-verify-workbench](https://github.com/stanlll-cloud/edu-verify-workbench) | tool | ai-automation | tos-check, experimental | 2026-11-23 |
 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | list | backend, data-engineering | - | 2026-12-05 |
+| Cited by awesome-claude-code, awesome-claude-code-toolkit: [coffeefuelbump/csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by awesome-mcp-servers: [convex/convex-backend](https://github.com/convex/convex-backend) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by awesome-oss-alternatives: [grafana/grafana](https://github.com/grafana/grafana) | repository | product-management, data-analytics, cloud-infrastructure | licensing-check | 2026-12-07 |
+| Cited by awesome-oss-alternatives: [netdata/netdata](https://github.com/netdata/netdata) | repository | product-management, devops, cloud-infrastructure | licensing-check | 2026-12-07 |
+| Cited by awesome-oss-alternatives: [supabase/supabase](https://github.com/supabase/supabase) | repository | product-management, backend | - | 2026-12-07 |
+| Cited by awesome-oss-alternatives, vinta/awesome-python: [dagster-io/dagster](https://github.com/dagster-io/dagster) | repository | product-management, backend, data-analytics | - | 2026-12-07 |
+| Cited by awesome-oss-alternatives, vinta/awesome-python: [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | repository | product-management, backend | - | 2026-12-07 |
+| Cited by awesome-quant: [ccxt/ccxt](https://github.com/ccxt/ccxt) | repository | quant-finance, backend | financial-risk | 2026-12-07 |
+| Cited by awesome-quant: [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | repository | quant-finance, backend | licensing-check, financial-risk | 2026-12-07 |
+| Cited by awesome-reverse-engineered, Awesome-REA: [commaai/opendbc](https://github.com/commaai/opendbc) | repository | reverse-engineering, backend | - | 2026-12-07 |
+| Cited by awesome-reverse-engineered, awesome-selfhosted/awesome-selfhosted: [evcc-io/evcc](https://github.com/evcc-io/evcc) | repository | reverse-engineering, backend | - | 2026-12-07 |
+| Cited by awesome-reverse-engineered, awesome-selfhosted/awesome-selfhosted: [searxng/searxng](https://github.com/searxng/searxng) | repository | reverse-engineering, backend | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineered, awesome-selfhosted/awesome-selfhosted: [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) | repository | reverse-engineering, cloud-infrastructure | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineered, vinta/awesome-python: [fortra/impacket](https://github.com/fortra/impacket) | repository | reverse-engineering, backend | - | 2026-12-07 |
+| Cited by awesome-reverse-engineered, vinta/awesome-python: [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | repository | reverse-engineering, backend | tos-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [onekey-sec/unblob](https://github.com/onekey-sec/unblob) | repository | reverse-engineering, backend | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA (+1): [secdev/scapy](https://github.com/secdev/scapy) | repository | reverse-engineering, backend | licensing-check | 2026-12-07 |
+| Cited by awesome-reversing, reverse-engineering (wtsxDev): [erocarrera/pefile](https://github.com/erocarrera/pefile) | repository | reverse-engineering, backend | - | 2026-12-07 |
+| Cited by awesome-reversing, reverse-engineering (wtsxDev): [Neo23x0/yarGen](https://github.com/Neo23x0/yarGen) | repository | reverse-engineering, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted: [caddyserver/caddy](https://github.com/caddyserver/caddy) | repository | cloud-infrastructure, devops | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted: [coder/code-server](https://github.com/coder/code-server) | repository | cloud-infrastructure, devops | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted: [home-assistant/core](https://github.com/home-assistant/core) | repository | cloud-infrastructure, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted: [syncthing/syncthing](https://github.com/syncthing/syncthing) | repository | cloud-infrastructure, devops | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [apache/superset](https://github.com/apache/superset) | repository | cloud-infrastructure, data-analytics | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) | repository | cloud-infrastructure, data-analytics, frontend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [arp242/goatcounter](https://github.com/arp242/goatcounter) | repository | cloud-infrastructure, backend, data-analytics | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [bagisto/bagisto](https://github.com/bagisto/bagisto) | repository | cloud-infrastructure, ecommerce | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [documenso/documenso](https://github.com/documenso/documenso) | repository | backend, cloud-infrastructure, frontend | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [docusealco/docuseal](https://github.com/docusealco/docuseal) | repository | cloud-infrastructure | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | repository | cloud-infrastructure, backend, sales | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [evidence-dev/evidence](https://github.com/evidence-dev/evidence) | repository | data-analytics, cloud-infrastructure, data-engineering | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [firezone/firezone](https://github.com/firezone/firezone) | repository | cloud-infrastructure, devops | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) | repository | api-integration, backend, cloud-infrastructure | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [formbricks/formbricks](https://github.com/formbricks/formbricks) | repository | cloud-infrastructure, frontend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [frappe/erpnext](https://github.com/frappe/erpnext) | repository | cloud-infrastructure, backend, sales | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [getlago/lago](https://github.com/getlago/lago) | repository | cloud-infrastructure, data-analytics | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | repository | cloud-infrastructure, backend, frontend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) | repository | cloud-infrastructure, fullstack | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [kestra-io/kestra](https://github.com/kestra-io/kestra) | repository | cloud-infrastructure, devops | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) | repository | cloud-infrastructure, frontend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [lowdefy/lowdefy](https://github.com/lowdefy/lowdefy) | repository | cloud-infrastructure | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [makeplane/plane](https://github.com/makeplane/plane) | repository | cloud-infrastructure, product-management, backend | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch) | repository | cloud-infrastructure, devops | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [medusajs/medusa](https://github.com/medusajs/medusa) | repository | cloud-infrastructure, ecommerce, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | repository | cloud-infrastructure, devops | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [metabase/metabase](https://github.com/metabase/metabase) | repository | cloud-infrastructure, data-analytics, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [mickael-kerjean/filestash](https://github.com/mickael-kerjean/filestash) | repository | cloud-infrastructure, devops | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [nextcloud/server](https://github.com/nextcloud/server) | repository | cloud-infrastructure | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [novuhq/novu](https://github.com/novuhq/novu) | repository | cloud-infrastructure, backend, frontend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [owncloud/core](https://github.com/owncloud/core) | repository | cloud-infrastructure | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [passbolt/passbolt_api](https://github.com/passbolt/passbolt_api) | repository | cloud-infrastructure, devops | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [pentacent/keila](https://github.com/pentacent/keila) | repository | cloud-infrastructure, devops | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [PostHog/posthog](https://github.com/PostHog/posthog) | repository | cloud-infrastructure, backend, data-analytics | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | repository | cloud-infrastructure, devops | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [saleor/saleor](https://github.com/saleor/saleor) | repository | cloud-infrastructure, backend, ecommerce | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [strapi/strapi](https://github.com/strapi/strapi) | repository | cloud-infrastructure, backend, data-analytics | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [svix/svix-webhooks](https://github.com/svix/svix-webhooks) | repository | cloud-infrastructure, api-integration | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [Sylius/Sylius](https://github.com/Sylius/Sylius) | repository | cloud-infrastructure, ecommerce | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [tolgee/tolgee-platform](https://github.com/tolgee/tolgee-platform) | repository | cloud-infrastructure, frontend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | repository | cloud-infrastructure, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [typesense/typesense](https://github.com/typesense/typesense) | repository | cloud-infrastructure, devops | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-reverse-engineering (morluto): [gchq/CyberChef](https://github.com/gchq/CyberChef) | repository | cloud-infrastructure, data-analytics | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, trimstray/the-book-of-secret-knowledge: [awesomedata/awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) | list | devops, cloud-infrastructure | authorized-only | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, trimstray/the-book-of-secret-knowledge: [Kong/kong](https://github.com/Kong/kong) | repository | devops | authorized-only | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, vinta/awesome-python: [apache/airflow](https://github.com/apache/airflow) | repository | cloud-infrastructure, api-integration, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, vinta/awesome-python: [beetbox/beets](https://github.com/beetbox/beets) | repository | cloud-infrastructure, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, vinta/awesome-python: [odoo/odoo](https://github.com/odoo/odoo) | repository | cloud-infrastructure, backend | - | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, vinta/awesome-python: [thumbor/thumbor](https://github.com/thumbor/thumbor) | repository | cloud-infrastructure, devops | - | 2026-12-07 |
+| Cited by awesome-webos: [JPersson77/LGTVCompanion](https://github.com/JPersson77/LGTVCompanion) | repository | frontend, devops | - | 2026-12-07 |
+| Cited by awesome-webos: [NuvioMedia/NuvioTVSmart](https://github.com/NuvioMedia/NuvioTVSmart) | repository | frontend, devops | licensing-check | 2026-12-07 |
+| Cited by awesome-webos: [plyn-tv/plyn](https://github.com/plyn-tv/plyn) | repository | frontend, devops | licensing-check | 2026-12-07 |
+| Cited by awesome-webos: [RootMyTV/RootMyTV.github.io](https://github.com/RootMyTV/RootMyTV.github.io) | repository | frontend, devops | - | 2026-12-07 |
+| Cited by awesome-webos: [rorygallagher2024/glasshouse](https://github.com/rorygallagher2024/glasshouse) | repository | frontend, data-analytics | - | 2026-12-07 |
+| Cited by build-your-own-x: [kanaka/mal](https://github.com/kanaka/mal) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by build-your-own-x: [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by ebertti/awesome-telegram: [aiogram/aiogram](https://github.com/aiogram/aiogram) | repository | api-integration, backend | - | 2026-12-07 |
+| Cited by ebertti/awesome-telegram: [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | repository | api-integration, backend | licensing-check | 2026-12-07 |
+| Cited by ebertti/awesome-telegram: [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) | repository | api-integration, backend | licensing-check | 2026-12-07 |
+| Cited by ebertti/awesome-telegram: [rubenlagus/TelegramBots](https://github.com/rubenlagus/TelegramBots) | repository | api-integration | - | 2026-12-07 |
+| Cited by ebertti/awesome-telegram: [telegraf/telegraf](https://github.com/telegraf/telegraf) | repository | api-integration | - | 2026-12-07 |
+| Cited by ebertti/awesome-telegram: [teloxide/teloxide](https://github.com/teloxide/teloxide) | repository | api-integration | - | 2026-12-07 |
+| Cited by ebertti/awesome-telegram: [tucnak/telebot](https://github.com/tucnak/telebot) | repository | api-integration | - | 2026-12-07 |
+| Cited by ebertti/awesome-telegram: [yagop/node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) | repository | api-integration, backend | - | 2026-12-07 |
+| Cited by llm-course, vinta/awesome-python: [spotify/annoy](https://github.com/spotify/annoy) | repository | ai-automation, backend | - | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge: [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | repository | security, devops, cloud-infrastructure | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge: [ossu/computer-science](https://github.com/ossu/computer-science) | list | security, backend | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python: [dbcli/litecli](https://github.com/dbcli/litecli) | repository | security, backend | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python: [dbcli/mycli](https://github.com/dbcli/mycli) | repository | security, backend | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python: [dbcli/pgcli](https://github.com/dbcli/pgcli) | repository | security, backend | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python: [dhamaniasad/awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) | list | security, backend | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python: [Gallopsled/pwntools](https://github.com/Gallopsled/pwntools) | repository | security, backend | authorized-only | 2026-12-07 |
+| Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python: [locustio/locust](https://github.com/locustio/locust) | repository | security, backend | authorized-only | 2026-12-07 |
+| Cited by vinta/awesome-python: [astral-sh/uv](https://github.com/astral-sh/uv) | repository | backend | - | 2026-12-07 |
+| Cited by vinta/awesome-python: [fastapi/fastapi](https://github.com/fastapi/fastapi) | repository | backend, api-integration | - | 2026-12-07 |
+| Cited by vinta/awesome-python: [huggingface/transformers](https://github.com/huggingface/transformers) | repository | backend | - | 2026-12-07 |
+| Cited by vinta/awesome-python: [pytorch/pytorch](https://github.com/pytorch/pytorch) | repository | backend | - | 2026-12-07 |
+| Cited by vinta/awesome-python: [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | repository | backend | - | 2026-12-07 |
+| Cited by vinta/awesome-python: [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | repository | backend | - | 2026-12-07 |
+| Cited by vinta/awesome-python, awesome-quant: [dgunning/edgartools](https://github.com/dgunning/edgartools) | repository | backend | financial-risk | 2026-12-07 |
+| Cited by vinta/awesome-python, awesome-quant: [jmcnamara/XlsxWriter](https://github.com/jmcnamara/XlsxWriter) | repository | backend | financial-risk | 2026-12-07 |
+| Cited by vinta/awesome-python, awesome-quant: [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | repository | backend, data-analytics | financial-risk | 2026-12-07 |
+| Cited by vinta/awesome-python, awesome-quant: [pola-rs/polars](https://github.com/pola-rs/polars) | repository | backend | financial-risk | 2026-12-07 |
+| Cited by vinta/awesome-python, awesome-quant: [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | repository | backend | financial-risk | 2026-12-07 |
+| Cited by vinta/awesome-python, awesome-quant: [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) | repository | backend | financial-risk | 2026-12-07 |
+| Cited by vinta/awesome-python, awesome-quant: [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels) | repository | backend | financial-risk | 2026-12-07 |
+| Cited by vinta/awesome-python, awesome-quant: [sympy/sympy](https://github.com/sympy/sympy) | repository | backend | financial-risk | 2026-12-07 |
 | General utilities: [Cambridge Dictionary](https://dictionary.cambridge.org/) | site | content-creation | - | - |
 | General utilities: [Escola Virtual Gov](https://www.escolavirtual.gov.br/) | site | content-creation | - | - |
 | General utilities: [Gerador de chassi](https://geradornv.com.br/gerador-chassi/) | site | qa-testing | - | - |
@@ -678,6 +977,11 @@ Areas: `reverse-engineering`, `decompilation`
 | [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) | repository | reverse-engineering, decompilation | authorized-only | 2026-11-23 |
 | [rison1337/x64dbgMCP](https://github.com/rison1337/x64dbgMCP) | repository | reverse-engineering, security | authorized-only | 2026-11-23 |
 | [x64dbg](https://github.com/x64dbg/x64dbg) | tool | reverse-engineering, decompilation | - | - |
+| Cited by awesome-reverse-engineer-anything, Awesome-REA: [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games) | list | reverse-engineering, decompilation, recompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineer-anything, Awesome-REA: [yibie/awesome-rea](https://github.com/yibie/awesome-rea) | list | decompilation, recompilation, reverse-engineering | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [Col-E/Recaf](https://github.com/Col-E/Recaf) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [P1sec/hermes-dec](https://github.com/P1sec/hermes-dec) | repository | reverse-engineering, decompilation, frontend | licensing-check | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [SamboyCoding/Cpp2IL](https://github.com/SamboyCoding/Cpp2IL) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
 | Identify: [capa](https://github.com/mandiant/capa) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([Apache-2.0.](https://github.com/mandiant/capa/blob/v10.0.0/LICENSE.txt)) |
 | Identify: [Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([MIT for the application repository.](https://github.com/horsicq/Detect-It-Easy/blob/master/LICENSE)) |
 | Identify: [LIEF](https://github.com/lief-project/LIEF) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([Apache-2.0 for the open-source LIEF project.](https://github.com/lief-project/LIEF/blob/main/LICENSE)) |
@@ -756,6 +1060,7 @@ Areas: `game-port`
 | Additional ports/runtimes: [Frizti/Fritchii](https://github.com/Frizti/Fritchii) | repository | game-port | licensing-check, experimental | - |
 | Additional ports/runtimes: [imnotsharingmyname/pcportastrobot](https://github.com/imnotsharingmyname/pcportastrobot) | repository | game-port | licensing-check, experimental | - |
 | Additional ports/runtimes: [Senaxx/KytyPS5](https://github.com/Senaxx/KytyPS5) | repository | game-port, reverse-engineering | experimental, licensing-check | 2026-12-02 |
+| Cited by Awesome-REA: [baldurk/renderdoc](https://github.com/baldurk/renderdoc) | repository | reverse-engineering, game-port | - | 2026-12-07 |
 | Console homebrew: [Can I Root My TV?](https://cani.rootmy.tv/) | site | game-modding, game-port | authorized-only | - |
 | Console homebrew: [evoX Pegasus Store](https://nexgen999.github.io/evoX-CoreOS-WebUI/pegasus-store_en.html) | site | game-modding, game-port | experimental | - |
 | Console homebrew: [Prospero Patches](https://prosperopatches.com/) | site | game-modding, game-port | licensing-check | - |
@@ -823,6 +1128,7 @@ Areas: `content-creation`, `frontend`, `ux-design`
 | [juliangarnier/anime](https://github.com/juliangarnier/anime) | repository | frontend, ux-design | - | 2026-11-29 ([MIT \(Anime.js 4.5.0 library code\).](https://github.com/juliangarnier/anime/blob/v4.5.0/LICENSE.md)) |
 | [lume/lume](https://github.com/lume/lume) | repository | frontend | - | 2026-11-29 ([MIT.](https://github.com/lume/lume/blob/v0.3.0-alpha.44/LICENSE)) |
 | [motiondivision/motion](https://github.com/motiondivision/motion) | repository | frontend, ux-design | - | 2026-11-29 ([MIT \(Motion 14.14.0 library code\).](https://github.com/motiondivision/motion/blob/v14.14.0/LICENSE.md)) |
+| Cited by awesome-selfhosted/awesome-selfhosted, vinta/awesome-python: [wagtail/wagtail](https://github.com/wagtail/wagtail) | repository | cloud-infrastructure, backend, ux-design | - | 2026-12-07 |
 | Clean-room examples: [Dolly \(screen recorder rebuilt from a spec\)](https://github.com/percyitchy/dolly) | repository | content-creation, desktop | - | 2026-11-29 ([MIT.](https://github.com/percyitchy/dolly/blob/d839dee984b6fae903976505fbc1f6284b0e3f31/LICENSE)) |
 | Clean-room examples: [FilmCraft](https://github.com/storytold/filmcraft) | repository | content-creation | - | 2026-11-29 ([MIT OR Apache-2.0.](https://github.com/storytold/filmcraft/blob/v0.21.0/Cargo.toml)) |
 | Clean-room examples: [LightCraft](https://github.com/storytold/lightcraft) | repository | content-creation | - | 2026-11-29 ([MIT OR Apache-2.0 for project code.](https://github.com/storytold/lightcraft/blob/2d62488dd26687ed61320e53ebb97332939cdbc3/Cargo.toml)) |
