@@ -89,6 +89,19 @@ def get_parser():
     cc = ca_sub.add_parser('check', help='opt-in network: check GitHub references for archived/stale/missing repos via gh')
     cc.add_argument('--stale-days', type=int, default=365)
     cc.add_argument('--json', action='store_true')
+    cc.add_argument('--markdown', action='store_true',
+                    help='print an issue-ready summary of archived, missing, renamed and unreachable references')
+    ce = ca_sub.add_parser('expand', help='opt-in network: draft decisions for projects cited by list-type '
+                                          'references (review, then apply with curate --decisions)')
+    ce.add_argument('--output', type=Path, required=True, metavar='FILE', help='write the decisions draft here')
+    ce.add_argument('--per-list', type=int, default=8, help='most-starred active projects kept per list (default 8)')
+    ce.add_argument('--min-stars', type=int, default=1000)
+    ce.add_argument('--cross-min-stars', type=int, default=200,
+                    help='minimum stars for projects cited by several lists (default 200)')
+    ce.add_argument('--cross-min-lists', type=int, default=2)
+    ce.add_argument('--max-age-days', type=int, default=540, help='skip projects without a push in this window')
+    ce.add_argument('--source', action='append', default=[], metavar='KEY', help='only these list references')
+    ce.add_argument('--exclude', action='append', default=[], metavar='KEY', help='skip these list references')
     sk = sub.add_parser('skills', help='skill quality lint and provenance-tracked local imports')
     sk_sub = sk.add_subparsers(dest='skills_action', required=True)
     sl = sk_sub.add_parser('lint', help='report vague, oversized and boilerplate skills (warnings)')

@@ -152,7 +152,9 @@ def recommend(project, *, goal='', selected=None, max_auto=4, catalog_items=None
         goal_hits = len(goal_words & title_words)
         reviewed_bonus = 1 if ref.get('reviewed') else 0
         risk_penalty = len(ref.get('risk', []))
-        return (-goal_hits, -overlap, -reviewed_bonus, risk_penalty, ref.get('title', '').lower())
+        # Provenance: being cited by several curated lists breaks ties, never outranks relevance or risk.
+        cited = len(ref.get('cited_by', []))
+        return (-goal_hits, -overlap, -reviewed_bonus, risk_penalty, -cited, ref.get('title', '').lower())
 
     shortlist = []
     for r in sorted(refs, key=_shortlist_key)[:5]:

@@ -4,6 +4,10 @@
 
 Version `0.4.0rc2` replaces the `0.4.0rc1` identifier, which was already used by the earlier `ai-workbench` candidate.
 
+- Catalog growth from curated lists:
+  - `forge-workbench catalog expand --output FILE` (opt-in, through `gh`) drafts `curate --decisions` entries for projects cited by list-type references. Per list it keeps the most-starred active repositories, plus those cited by several lists. Candidates are deduplicated by the URL GitHub resolves to and against the catalog. It writes nothing to the catalog.
+  - References can record `cited_by` (the keys of the catalog lists that cite them). It is validated, carried through `curate --decisions`, backfilled for the 306 list-cited projects, and used as a tie-breaker in reference ordering and the recommend shortlist.
+  - `catalog check --markdown` prints an issue-ready summary. A weekly `Catalog freshness` workflow opens, updates or closes one issue for archived, missing, renamed or unreachable references.
 - Audit hardening (packaging, CI and registry; other audit fixes are listed by their own areas):
   - Security-related fixes in this release cycle cover URL redaction, junction/symlink escape checks, the secret scanner, MCP server robustness and file locking.
   - Release workflow split into a read-only `verify` job (no persisted credentials; Windows and Linux build, tests and package verification) and a `release` job in the `release` environment that checks the tag commit is on `main`, verifies SHA-256 checksums, attests build provenance and uploads the verified wheel, sdist and `SHA256SUMS`. The tag gate moved to `scripts/check_release_tag.py` with unit tests. Third-party actions are pinned to commit SHAs and Dependabot updates them weekly. CI no longer runs twice per push and cancels superseded runs.

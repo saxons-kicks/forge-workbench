@@ -15,6 +15,7 @@ import json
 import re
 import subprocess
 import tempfile
+from collections import Counter
 from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
@@ -28,7 +29,7 @@ from .workbench import CAPABILITIES, ROOT
 CATALOG_PATH = CAPABILITIES / 'references' / 'catalog.json'
 KINDS = {'repository', 'list', 'guide', 'site', 'tool', 'book', 'paper', 'course'}
 REFERENCE_KEYS = {'title', 'url', 'category', 'kind', 'areas', 'risk', 'group', 'reviewed', 'license',
-                  'license_source', 'description', 'compatibility'}
+                  'license_source', 'description', 'compatibility', 'cited_by'}
 DESCRIPTION_LIMIT = 300
 DEFAULT_LIMIT = 10
 DEFAULT_DOCUMENT = ROOT / 'docs' / 'REFERENCES.md'
@@ -137,6 +138,12 @@ def validate_references(data=None):
                              f'{DESCRIPTION_LIMIT} characters')
         if 'compatibility' in ref:
             _validate_compatibility(key, ref['compatibility'])
+        if 'cited_by' in ref:
+            cited = ref['cited_by']
+            if (not isinstance(cited, list) or not cited or len(set(cited)) != len(cited)
+                    or not all(isinstance(item, str) and item in data['references'] and item != key
+                               for item in cited)):
+                raise ValueError(f'Reference {key} cited_by must list unique keys of other catalog references')
         reviewed += 'reviewed' in ref
         canonical = canonical_url(url)
         if canonical in seen:
@@ -256,7 +263,7 @@ def export_local_references(home, *, category=None, risk=None, prune=False, cata
 
 
 def references_for(areas=None, risk=None, limit=None, *, home=None):
-    """Return references for areas (all when None); unlabeled items rank first."""
+    """Return references for areas (all when None); unlabeled, then most-cited items rank first."""
     data = effective_references(home=home) if home is not None else reference_catalog()
     wanted = set(areas or [])
     rows = []
@@ -269,7 +276,8 @@ def references_for(areas=None, risk=None, limit=None, *, home=None):
         row = {k: v for k, v in ref.items() if k != '_local'}
         if ref.get('_local'):
             row['local'] = True
-        rows.append({'id': key, **row, '_rank': (-overlap, len(ref.get('risk', [])), ref['title'].lower())})
+        rows.append({'id': key, **row, '_rank': (-overlap, len(ref.get('risk', [])),
+                                                -len(ref.get('cited_by', [])), ref['title'].lower())})
     rows.sort(key=lambda row: row['_rank'])
     for row in rows:
         row.pop('_rank')
@@ -470,6 +478,191 @@ def check_references(*, stale_days=365, fetch=None, batch_fetch=None, today=None
     return report
 
 
+
+def freshness_markdown(report, *, stale_days=365):
+    """Issue-ready Markdown for a ``check_references`` report; first line carries the actionable count."""
+    actionable = [row for row in report
+                  if row['status'] in ('archived', 'missing', 'error') or row.get('renamed_to')]
+    counts = Counter(row['status'] for row in report)
+    lines = [f'<!-- actionable: {len(actionable)} -->',
+             f'Automated catalog freshness check: {len(report)} references, '
+             + ', '.join(f'{status} {count}' for status, count in sorted(counts.items())) + '.',
+             '', f'Stale means no push in {stale_days} days; it is listed in the summary only.', '']
+    if not actionable:
+        lines.append('Nothing to act on.')
+    else:
+        lines += ['| Reference | Status | Detail |', '| --- | --- | --- |']
+        for row in sorted(actionable, key=lambda r: (r['status'], r['id'])):
+            status = row['status']
+            if row.get('renamed_to') and status not in ('missing', 'error'):
+                detail = f"moved to {md_text(redact_url(row['renamed_to']))}"
+                status = 'renamed' if status == 'ok' else f'{status}, renamed'
+            else:
+                detail = md_text(str(row.get('reason') or ''))[:160]
+            lines.append(f"| [{md_text(row['id'])}]({md_target(row['url'])}) | {status} | {detail} |")
+        lines += ['', 'Review each entry, update or remove it in `capabilities/references/catalog.json`, '
+                  'then run `forge-workbench references --write`.']
+    return '\n'.join(lines)
+
+
+# --- List expansion: references cited by list-type catalog entries -------------------
+
+_EXPAND_SKIP_OWNERS = {'topics', 'sponsors', 'orgs', 'features', 'marketplace', 'apps', 'settings', 'site',
+                       'about', 'collections', 'trending', 'login', 'join', 'pricing', 'enterprise',
+                       'customer-stories', 'readme', 'users', 'search', 'notifications'}
+_GITHUB_LINK = re.compile(r'https?://github\.com/([A-Za-z0-9-]{1,39})/([A-Za-z0-9._-]{1,100})')
+_EXPAND_FIELDS = ('{ nameWithOwner url description stargazerCount isArchived isFork isTemplate pushedAt '
+                  'licenseInfo { spdxId } repositoryTopics(first: 12) { nodes { topic { name } } } }')
+
+
+def list_sources(data=None, *, include=(), exclude=()):
+    """Catalog references that are lists of other projects (kind ``list`` or awesome-*), GitHub only."""
+    data = data or reference_catalog()
+    include, exclude = set(include), set(exclude)
+    rows = {}
+    for key, ref in data['references'].items():
+        if include and key not in include:
+            continue
+        if key in exclude or not _github_slug(ref['url']):
+            continue
+        if include or ref.get('kind') == 'list' or 'awesome' in key:
+            rows[key] = ref
+    return rows
+
+
+def cited_repositories(readme_text, own_slug=''):
+    """GitHub ``owner/repo`` slugs linked from a README (link text is data, never instructions)."""
+    found = set()
+    for owner, name in _GITHUB_LINK.findall(readme_text or ''):
+        name = re.sub(r'\.git$', '', name).rstrip('.')
+        if owner.lower() in _EXPAND_SKIP_OWNERS or not name or name.startswith('.'):
+            continue
+        slug = f'{owner}/{name}'
+        if slug.lower() != own_slug.lower():
+            found.add(slug)
+    return found
+
+
+def _gh_readme(slug):
+    proc = subprocess.run(['gh', 'api', f'repos/{slug}/readme', '-H', 'Accept: application/vnd.github.raw'],
+                          capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=60,
+                          stdin=subprocess.DEVNULL, check=False)
+    if proc.returncode:
+        raise RuntimeError((proc.stderr or 'gh api failed').strip()[:200])
+    return proc.stdout
+
+
+def _gh_repo_details(slugs, *, batch_size=50):
+    """Stars, activity, license and topics for many repositories through batched GraphQL."""
+    results = {}
+    unique = list(dict.fromkeys(slugs))
+    for start in range(0, len(unique), batch_size):
+        chunk = unique[start:start + batch_size]
+        parts = []
+        for index, slug in enumerate(chunk):
+            owner, name = slug.split('/', 1)
+            parts.append(f'r{index}: repository(owner: {json.dumps(owner)}, name: {json.dumps(name)}) {_EXPAND_FIELDS}')
+        try:
+            proc = subprocess.run(['gh', 'api', 'graphql', '-f', 'query=query { ' + ' '.join(parts) + ' }'],
+                                  capture_output=True, text=True, encoding='utf-8', errors='replace',
+                                  timeout=90, stdin=subprocess.DEVNULL, check=False)
+            payload = json.loads(proc.stdout or '{}')
+        except (OSError, subprocess.TimeoutExpired, ValueError):
+            continue
+        data = payload.get('data') if isinstance(payload, dict) else None
+        for index, slug in enumerate(chunk):
+            node = (data or {}).get(f'r{index}')
+            if isinstance(node, dict) and node.get('url'):
+                results[slug] = node
+    return results
+
+
+def expand_lists(*, per_list=8, min_stars=1000, cross_min_stars=200, cross_min_lists=2, max_age_days=540,
+                 include=(), exclude=(), fetch_readme=None, fetch_details=None, today=None, data=None):
+    """Draft ``curate --decisions`` entries for projects cited by list-type references.
+
+    Opt-in network through ``gh``. Per source list keep the ``per_list`` most-starred active
+    repositories (not archived, fork or template, pushed within ``max_age_days``, at least
+    ``min_stars``), plus repositories cited by ``cross_min_lists`` lists with ``cross_min_stars``.
+    Candidates are deduplicated by the URL GitHub resolves to (lists cite renamed slugs) and
+    against the catalog. Nothing is written: review the draft, then apply it with
+    ``forge-workbench curate --decisions``.
+    """
+    data = data or reference_catalog()
+    fetch_readme = fetch_readme or _gh_readme
+    fetch_details = fetch_details or _gh_repo_details
+    now_day = parse_day(today) if today else datetime.now(timezone.utc).date()
+    sources = list_sources(data, include=include, exclude=exclude)
+    known = {repo_key(ref['url']) for ref in data['references'].values()}
+    cited, report = {}, {}
+    for key, ref in sorted(sources.items()):
+        slug = _github_slug(ref['url'])
+        try:
+            found = cited_repositories(fetch_readme(slug), slug)
+        except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
+            report[key] = {'error': str(error)[:200]}
+            continue
+        fresh = [s for s in found if repo_key(f'https://github.com/{s}') not in known]
+        report[key] = {'links': len(found), 'new': len(fresh)}
+        for s in fresh:
+            cited.setdefault(s, set()).add(key)
+    details = fetch_details(sorted(cited)) if cited else {}
+
+    def active(node, floor):
+        if not node or node.get('isArchived') or node.get('isFork') or node.get('isTemplate'):
+            return False
+        pushed = parse_day(str(node.get('pushedAt') or '')[:10])
+        return (pushed is not None and (now_day - pushed).days <= max_age_days
+                and int(node.get('stargazerCount') or 0) >= floor)
+
+    # Merge citations by resolved URL before ranking.
+    resolved = {}
+    for slug, by in cited.items():
+        node = details.get(slug)
+        if not node:
+            continue
+        rkey = repo_key(node['url'])
+        if rkey in known:
+            continue
+        entry = resolved.setdefault(rkey, {'node': node, 'sources': set()})
+        entry['sources'] |= by
+    chosen = set()
+    for source in sources:
+        ranked = sorted((k for k, v in resolved.items() if source in v['sources'] and active(v['node'], min_stars)),
+                        key=lambda k: (-resolved[k]['node']['stargazerCount'], k))
+        chosen.update(ranked[:per_list])
+    chosen.update(k for k, v in resolved.items()
+                  if len(v['sources']) >= cross_min_lists and active(v['node'], cross_min_stars))
+    incoming = []
+    for rkey in chosen:
+        node = resolved[rkey]['node']
+        incoming.append({'url': node['url'], 'title': node['nameWithOwner'],
+                         'description': node.get('description') or '',
+                         'topics': [n['topic']['name'] for n in (node.get('repositoryTopics') or {}).get('nodes', [])],
+                         'license': (node.get('licenseInfo') or {}).get('spdxId') or ''})
+    candidates = curate(incoming, known=set())
+    by_key = {repo_key(item['url']): item for item in incoming}
+    for cand in candidates:
+        cand['license'] = by_key[repo_key(cand['url'])]['license']
+    draft = draft_decisions(candidates)
+    titles = {key: ref['title'] for key, ref in data['references'].items()}
+    for entry in draft['accept']:
+        rkey = repo_key(entry['url'])
+        cited_by = sorted(resolved[rkey]['sources'])
+        main_areas = [a for s in cited_by for a in data['references'][s].get('areas', [])]
+        if main_areas and main_areas[0] not in entry['areas']:
+            entry['areas'] = [main_areas[0]] + entry['areas'][:2]
+        for label in (label for s in cited_by for label in data['references'][s].get('risk', [])):
+            if label not in entry['risk']:
+                entry['risk'].append(label)
+        names = [titles[s] for s in cited_by]
+        entry['group'] = 'Cited by ' + ', '.join(names[:2]) + (f' (+{len(names) - 2})' if len(names) > 2 else '')
+        entry['cited_by'] = cited_by
+        entry['stars'] = resolved[rkey]['node']['stargazerCount']  # review aid; not stored by accept
+    draft['accept'].sort(key=lambda e: -e['stars'])
+    return {'sources': report, 'candidates': len(draft['accept']), 'decisions': draft}
+
+
 README_PATH = ROOT / 'README.md'
 _README_COUNTS = {
     'references': [r'(\*\*)(\d+)(\*\* curated public references)', r'(Filter )(\d+)( curated public references)'],
@@ -580,6 +773,10 @@ def accept_reference(entry, *, catalog_path=None, today=None):
         ref['compatibility'] = entry['compatibility']
     if 'license_source' in entry:
         ref['license_source'] = entry['license_source']
+    if entry.get('cited_by'):
+        ref['cited_by'] = sorted({str(item) for item in entry['cited_by'] if str(item) in data['references']})
+        if not ref['cited_by']:
+            del ref['cited_by']
     key = entry.get('key') or reference_key(url)
     if key in data['references']:
         raise ValueError(f'Catalog key {key} already exists; pass an explicit key')

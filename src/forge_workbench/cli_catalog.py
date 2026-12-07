@@ -164,12 +164,32 @@ def run_catalog(args):
         report = check_references(stale_days=args.stale_days)
         if args.json:
             print(json.dumps(report, indent=2, ensure_ascii=False))
+        elif args.markdown:
+            from .references import freshness_markdown
+            print(freshness_markdown(report, stale_days=args.stale_days))
         else:
             for row in report:
                 if row['status'] != 'ok':
                     extra = row.get('reason') or ('last push ' + str(row.get('pushed_at') or '')[:10])
                     print(f'{row["status"]:<12} {row["url"]} ({extra})')
             print('Summary:', dict(Counter(row['status'] for row in report)))
+        return 0
+    if args.catalog_action == 'expand':
+        from .references import expand_lists
+        for name in ('per_list', 'min_stars', 'cross_min_stars', 'cross_min_lists', 'max_age_days'):
+            if getattr(args, name) < (1 if name in ('per_list', 'cross_min_lists') else 0):
+                raise ValueError(f'--{name.replace("_", "-")} is out of range')
+        result = expand_lists(per_list=args.per_list, min_stars=args.min_stars,
+                              cross_min_stars=args.cross_min_stars, cross_min_lists=args.cross_min_lists,
+                              max_age_days=args.max_age_days, include=args.source, exclude=args.exclude)
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(json.dumps(result['decisions'], indent=2, ensure_ascii=False) + '\n',
+                               encoding='utf-8', newline='\n')
+        for key, row in result['sources'].items():
+            detail = row.get('error') or f"{row['links']} links, {row['new']} not in catalog"
+            print(f'{key:<55} {detail}')
+        print(f"{result['candidates']} candidates written to {args.output}. Review it, then run: "
+              f'forge-workbench curate --decisions {args.output}')
         return 0
     return 2
 
