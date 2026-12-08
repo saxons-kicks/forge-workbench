@@ -61,7 +61,7 @@ After an interrupted managed write, rerun the intended mutating command to trigg
 - [x] Verify the tag gate. A PEP 440 pre-release tag that matches the package version (`v0.4.0rc2`) passes and is published as a GitHub pre-release. Mismatched or malformed tags are refused.
 - [x] Rehearse init, re-init, resume and managed removal on synthetic Windows fixtures (see [agent compatibility](AGENTS.md)).
 - [ ] Resolve or explicitly defer the real-user pilot (RM-021) and hosted Claude Code adherence (RM-017c).
-- [ ] Obtain explicit authorization before pushing the `v0.4.0rc2` tag, then approve the `release` environment deployment.
+- [x] Obtain explicit authorization before pushing the `v0.4.0rc2` tag, then approve the `release` environment deployment. Authorized and approved on 2026-12-08. The [pre-release](https://github.com/saxons-kicks/forge-workbench/releases/tag/v0.4.0rc2) carries the wheel, sdist and `SHA256SUMS`. Its checksums and `gh attestation verify` passed for both distributions.
 
 
 - [ ] Select the stable release version, align `pyproject.toml` and `CHANGELOG.md`, rebuild artifacts and repeat verification on that revision.
