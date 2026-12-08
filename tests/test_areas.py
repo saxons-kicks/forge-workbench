@@ -69,6 +69,20 @@ class AreaTests(unittest.TestCase):
             self.assertFalse([op for op in second['operations'] if op['action'] in ('copy','create','update')])
             self.assertNotIn('key', (project/'.ai-workbench/CAPABILITY_PLAN.md').read_text().lower())
 
+    def test_auto_areas_ignore_files_written_by_workbench(self):
+        with tempfile.TemporaryDirectory() as d:
+            project = Path(d) / 'svc'
+            project.mkdir()
+            (project / 'Svc.csproj').write_text('<Project Sdk="Microsoft.NET.Sdk"></Project>\n', encoding='utf-8')
+            first = resolve_areas(project)['areas']
+            bootstrap(project, agent='all', areas=first or None, home=Path(d) / 'home')
+            self.assertTrue((project / 'AGENTS.md').is_file())
+            self.assertEqual(resolve_areas(project)['areas'], first)
+            # A user's own AGENTS.md text, outside the managed block, is still evidence.
+            agents = project / 'AGENTS.md'
+            agents.write_text('# Team agents\n\n' + agents.read_text(encoding='utf-8'), encoding='utf-8')
+            self.assertIn('ai-automation', resolve_areas(project)['areas'])
+
     def test_auto_areas_cli_and_goal(self):
         with tempfile.TemporaryDirectory() as d:
             project=Path(d)/'web-project'

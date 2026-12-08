@@ -63,6 +63,36 @@ def _files(project: Path):
     return found
 
 
+def _generated_files(project: Path):
+    """Manifest-tracked files whose content is only Workbench output (no user text outside the block).
+
+    Without this, a second ``init --auto-areas`` would read the AGENTS.md/CLAUDE.md the first run wrote
+    and recruit areas from its own output, so re-running init would not be idempotent.
+    """
+    from .manifest import BEGIN, END
+    try:
+        data = json.loads((project / '.ai-workbench' / 'managed-files.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return set()
+    files = data.get('files') if isinstance(data, dict) else None
+    generated = set()
+    for rel in files if isinstance(files, dict) else ():
+        target = project / rel
+        try:
+            if target.is_symlink() or not target.is_file() or target.stat().st_size > MAX_TEXT * 4:
+                continue
+            text = target.read_text(encoding='utf-8', errors='replace')
+        except OSError:
+            continue
+        if BEGIN in text and END in text and text.index(BEGIN) < text.index(END):
+            text = text[:text.index(BEGIN)] + text[text.index(END) + len(END):]
+            if not text.strip():
+                generated.add(rel)
+        elif BEGIN not in text and END not in text:
+            generated.add(rel)
+    return generated
+
+
 def _matches(pattern, path):
     return fnmatch.fnmatchcase(path.lower(),pattern.lower()) or (
         pattern.startswith('**/') and fnmatch.fnmatchcase(path.lower(),pattern[3:].lower()))
@@ -98,7 +128,8 @@ def resolve_areas(project, *, goal='', selected=None, max_auto=4):
     unknown=set(requested)-set(areas)
     if unknown:
         raise ValueError('Unknown areas: '+', '.join(sorted(unknown)))
-    paths=_files(path)
+    generated=_generated_files(path)
+    paths=[p for p in _files(path) if p not in generated]
     goal_text=goal.lower()[:4000]
     metadata_text=_text(path).lower()
     results=[]

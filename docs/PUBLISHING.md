@@ -54,7 +54,15 @@ After an interrupted managed write, rerun the intended mutating command to trigg
 - [x] Compare the installed package version with the version declared in the reviewed `pyproject.toml`. A fresh wheel built from `58c8e2f86085dfd603a7a33f6c258388c1233b02` reported `0.4.0rc1` after offline installation on Windows with Python 3.10.22, 3.12.10 and 3.14.6.
 - [x] Verify the candidate commit. The full hash matched local `main`, live `origin/main` and the successful GitHub Actions run. The check returned `StableTagEligible = False` for `0.4.0rc1`.
 
-### Stable publication checklist
+### `forge-workbench` 0.4.0rc2 candidate checklist
+
+- [x] Record the candidate version in `pyproject.toml` and `CHANGELOG.md`.
+- [x] Build the wheel and source distribution on Windows (Python 3.14.6) and run `scripts/Verify-Package.py` with an isolated PyYAML wheelhouse. On 2026-12-08 it reported `passed` for version `0.4.0rc2`, with 179 payload files and the sdist checked.
+- [x] Verify the tag gate. A PEP 440 pre-release tag that matches the package version (`v0.4.0rc2`) passes and is published as a GitHub pre-release. Mismatched or malformed tags are refused.
+- [x] Rehearse init, re-init, resume and managed removal on synthetic Windows fixtures (see [agent compatibility](AGENTS.md)).
+- [ ] Resolve or explicitly defer the real-user pilot (RM-021) and hosted Claude Code adherence (RM-017c).
+- [ ] Obtain explicit authorization before pushing the `v0.4.0rc2` tag, then approve the `release` environment deployment.
+
 
 - [ ] Select the stable release version, align `pyproject.toml` and `CHANGELOG.md`, rebuild artifacts and repeat verification on that revision.
 - [ ] Verify hosted CI for the exact stable commit and run the tag preflight below, including when reusing an existing tag.

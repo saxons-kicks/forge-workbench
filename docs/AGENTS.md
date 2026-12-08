@@ -16,6 +16,12 @@ Workbench implements file adapters. Runtime discovery and instruction precedence
 
 On 2026-11-28, the Workbench CLI passed init, resume, profile update and managed removal for all five adapters on two disposable Windows projects with spaces and Unicode in their paths. The frontend fixture used `package.json` and `npm test`. The backend fixture used `pyproject.toml` and `python -m unittest discover -s tests`. For each scenario, adapters recorded the same test command, test indicators and pending task. Removal preserved the original `AGENTS.md`, `CLAUDE.md` and `.gitignore` bytes and retained the private handoff. These checks exercised the Workbench CLI under Python 3.10.22.
 
+On 2026-12-08, a scripted rehearsal ran `init --agent all --auto-areas` twice, then `resume` for Claude and Codex, then `handoff decide` and `managed remove`. It covered three disposable Windows Git projects: a React project with a CRLF `AGENTS.md`, a Python CLI under a path with spaces and accented characters and an existing `CLAUDE.md`, and a .NET project without instructions. The first run found that a second `--auto-areas` init read the `AGENTS.md` written by the first and added the `ai-automation` area. Area detection now ignores manifest-tracked files whose content is only Workbench output. After the fix, all three projects passed:
+- a dry run changes nothing;
+- re-init changes nothing;
+- both agents see the same recorded decision;
+- removal restores user files byte for byte. `.gitignore` keeps only the documented rule that ignores `.ai-workbench/`.
+
 ### Windows runtime checks on 2026-11-28
 
 Workbench initialized separate temporary Git repositories for each agent and installed a synthetic skill through `aiwh skills import`. The project rule and skill body contained different markers absent from the prompts.
