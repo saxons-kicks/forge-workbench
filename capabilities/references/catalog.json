@@ -730,7 +730,12 @@
       "group": "Audits and pentest automation",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "license": "MIT.",
-      "license_source": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/LICENSE"
+      "license_source": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "keygraphhq-shannon": {
       "title": "Shannon",
@@ -1560,7 +1565,12 @@
       "group": "Offensive toolkits and scanners",
       "description": "High fidelity scanner for php2shell (CVE-2026-109618 and CVE-2026-109619)",
       "license": "MIT.",
-      "license_source": "https://github.com/assetnote/php2shell-scanner/blob/052b56ef4f9bf674aa31ac645068144747bade3d/LICENSE"
+      "license_source": "https://github.com/assetnote/php2shell-scanner/blob/052b56ef4f9bf674aa31ac645068144747bade3d/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip and Docker. Not tested by Workbench.",
+        "source": "https://github.com/assetnote/php2shell-scanner/blob/052b56ef4f9bf674aa31ac645068144747bade3d/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "woshimaniubi8-cve-2026-43499-root-kernelsu": {
       "title": "CVE-2026-43499-root-KernelSU",
@@ -1819,7 +1829,12 @@
         "experimental"
       ],
       "group": "Windows/PC",
-      "description": "Oh my God, it's free for everyone; we won't sell this."
+      "description": "Oh my God, it's free for everyone; we won't sell this.",
+      "compatibility": {
+        "claim": "The README mentions NVIDIA CUDA GPUs. Not tested by Workbench.",
+        "source": "https://github.com/NODIX-TECH/MFG-SUPER-MOTION/blob/20cc5c05abd70ef86300599ca8e4b0d9de3d3707/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "xevrion-hatchzip": {
       "title": "hatchzip",
@@ -1879,7 +1894,12 @@
       "group": "Downloads/media",
       "description": "yoink any video from your terminal. no shady ads.",
       "license": "MIT.",
-      "license_source": "https://github.com/pablostanley/yoinks/blob/6f03720813c22f907d3fb9ba98567f2169446b82/LICENSE"
+      "license_source": "https://github.com/pablostanley/yoinks/blob/6f03720813c22f907d3fb9ba98567f2169446b82/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python and Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/pablostanley/yoinks/blob/6f03720813c22f907d3fb9ba98567f2169446b82/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "t8rin-imagetoolbox": {
       "title": "ImageToolbox",
@@ -1996,7 +2016,12 @@
       "group": "Messaging",
       "description": "A self-hosted WhatsApp Gateway & Dashboard built with Next.js 16, Baileys, and Prisma. Manage multi-session accounts, schedule messages, create auto-replies, and integrate via Webhooks.",
       "license": "MIT.",
-      "license_source": "https://github.com/mrifqidaffaaditya/WA-AKG/blob/67acb95dd3a82e39ba870b24754ca6f2ca28e7ab/LICENSE"
+      "license_source": "https://github.com/mrifqidaffaaditya/WA-AKG/blob/67acb95dd3a82e39ba870b24754ca6f2ca28e7ab/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx, Docker and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/mrifqidaffaaditya/WA-AKG/blob/67acb95dd3a82e39ba870b24754ca6f2ca28e7ab/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "awesome-scripts-awesome-userscripts": {
       "title": "awesome-userscripts",
@@ -2226,7 +2251,12 @@
         "decompilation"
       ],
       "risk": [],
-      "description": "Main repo for hosting release binaries"
+      "description": "Main repo for hosting release binaries",
+      "compatibility": {
+        "claim": "The README mentions Python and Node.js; shows installation through pip, npm/npx and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/frida/frida/blob/092525e0cacade471d68a336eaa30ffdacf38e6d/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "kaitai-io-kaitai-struct": {
       "title": "Kaitai Struct",
@@ -2565,7 +2595,12 @@
       "group": "Read the logic",
       "description": "A powerful and user-friendly binary analysis platform!",
       "license": "BSD-2-Clause.",
-      "license_source": "https://github.com/angr/angr/blob/93d016e520aa03428e56e889ade56f4138d3fbf9/LICENSE"
+      "license_source": "https://github.com/angr/angr/blob/93d016e520aa03428e56e889ade56f4138d3fbf9/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/angr/angr/blob/93d016e520aa03428e56e889ade56f4138d3fbf9/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "radareorg-radare2": {
       "title": "radare2",
@@ -3557,7 +3592,12 @@
         "licensing-check"
       ],
       "description": "A chat cloner for Telegram Chats",
-      "archived": true
+      "archived": true,
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/felipeadeildo/clonechat/blob/26525c974163aa8a0ee87371347e198a6957bc76/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "microsoft-activation-scripts": {
       "title": "Microsoft Activation Scripts",
@@ -5171,7 +5211,12 @@
       "group": "Video/media",
       "description": "Invidious is an alternative front-end to YouTube",
       "license": "AGPL-3.0.",
-      "license_source": "https://github.com/iv-org/invidious/blob/6660fd4f5744ce7768fddfc4920a4dd3c08d5fdd/LICENSE"
+      "license_source": "https://github.com/iv-org/invidious/blob/6660fd4f5744ce7768fddfc4920a4dd3c08d5fdd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Chrome or Firefox extensions. Not tested by Workbench.",
+        "source": "https://github.com/iv-org/invidious/blob/6660fd4f5744ce7768fddfc4920a4dd3c08d5fdd/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "newpipe": {
       "title": "TeamNewPipe/NewPipe",
@@ -5932,7 +5977,12 @@
         "tos-check"
       ],
       "group": "Short-form clipping",
-      "description": "Autoshorts AI transforms long videos into engaging viral shorts using the power of artificial intelligence. It analyzes video content, identifying key topics or moments likely to interest viewers. It then automatically generates shorts based on these topics."
+      "description": "Autoshorts AI transforms long videos into engaging viral shorts using the power of artificial intelligence. It analyzes video content, identifying key topics or moments likely to interest viewers. It then automatically generates shorts based on these topics.",
+      "compatibility": {
+        "claim": "The README mentions NVIDIA CUDA GPUs; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/MinightDev/Autoshorts/blob/cab3494b881bdde3da055c8e0bca6948cab4b636/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "kamilstanuch-autocrop-vertical": {
       "title": "kamilstanuch/Autocrop-vertical",
@@ -7715,7 +7765,12 @@
       "reviewed": "2026-11-17",
       "description": "The ZAP by Checkmarx Core project",
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/zaproxy/zaproxy/blob/92ae1689dbee1588dae92e023a58ec1154dbf124/LICENSE"
+      "license_source": "https://github.com/zaproxy/zaproxy/blob/92ae1689dbee1588dae92e023a58ec1154dbf124/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Java. Not tested by Workbench.",
+        "source": "https://github.com/zaproxy/zaproxy/blob/92ae1689dbee1588dae92e023a58ec1154dbf124/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "usestrix-strix": {
       "title": "usestrix/strix",
@@ -8237,7 +8292,12 @@
       "reviewed": "2026-11-23",
       "description": "Hydra is a framework for elegantly configuring complex applications",
       "license": "MIT.",
-      "license_source": "https://github.com/hydra-ecosystem/hydra/blob/975652a79285905487bff29137d531c52548a130/LICENSE"
+      "license_source": "https://github.com/hydra-ecosystem/hydra/blob/975652a79285905487bff29137d531c52548a130/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/hydra-ecosystem/hydra/blob/20c8d12d1d3a30b9cdbe37f4fb1e8d9df6ffb5b7/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "appflowy-io-appflowy": {
       "title": "AppFlowy-IO/AppFlowy",
@@ -8386,7 +8446,12 @@
       "reviewed": "2026-11-23",
       "description": "A straightforward tool for bug bounty hunters to simplify vulnerability scanning",
       "license": "GPL-3.0.",
-      "license_source": "https://github.com/capture0x/Bug-Hunter/blob/7b9aa3c47424a171bfb314707ff4f807c7b1c7ca/LICENSE"
+      "license_source": "https://github.com/capture0x/Bug-Hunter/blob/7b9aa3c47424a171bfb314707ff4f807c7b1c7ca/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/capture0x/Bug-Hunter/blob/7b9aa3c47424a171bfb314707ff4f807c7b1c7ca/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "msnightmare-fastunlock": {
       "title": "MSNightmare/FastUnlock",
@@ -9954,7 +10019,12 @@
       "reviewed": "2026-11-28",
       "description": "Open-source browser extension AI agent for automating web tasks in a real browser.",
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/nanobrowser/nanobrowser/blob/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/LICENSE"
+      "license_source": "https://github.com/nanobrowser/nanobrowser/blob/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js and Chrome or Firefox extensions; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/nanobrowser/nanobrowser/blob/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "unclecode-crawl4ai": {
       "title": "unclecode/crawl4ai",
@@ -10976,7 +11046,12 @@
       "description": "Lightning 3 renderer (WebGL, no DOM) from the LightningJS/RDK project, the base for Blits and Solid TV UIs on low-end TV hardware.",
       "reviewed": "2026-11-29",
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/lightning-js/renderer/blob/HEAD/LICENSE"
+      "license_source": "https://github.com/lightning-js/renderer/blob/HEAD/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/lightning-js/renderer/blob/6c03db4fa8fc032cf491e10eee215057f8df38f4/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "smarttv-dev-smart-tv": {
       "title": "smarttv-dev/smart-tv",
@@ -11523,7 +11598,12 @@
       "group": "Audio and speech",
       "description": "OpenMMLab toolkit for reproducible audio, music, and speech generation research and engineering.",
       "license": "MIT.",
-      "license_source": "https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/LICENSE"
+      "license_source": "https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python and NVIDIA CUDA GPUs; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "rayventura-shortgpt": {
       "title": "RayVentura/ShortGPT",
@@ -11749,7 +11829,12 @@
       "risk": [],
       "reviewed": "2026-12-02",
       "group": "Video/media",
-      "description": "AI creative copilot and React-based interface for video editing."
+      "description": "AI creative copilot and React-based interface for video editing.",
+      "compatibility": {
+        "claim": "The README mentions Python and Node.js; shows installation through npm/npx and Docker. Not tested by Workbench.",
+        "source": "https://github.com/trykimu/videoeditor/blob/6a30d43c5d2c381940478d89e4c712f40fd85146/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "vercel-labs-skills": {
       "title": "vercel-labs/skills",
@@ -11826,7 +11911,12 @@
       "group": "Motion and video generation",
       "description": "Open and large-scale video generative models by Wan-Video.",
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/LICENSE.txt"
+      "license_source": "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Python and NVIDIA CUDA GPUs; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "x-com-cryptowluha-status-2125490835286278324": {
       "title": "cryptowluha — Motion Design With Fable 5.2: 12 Rules",
@@ -12117,7 +12207,12 @@
       "description": "Archived project for training-free language model modifications.",
       "archived": true,
       "license": "AGPL-3.0.",
-      "license_source": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/LICENSE"
+      "license_source": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "paving-base-apk-installer": {
       "title": "Paving-Base/APK-Installer",
@@ -12604,7 +12699,12 @@
         "vinta-awesome-python"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/TheAlgorithms/Python/blob/9059f70e80e3be3c987b9e7c20d63f5053b0d440/LICENSE.md"
+      "license_source": "https://github.com/TheAlgorithms/Python/blob/9059f70e80e3be3c987b9e7c20d63f5053b0d440/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/TheAlgorithms/Python/blob/9059f70e80e3be3c987b9e7c20d63f5053b0d440/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "yt-dlp-yt-dlp": {
       "title": "yt-dlp/yt-dlp",
@@ -12765,7 +12865,12 @@
         "vinta-awesome-python"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/huggingface/transformers/blob/38519f376522603eb669eec633e5de8ac6b050ba/LICENSE"
+      "license_source": "https://github.com/huggingface/transformers/blob/38519f376522603eb669eec633e5de8ac6b050ba/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/huggingface/transformers/blob/5cae48904109d566abca842923786e7fd63fd16c/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "farion1231-cc-switch": {
       "title": "farion1231/cc-switch",
@@ -13096,7 +13201,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/supabase/supabase/blob/92a3294ab0ac8ecbf6a658bfc371d74d8cab5be5/LICENSE"
+      "license_source": "https://github.com/supabase/supabase/blob/92a3294ab0ac8ecbf6a658bfc371d74d8cab5be5/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python, Java and Rust. Not tested by Workbench.",
+        "source": "https://github.com/supabase/supabase/blob/f608d720e963d19d5b832292c932cc9e4715100c/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "rasbt-llms-from-scratch": {
       "title": "rasbt/LLMs-from-scratch",
@@ -13182,7 +13292,12 @@
         "vinta-awesome-python"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/vllm-project/vllm/blob/def26c70c960bcff1c17c49742a76d9e6eb97f28/LICENSE"
+      "license_source": "https://github.com/vllm-project/vllm/blob/def26c70c960bcff1c17c49742a76d9e6eb97f28/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions NVIDIA CUDA GPUs; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/vllm-project/vllm/blob/04e567badea97c485316d8a1bfd97fea0138419c/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "astral-sh-uv": {
       "title": "astral-sh/uv",
@@ -13520,7 +13635,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/apache/superset/blob/5da373673bb49422397a3d47969f0d349cbf9af3/LICENSE.txt"
+      "license_source": "https://github.com/apache/superset/blob/5da373673bb49422397a3d47969f0d349cbf9af3/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through Docker and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/apache/superset/blob/1edcd9743f9d14ddb04283263b02b143193c8d62/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "asgeirtj-system-prompts-leaks": {
       "title": "asgeirtj/system_prompts_leaks",
@@ -13565,7 +13685,12 @@
       "cited_by": [
         "awesome-selfhosted-awesome-selfhosted",
         "runacapital-awesome-oss-alternatives"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx and Docker. Not tested by Workbench.",
+        "source": "https://github.com/strapi/strapi/blob/896ca219d3cb8db255dc2c282ab9bacb77447031/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "dani-garcia-vaultwarden": {
       "title": "dani-garcia/vaultwarden",
@@ -13589,7 +13714,12 @@
         "trimstray-the-book-of-secret-knowledge"
       ],
       "license": "AGPL-3.0.",
-      "license_source": "https://github.com/dani-garcia/vaultwarden/blob/388b74eb4f337a72b0c0a6e7d0e373279603ee8e/LICENSE.txt"
+      "license_source": "https://github.com/dani-garcia/vaultwarden/blob/388b74eb4f337a72b0c0a6e7d0e373279603ee8e/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Rust; shows installation through Docker and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/dani-garcia/vaultwarden/blob/e8e63b829d42ad74608f7ab406740443278bb86b/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "xtekky-gpt4free": {
       "title": "xtekky/gpt4free",
@@ -13681,7 +13811,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "AGPL-3.0.",
-      "license_source": "https://github.com/makeplane/plane/blob/94b05278e6f5ddff5c4769509340b3e31af38036/LICENSE.txt"
+      "license_source": "https://github.com/makeplane/plane/blob/94b05278e6f5ddff5c4769509340b3e31af38036/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/makeplane/plane/blob/10a3dfeda04cfd8303083fbf54a4577ace290206/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "router-for-me-cliproxyapi": {
       "title": "router-for-me/CLIProxyAPI",
@@ -14339,7 +14474,12 @@
       "cited_by": [
         "awesome-selfhosted-awesome-selfhosted",
         "runacapital-awesome-oss-alternatives"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/frappe/erpnext/blob/60bf98aec5b78b03db9e857b34f2d466c7017abf/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "posthog-posthog": {
       "title": "PostHog/posthog",
@@ -14592,7 +14732,12 @@
       "cited_by": [
         "awesome-selfhosted-awesome-selfhosted",
         "runacapital-awesome-oss-alternatives"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/medusajs/medusa/blob/b574d7764ecb390eb2e9f686ffeaea09b522281d/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "dayuanjiang-next-ai-draw-io": {
       "title": "DayuanJiang/next-ai-draw-io",
@@ -14636,7 +14781,12 @@
         "morluto-awesome-reverse-engineering"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/gchq/CyberChef/blob/dd88f1fe01b4d914621531e90f3af4b916c7bad0/LICENSE"
+      "license_source": "https://github.com/gchq/CyberChef/blob/dd88f1fe01b4d914621531e90f3af4b916c7bad0/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx, Docker and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/gchq/CyberChef/blob/dd88f1fe01b4d914621531e90f3af4b916c7bad0/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "agricidaniel-claude-seo": {
       "title": "AgriciDaniel/claude-seo",
@@ -14863,7 +15013,12 @@
         "ebertti-awesome-telegram"
       ],
       "license": "GPL-3.0.",
-      "license_source": "https://github.com/python-telegram-bot/python-telegram-bot/blob/b7d2f8061fc2cb1d726dc767b3512b592eb4ef0d/LICENSE"
+      "license_source": "https://github.com/python-telegram-bot/python-telegram-bot/blob/b7d2f8061fc2cb1d726dc767b3512b592eb4ef0d/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/python-telegram-bot/python-telegram-bot/blob/b7d2f8061fc2cb1d726dc767b3512b592eb4ef0d/README.rst",
+        "checked": "2026-12-08"
+      }
     },
     "jarrodwatts-claude-hud": {
       "title": "jarrodwatts/claude-hud",
@@ -15100,7 +15255,12 @@
         "wilsonfreitas-awesome-quant"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/ranaroussi/yfinance/blob/8bbe0698f6894af24caec2f06606b42bbb55b7c4/LICENSE.txt"
+      "license_source": "https://github.com/ranaroussi/yfinance/blob/8bbe0698f6894af24caec2f06606b42bbb55b7c4/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/ranaroussi/yfinance/blob/8bbe0698f6894af24caec2f06606b42bbb55b7c4/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "activepieces-activepieces": {
       "title": "activepieces/activepieces",
@@ -15204,7 +15364,12 @@
         "mlabonne-llm-course"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/verl-project/verl/blob/86ffcab9fd15a23542824acf9a230943382fccb3/LICENSE"
+      "license_source": "https://github.com/verl-project/verl/blob/86ffcab9fd15a23542824acf9a230943382fccb3/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions NVIDIA CUDA GPUs; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/verl-project/verl/blob/da2978ea1dff19a50f3e19606c31db41f785eb78/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "prefecthq-prefect": {
       "title": "PrefectHQ/prefect",
@@ -15449,7 +15614,12 @@
         "vinta-awesome-python"
       ],
       "license": "BSD-3-Clause.",
-      "license_source": "https://github.com/wagtail/wagtail/blob/07d8dae17b797db236c4789685b2dc470fd7745b/LICENSE"
+      "license_source": "https://github.com/wagtail/wagtail/blob/07d8dae17b797db236c4789685b2dc470fd7745b/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/wagtail/wagtail/blob/b88adbc6d0dd294f9a94d86556a959ea29f30573/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "immersive-translate-immersive-translate": {
       "title": "immersive-translate/immersive-translate",
@@ -15698,7 +15868,12 @@
         "vinta-awesome-python"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/beetbox/beets/blob/34723d89499a067a3956295efafd34ebfbd820d1/LICENSE"
+      "license_source": "https://github.com/beetbox/beets/blob/34723d89499a067a3956295efafd34ebfbd820d1/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/beetbox/beets/blob/34723d89499a067a3956295efafd34ebfbd820d1/README.rst",
+        "checked": "2026-12-08"
+      }
     },
     "documenso-documenso": {
       "title": "documenso/documenso",
@@ -15721,7 +15896,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "AGPL-3.0.",
-      "license_source": "https://github.com/documenso/documenso/blob/17e302a100de3316c796c695c25382371cd573c2/LICENSE"
+      "license_source": "https://github.com/documenso/documenso/blob/17e302a100de3316c796c695c25382371cd573c2/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js and Java; shows installation through npm/npx and Docker. Not tested by Workbench.",
+        "source": "https://github.com/documenso/documenso/blob/bcd84070e430c16680dab4473dd00358700579fd/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "sympy-sympy": {
       "title": "sympy/sympy",
@@ -15740,7 +15920,12 @@
       "cited_by": [
         "vinta-awesome-python",
         "wilsonfreitas-awesome-quant"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python and Java; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/sympy/sympy/blob/bef62d7dd6e87098c094888cbfe0664ae9505ac5/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "mickael-kerjean-filestash": {
       "title": "mickael-kerjean/filestash",
@@ -15963,7 +16148,12 @@
       "cited_by": [
         "awesome-selfhosted-awesome-selfhosted",
         "runacapital-awesome-oss-alternatives"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx and Docker. Not tested by Workbench.",
+        "source": "https://github.com/formbricks/formbricks/blob/464a1c0f0ae68b79b8bff6bc2706801f79dba50e/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "seleniumbase-seleniumbase": {
       "title": "seleniumbase/SeleniumBase",
@@ -16205,7 +16395,12 @@
         "wilsonfreitas-awesome-quant"
       ],
       "license": "BSD-3-Clause.",
-      "license_source": "https://github.com/statsmodels/statsmodels/blob/570b8bff3abe2a99e885f07310a00f19d8beabf2/LICENSE.txt"
+      "license_source": "https://github.com/statsmodels/statsmodels/blob/570b8bff3abe2a99e885f07310a00f19d8beabf2/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/statsmodels/statsmodels/blob/361f013816214c42e1701365b350093bd15c76cb/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "agricidaniel-claude-ads": {
       "title": "AgriciDaniel/claude-ads",
@@ -16503,7 +16698,12 @@
       "cited_by": [
         "vinta-awesome-python",
         "wilsonfreitas-awesome-quant"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/pymc-devs/pymc/blob/2175bce566b50d3a451e542505103f4e1fb97102/README.rst",
+        "checked": "2026-12-08"
+      }
     },
     "ghostfolio-ghostfolio": {
       "title": "ghostfolio/ghostfolio",
@@ -16629,7 +16829,12 @@
         "ebertti-awesome-telegram"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/yagop/node-telegram-bot-api/blob/e6fc1fe6f6ed3dc07a8425a6fc442ee215be2644/LICENSE.md"
+      "license_source": "https://github.com/yagop/node-telegram-bot-api/blob/e6fc1fe6f6ed3dc07a8425a6fc442ee215be2644/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/yagop/node-telegram-bot-api/blob/e6fc1fe6f6ed3dc07a8425a6fc442ee215be2644/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "firezone-firezone": {
       "title": "firezone/firezone",
@@ -16667,7 +16872,12 @@
         "ebertti-awesome-telegram"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/telegraf/telegraf/blob/4fb0a27b994cdc8e01148c333d772e7c1ced0631/LICENSE"
+      "license_source": "https://github.com/telegraf/telegraf/blob/4fb0a27b994cdc8e01148c333d772e7c1ced0631/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/telegraf/telegraf/blob/4fb0a27b994cdc8e01148c333d772e7c1ced0631/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "assetripper-assetripper": {
       "title": "AssetRipper/AssetRipper",
@@ -16735,7 +16945,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "AGPL-3.0.",
-      "license_source": "https://github.com/owncloud/core/blob/56c26a8c0fc11c0dc218535f2b3fa2a274ed409d/COPYING"
+      "license_source": "https://github.com/owncloud/core/blob/56c26a8c0fc11c0dc218535f2b3fa2a274ed409d/COPYING",
+      "compatibility": {
+        "claim": "The README mentions Node.js. Not tested by Workbench.",
+        "source": "https://github.com/owncloud/core/blob/56c26a8c0fc11c0dc218535f2b3fa2a274ed409d/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "storytold-cadcraft": {
       "title": "storytold/cadcraft",
@@ -16779,7 +16994,12 @@
         "ebertti-awesome-telegram"
       ],
       "license": "GPL-2.0.",
-      "license_source": "https://github.com/eternnoir/pyTelegramBotAPI/blob/a9cf0a6a3decbf0a607978135bc8b97bdf3a5157/LICENSE"
+      "license_source": "https://github.com/eternnoir/pyTelegramBotAPI/blob/a9cf0a6a3decbf0a607978135bc8b97bdf3a5157/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/eternnoir/pyTelegramBotAPI/blob/a9cf0a6a3decbf0a607978135bc8b97bdf3a5157/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "trailofbits-skills": {
       "title": "trailofbits/skills",
@@ -17178,7 +17398,12 @@
       "description": "Undiscord - Delete all messages in a Discord server / channel or DM (Easy and fast) Bulk delete",
       "cited_by": [
         "awesome-scripts-awesome-userscripts"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Chrome or Firefox extensions; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/victornpb/undiscord/blob/f73f615aaeceae65d38ad5dd065950f2ed5c6dc8/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "conorbronsdon-avoid-ai-writing": {
       "title": "conorbronsdon/avoid-ai-writing",
@@ -17363,7 +17588,12 @@
         "ebertti-awesome-telegram"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/aiogram/aiogram/blob/9d5b690b444c6052087ace949b601a5b288b7351/LICENSE"
+      "license_source": "https://github.com/aiogram/aiogram/blob/9d5b690b444c6052087ace949b601a5b288b7351/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/aiogram/aiogram/blob/9d5b690b444c6052087ace949b601a5b288b7351/README.rst",
+        "checked": "2026-12-08"
+      }
     },
     "diffusionstudio-lottie": {
       "title": "diffusionstudio/lottie",
@@ -17454,7 +17684,12 @@
         "ebertti-awesome-telegram"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/rubenlagus/TelegramBots/blob/4c710951c7967d81530ee639e6c48eaa85300462/LICENSE"
+      "license_source": "https://github.com/rubenlagus/TelegramBots/blob/4c710951c7967d81530ee639e6c48eaa85300462/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Java. Not tested by Workbench.",
+        "source": "https://github.com/rubenlagus/TelegramBots/blob/4c710951c7967d81530ee639e6c48eaa85300462/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "peonping-peon-ping": {
       "title": "PeonPing/peon-ping",
@@ -17706,7 +17941,12 @@
         "wilsonfreitas-awesome-quant"
       ],
       "license": "BSD-2-Clause.",
-      "license_source": "https://github.com/jmcnamara/XlsxWriter/blob/cebaa71a0aacb6dd756a35ff4686d298ac4f49c8/LICENSE.txt"
+      "license_source": "https://github.com/jmcnamara/XlsxWriter/blob/cebaa71a0aacb6dd756a35ff4686d298ac4f49c8/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/jmcnamara/XlsxWriter/blob/cebaa71a0aacb6dd756a35ff4686d298ac4f49c8/README.rst",
+        "checked": "2026-12-08"
+      }
     },
     "disler-claude-code-hooks-mastery": {
       "title": "disler/claude-code-hooks-mastery",
@@ -17794,7 +18034,12 @@
         "awesome-scripts-awesome-userscripts"
       ],
       "license": "GPL-3.0.",
-      "license_source": "https://github.com/xxxily/h5player/blob/e5a7d2b33b950e014f041ff74c44cb615392a3e5/LICENSE"
+      "license_source": "https://github.com/xxxily/h5player/blob/e5a7d2b33b950e014f041ff74c44cb615392a3e5/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Chrome or Firefox extensions. Not tested by Workbench.",
+        "source": "https://github.com/xxxily/h5player/blob/e5a7d2b33b950e014f041ff74c44cb615392a3e5/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "e-m-b-a-emba": {
       "title": "e-m-b-a/emba",
@@ -17865,7 +18110,12 @@
         "reacher-z-awesome-rea"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/commaai/opendbc/blob/7ee5b97b6e8b6d456c2c257bf55ec481d99de42c/LICENSE"
+      "license_source": "https://github.com/commaai/opendbc/blob/7ee5b97b6e8b6d456c2c257bf55ec481d99de42c/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/commaai/opendbc/blob/7ee5b97b6e8b6d456c2c257bf55ec481d99de42c/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "bangtutorial-bang-motion": {
       "title": "bangtutorial/bang-motion",
@@ -17910,7 +18160,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/svix/svix-webhooks/blob/304eda7030a8ffb42eedddb2152d19df3d9c84e3/LICENSE"
+      "license_source": "https://github.com/svix/svix-webhooks/blob/304eda7030a8ffb42eedddb2152d19df3d9c84e3/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js, Java, .NET and Rust; shows installation through npm/npx and Docker. Not tested by Workbench.",
+        "source": "https://github.com/svix/svix-webhooks/blob/09b0499f2156e1026d8f5ecd065e54e479526523/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "4sval-fmodel": {
       "title": "4sval/FModel",
@@ -18146,7 +18401,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/lowdefy/lowdefy/blob/a8b67534374208ba93709957cd067930b0ae75e2/LICENSE"
+      "license_source": "https://github.com/lowdefy/lowdefy/blob/a8b67534374208ba93709957cd067930b0ae75e2/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/lowdefy/lowdefy/blob/a8b67534374208ba93709957cd067930b0ae75e2/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "pionxzh-chatgpt-exporter": {
       "title": "pionxzh/chatgpt-exporter",
@@ -18165,7 +18425,12 @@
         "awesome-scripts-awesome-userscripts"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/pionxzh/chatgpt-exporter/blob/350f4694a460c0f3fa6dc93fe3850b88b62b101d/LICENSE"
+      "license_source": "https://github.com/pionxzh/chatgpt-exporter/blob/350f4694a460c0f3fa6dc93fe3850b88b62b101d/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Chrome or Firefox extensions; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/pionxzh/chatgpt-exporter/blob/f39e59f6e890fba0cc1ae53e7355bee2ee69644a/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "dgunning-edgartools": {
       "title": "dgunning/edgartools",
@@ -18622,7 +18887,12 @@
       "cited_by": [
         "morluto-awesome-reverse-engineering",
         "reacher-z-awesome-rea"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/redballoonsecurity/ofrak/blob/428ea75712ddfc80c6a52b8a6e46b12a4a7fa7ee/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "lisonge-vite-plugin-monkey": {
       "title": "lisonge/vite-plugin-monkey",
@@ -18757,7 +19027,12 @@
       "cited_by": [
         "tylerha97-awesome-reversing",
         "wtsxdev-reverse-engineering"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/Neo23x0/yarGen/blob/34c1464eaf46d02e8807d7ef465cd884279def29/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "bytecodealliance-wasm-tools": {
       "title": "bytecodealliance/wasm-tools",
@@ -18777,7 +19052,12 @@
         "reacher-z-awesome-rea"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/bytecodealliance/wasm-tools/blob/f8982bb02d07fec857c8c8e3e60334edb790237c/LICENSE-MIT"
+      "license_source": "https://github.com/bytecodealliance/wasm-tools/blob/f8982bb02d07fec857c8c8e3e60334edb790237c/LICENSE-MIT",
+      "compatibility": {
+        "claim": "The README mentions Rust; shows installation through Cargo and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/bytecodealliance/wasm-tools/blob/3bdd8857d11bf3741b67e164f92f9c1e31818f0c/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "revng-revng": {
       "title": "revng/revng",
@@ -18891,7 +19171,12 @@
         "nirdiamant-rag-techniques"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/NirDiamant/Controllable-RAG-Agent/blob/6c49dd36f55317c48d55b2840cba9606991b9ddd/LICENSE"
+      "license_source": "https://github.com/NirDiamant/Controllable-RAG-Agent/blob/6c49dd36f55317c48d55b2840cba9606991b9ddd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip and Docker. Not tested by Workbench.",
+        "source": "https://github.com/NirDiamant/Controllable-RAG-Agent/blob/6c49dd36f55317c48d55b2840cba9606991b9ddd/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "ezyang-codemcp": {
       "title": "ezyang/codemcp",
@@ -18933,7 +19218,12 @@
         "nirdiamant-rag-techniques"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/D-Star-AI/dsRAG/blob/5215e9791133fc1ad383af043fb2fde0e7d4e4d4/LICENSE"
+      "license_source": "https://github.com/D-Star-AI/dsRAG/blob/5215e9791133fc1ad383af043fb2fde0e7d4e4d4/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/D-Star-AI/dsRAG/blob/5215e9791133fc1ad383af043fb2fde0e7d4e4d4/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "pireel-pireel": {
       "title": "pireel/pireel",
@@ -19393,7 +19683,12 @@
         "wtsxdev-reverse-engineering"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/vivisect/vivisect/blob/66c93f0c1caa949434b9b1ba8bb64c8bad0eb3d9/LICENSE.txt"
+      "license_source": "https://github.com/vivisect/vivisect/blob/66c93f0c1caa949434b9b1ba8bb64c8bad0eb3d9/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/vivisect/vivisect/blob/66c93f0c1caa949434b9b1ba8bb64c8bad0eb3d9/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "nuviomedia-nuviotvsmart": {
       "title": "NuvioMedia/NuvioTVSmart",
@@ -19608,7 +19903,12 @@
       "cited_by": [
         "jqueryscript-awesome-claude-code",
         "rohitg00-awesome-claude-code-toolkit"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill/blob/9b3affd270f85aaf1c8a7a457f510034d5736cde/README.md",
+        "checked": "2026-12-08"
+      }
     },
     "moguzbulbul-blueprint-animation": {
       "title": "moguzbulbul/blueprint-animation",

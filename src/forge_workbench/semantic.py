@@ -165,7 +165,7 @@ nos nas para por com como que e meu minha meus minhas se sem ao aos
 def _fts_tokens(query):
     raw = [t for t in re.findall(r'\w+', str(query or ''), flags=re.UNICODE) if t.strip('_')]
     meaningful = [t for t in raw if t.lower() not in _STOPWORDS]
-    return (meaningful or raw)[:12]
+    return list(dict.fromkeys(meaningful or raw))[:12]
 
 
 def _fts_query(query, *, operator='AND'):
@@ -561,10 +561,12 @@ def _query_rows(db_path, query, *, source, limit):
         source_filter = '' if source == 'all' else 'AND d.source = ?'
         params_tail = (source,) if source != 'all' else ()
         sql = f"""
-            SELECT d.doc_key, d.source, d.title, d.url, d.tags, -bm25(docs_fts) AS score
+            -- FTS-only ranking weights tags (category, kind, areas) above title and body; the hybrid
+            -- fusion keeps plain bm25 because the vector list already carries that signal.
+            SELECT d.doc_key, d.source, d.title, d.url, d.tags, -bm25(docs_fts, 1.0, 3.0, 1.0) AS score
             FROM docs_fts JOIN docs d ON d.id = docs_fts.rowid
             WHERE docs_fts MATCH ? {source_filter}
-            ORDER BY bm25(docs_fts) LIMIT ?
+            ORDER BY bm25(docs_fts, 1.0, 3.0, 1.0) LIMIT ?
         """
         rows = conn.execute(sql, (fts_and, *params_tail, fetch_limit)).fetchall()
         if len(tokens) > 1 and len(rows) < fetch_limit:

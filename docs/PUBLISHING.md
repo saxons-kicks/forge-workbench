@@ -60,7 +60,8 @@ After an interrupted managed write, rerun the intended mutating command to trigg
 - [x] Build the wheel and source distribution on Windows (Python 3.14.6) and run `scripts/Verify-Package.py` with an isolated PyYAML wheelhouse. On 2026-12-08 it reported `passed` for version `0.4.0rc2`, with 179 payload files and the sdist checked.
 - [x] Verify the tag gate. A PEP 440 pre-release tag that matches the package version (`v0.4.0rc2`) passes and is published as a GitHub pre-release. Mismatched or malformed tags are refused.
 - [x] Rehearse init, re-init, resume and managed removal on synthetic Windows fixtures (see [agent compatibility](AGENTS.md)).
-- [ ] Resolve or explicitly defer the real-user pilot (RM-021) and hosted Claude Code adherence (RM-017c).
+- [x] Verify hosted Claude Code adherence (RM-017c) and rehearse on the user's own projects (RM-017) on 2026-12-08.
+- [ ] Resolve or explicitly defer the real-user pilot (RM-021).
 - [x] Obtain explicit authorization before pushing the `v0.4.0rc2` tag, then approve the `release` environment deployment. Authorized and approved on 2026-12-08. The [pre-release](https://github.com/saxons-kicks/forge-workbench/releases/tag/v0.4.0rc2) carries the wheel, sdist and `SHA256SUMS`. Its checksums and `gh attestation verify` passed for both distributions.
 
 

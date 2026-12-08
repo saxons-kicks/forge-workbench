@@ -1,0 +1,26 @@
+{
+  "description": "Labeled queries for the reference search benchmark. A result counts as relevant when one of its areas is in the expected list. Queries are written the way a user would ask, not copied from titles.",
+  "k": 5,
+  "cases": [
+    {"query": "turn machine code back into readable source", "areas": ["decompilation"]},
+    {"query": "edit videos automatically with an agent", "areas": ["content-creation"]},
+    {"query": "detect scene cuts in a video", "areas": ["content-creation"]},
+    {"query": "remove background noise from speech audio", "areas": ["content-creation"]},
+    {"query": "icon set for my web app", "areas": ["frontend", "ux-design"]},
+    {"query": "backtest trading strategies", "areas": ["quant-finance"]},
+    {"query": "find vulnerabilities in my code before release", "areas": ["security", "qa-testing"]},
+    {"query": "run large language models on my own computer", "areas": ["ai-automation"]},
+    {"query": "mod an old pc game", "areas": ["game-modding", "game-port"]},
+    {"query": "end to end browser tests", "areas": ["qa-testing"]},
+    {"query": "inspect network traffic of an android app", "areas": ["reverse-engineering", "mobile-app", "security"]},
+    {"query": "text to speech voice cloning", "areas": ["content-creation"]},
+    {"query": "skills and subagents for claude code", "areas": ["ai-automation"]},
+    {"query": "debug a windows executable", "areas": ["reverse-engineering", "decompilation"]},
+    {"query": "generate subtitles for videos", "areas": ["content-creation"]},
+    {"query": "penetration testing payloads", "areas": ["security"]},
+    {"query": "deobfuscate javascript", "areas": ["reverse-engineering", "decompilation", "security"]},
+    {"query": "route requests between several llm providers", "areas": ["ai-automation", "api-integration"]},
+    {"query": "load testing an api", "areas": ["qa-testing", "api-integration", "backend"]},
+    {"query": "lip sync an avatar video", "areas": ["content-creation"]}
+  ]
+}

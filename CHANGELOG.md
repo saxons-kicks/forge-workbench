@@ -4,6 +4,9 @@
 
 Version `0.4.0rc2` replaces the `0.4.0rc1` identifier, which was already used by the earlier `ai-workbench` candidate.
 
+- Verified the lifecycle on clones of four of the user's Windows projects (RM-017) and verified hosted Claude Code instruction adherence and skill use (RM-017c). Details are in `docs/AGENTS.md`.
+- Search: repeated query terms are deduplicated, and FTS-only ranking weights tags (category, kind, areas) above title and body. A labeled 20-query benchmark (`tests/search_benchmark.json`) now runs in CI. Precision@5 is 0.81 in FTS mode and 0.89 in hybrid mode.
+- 60 more repositories record README-mention compatibility for runtimes (Python, Node.js, CUDA, Java, .NET, browser extensions, Rust), for 776 of 1006 in total.
 - Fixed: `init --auto-areas` was not idempotent. A second run read the `AGENTS.md` that the first had written and recruited the `ai-automation` area. Area detection now ignores manifest-tracked files that hold only Workbench output, while user text outside the managed block still counts.
 - 412 references gained compatibility evidence. Each claim lists the operating systems, agent hosts and install channels that the README names, links to a README pinned to a commit and is marked "Not tested by Workbench" (716 of 1006 in total).
 - Search quality: the FTS index uses the porter stemmer (index schema 3, rebuilt automatically), and English/Portuguese function words are dropped from queries. Only the last term is matched as a prefix, so "web" no longer matches "webos". Hybrid mode adds the query instruction that BGE embedding models expect, and ranks documents that contain every term ahead of those sharing one word. On a 10-query reference benchmark, precision@5 rose from 0.76 to 0.80.

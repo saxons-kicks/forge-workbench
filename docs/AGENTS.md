@@ -22,6 +22,20 @@ On 2026-12-08, a scripted rehearsal ran `init --agent all --auto-areas` twice, t
 - both agents see the same recorded decision;
 - removal restores user files byte for byte. `.gitignore` keeps only the documented rule that ignores `.ai-workbench/`.
 
+Also on 2026-12-08, the same lifecycle ran on clones of four of the user's own Windows projects: Python, Go, Node and Rust. Two of them were already managed by Workbench, and their private `.ai-workbench/` state was copied into the clones. The original folders were not modified. All checks passed:
+- a dry run changes nothing;
+- init and update write only manifest-owned files;
+- text outside the managed block in `AGENTS.md` and `CLAUDE.md` is preserved;
+- re-init changes nothing;
+- Claude and Codex resume with the same recorded decision;
+- removal keeps user-owned files and the private handoff.
+
+In both previously managed projects, agents or the user had since edited managed files: an `AGENTS.md` rewritten without the block, a `CLAUDE.md` block without `@AGENTS.md`, and several skill files. Workbench reported them as conflicts and left them untouched.
+
+### Hosted Claude Code check on 2026-12-08
+
+Claude Code `2.1.337` ran in print mode with a hosted model (`--model haiku`) in a disposable Git project prepared by `init --agent claude`. The project's own `AGENTS.md` required every answer to end with a marker line. `CLAUDE.md` contained only the managed block, which imports `@AGENTS.md`. The answer to an unrelated question ended with the marker. After `skills import` added a synthetic skill, a request for the "project receipt" returned the code that appears only in the skill body. A control project with the same rule and no skill did not return that code. This confirms instruction adherence through the `@AGENTS.md` import and skill use with this model and version. Other models and versions remain unverified.
+
 ### Windows runtime checks on 2026-11-28
 
 Workbench initialized separate temporary Git repositories for each agent and installed a synthetic skill through `aiwh skills import`. The project rule and skill body contained different markers absent from the prompts.
