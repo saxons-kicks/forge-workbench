@@ -29,7 +29,7 @@ from .workbench import CAPABILITIES, ROOT
 CATALOG_PATH = CAPABILITIES / 'references' / 'catalog.json'
 KINDS = {'repository', 'list', 'guide', 'site', 'tool', 'book', 'paper', 'course'}
 REFERENCE_KEYS = {'title', 'url', 'category', 'kind', 'areas', 'risk', 'group', 'reviewed', 'license',
-                  'license_source', 'description', 'compatibility', 'cited_by'}
+                  'license_source', 'description', 'compatibility', 'cited_by', 'archived'}
 DESCRIPTION_LIMIT = 300
 DEFAULT_LIMIT = 10
 DEFAULT_DOCUMENT = ROOT / 'docs' / 'REFERENCES.md'
@@ -138,6 +138,8 @@ def validate_references(data=None):
                              f'{DESCRIPTION_LIMIT} characters')
         if 'compatibility' in ref:
             _validate_compatibility(key, ref['compatibility'])
+        if 'archived' in ref and ref['archived'] is not True:
+            raise ValueError(f'Reference {key} archived must be true when present (remove it otherwise)')
         if 'cited_by' in ref:
             cited = ref['cited_by']
             if (not isinstance(cited, list) or not cited or len(set(cited)) != len(cited)
@@ -479,10 +481,17 @@ def check_references(*, stale_days=365, fetch=None, batch_fetch=None, today=None
 
 
 
-def freshness_markdown(report, *, stale_days=365):
-    """Issue-ready Markdown for a ``check_references`` report; first line carries the actionable count."""
+def freshness_markdown(report, *, stale_days=365, acknowledged=None):
+    """Issue-ready Markdown for a ``check_references`` report; first line carries the actionable count.
+
+    Archived repositories already marked ``archived: true`` in the catalog (``acknowledged``) are kept
+    on purpose and are not actionable.
+    """
+    if acknowledged is None:
+        acknowledged = {key for key, ref in reference_catalog()['references'].items() if ref.get('archived')}
     actionable = [row for row in report
-                  if row['status'] in ('archived', 'missing', 'error') or row.get('renamed_to')]
+                  if row['status'] in ('missing', 'error') or row.get('renamed_to')
+                  or (row['status'] == 'archived' and row['id'] not in acknowledged)]
     counts = Counter(row['status'] for row in report)
     lines = [f'<!-- actionable: {len(actionable)} -->',
              f'Automated catalog freshness check: {len(report)} references, '

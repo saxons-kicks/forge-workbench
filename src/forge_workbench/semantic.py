@@ -19,7 +19,7 @@ from pathlib import Path
 from .core import canonical_url, prepare_private_home, read_catalog
 from .references import CATALOG_PATH, effective_references, local_references_path
 
-INDEX_SCHEMA_VERSION = '2'
+INDEX_SCHEMA_VERSION = '3'
 ALL_SOURCES = ('catalog', 'references', 'skills', 'docs', 'handoffs')
 
 
@@ -153,16 +153,29 @@ def _collect_documents(home=None, source='all', project=None):
     return docs
 
 
+# Prefix matching turns short function words into near-universal matches ("a"* hits most documents),
+# so they are dropped unless the query has nothing else.
+_STOPWORDS = frozenset('''
+a an and are as at be by can do for from how i in into is it me my of on or our that the their this to
+use using want we what when where which with you your o os as um uma uns umas de do da dos das em no na
+nos nas para por com como que e meu minha meus minhas se sem ao aos
+'''.split())
+
+
 def _fts_tokens(query):
-    raw = re.findall(r'\w+', str(query or ''), flags=re.UNICODE)
-    return [t for t in raw if t.strip('_')][:12]
+    raw = [t for t in re.findall(r'\w+', str(query or ''), flags=re.UNICODE) if t.strip('_')]
+    meaningful = [t for t in raw if t.lower() not in _STOPWORDS]
+    return (meaningful or raw)[:12]
 
 
 def _fts_query(query, *, operator='AND'):
     tokens = _fts_tokens(query)
     if not tokens:
         return ''
-    return f' {operator} '.join(f'"{t}"*' for t in tokens)
+    # Stemming (porter) handles plurals and verb forms; only the last term stays a prefix so a
+    # query typed incrementally still matches, without short words like "web" matching "webos".
+    terms = [f'"{t}"' for t in tokens[:-1]] + [f'"{tokens[-1]}"*']
+    return f' {operator} '.join(terms)
 
 
 def _serialize(vec):
@@ -247,7 +260,7 @@ _SCHEMA_STATEMENTS = (
     )""",
     """CREATE VIRTUAL TABLE IF NOT EXISTS docs_fts USING fts5(
         title, tags, body, content='docs', content_rowid='id',
-        tokenize='unicode61 remove_diacritics 2'
+        tokenize='porter unicode61 remove_diacritics 2'
     )""",
     """CREATE TRIGGER IF NOT EXISTS docs_ai AFTER INSERT ON docs BEGIN
         INSERT INTO docs_fts(rowid, title, tags, body)
@@ -306,6 +319,16 @@ def _embedding_model():
             from fastembed import TextEmbedding
             _EMBED_MODEL = TextEmbedding()
         return _EMBED_MODEL
+
+
+_BGE_QUERY_INSTRUCTION = 'Represent this sentence for searching relevant passages: '
+
+
+def _embed_query(model, query):
+    """Embed a search query; BGE models expect an instruction prefix on short queries."""
+    name = str(getattr(model, 'model_name', '') or '').lower()
+    text = _BGE_QUERY_INSTRUCTION + query if 'bge' in name else query
+    return next(iter(model.embed([text])))
 
 
 def _rebuild_vectors(conn):
@@ -463,8 +486,11 @@ def _knn_k(source, fetch_limit):
     return fetch_limit if source == 'all' else fetch_limit * 5
 
 
-def _hybrid_rows(conn, fts_query, q_blob, *, source, fetch_limit):
+def _hybrid_rows(conn, fts_query, q_blob, *, source, fetch_limit, fts_all=None):
     """RRF fusion of FTS5 and vector ranks.
+
+    ``fts_all`` (the AND form of the query) adds a third ranked list, so documents that contain every
+    term outrank documents that share only one common word with the query.
 
     Uses UNION ALL + GROUP BY instead of FULL OUTER JOIN (SQLite >= 3.39 only), and applies
     the source filter inside both candidate sets before ranking and fusion.
@@ -489,11 +515,21 @@ def _hybrid_rows(conn, fts_query, q_blob, *, source, fetch_limit):
                 ORDER BY knn.distance LIMIT ?
             )
         ),
+        all_res AS (
+            SELECT rowid, ROW_NUMBER() OVER (ORDER BY score) AS r FROM (
+                SELECT docs_fts.rowid AS rowid, bm25(docs_fts) AS score
+                FROM docs_fts JOIN docs d ON d.id = docs_fts.rowid
+                WHERE docs_fts MATCH ? {src_filter}
+                ORDER BY score LIMIT ?
+            )
+        ),
         fused AS (
             SELECT rowid, SUM(1.0 / (60 + r)) AS score FROM (
                 SELECT rowid, r FROM fts_res
                 UNION ALL
                 SELECT rowid, r FROM vec_res
+                UNION ALL
+                SELECT rowid, r FROM all_res
             ) GROUP BY rowid
         )
         SELECT d.doc_key, d.source, d.title, d.url, d.tags, fused.score
@@ -502,6 +538,7 @@ def _hybrid_rows(conn, fts_query, q_blob, *, source, fetch_limit):
     """
     params = (fts_query, *src_params, fetch_limit,
               q_blob, _knn_k(source, fetch_limit), *src_params, fetch_limit,
+              fts_all or fts_query, *src_params, fetch_limit if fts_all else 0,
               fetch_limit)
     return conn.execute(sql, params).fetchall()
 
@@ -518,8 +555,9 @@ def _query_rows(db_path, query, *, source, limit):
             "SELECT 1 FROM sqlite_master WHERE type='table' AND name='docs_vec'"
         ).fetchone())
         if caps['hybrid_ready'] and has_vec_table:
-            q_vec = next(iter(_embedding_model().embed([query])))
-            return _hybrid_rows(conn, fts_or, _serialize(q_vec), source=source, fetch_limit=fetch_limit), 'hybrid'
+            q_vec = _embed_query(_embedding_model(), query)
+            return _hybrid_rows(conn, fts_or, _serialize(q_vec), source=source, fetch_limit=fetch_limit,
+                                fts_all=fts_and if len(tokens) > 1 else None), 'hybrid'
         source_filter = '' if source == 'all' else 'AND d.source = ?'
         params_tail = (source,) if source != 'all' else ()
         sql = f"""

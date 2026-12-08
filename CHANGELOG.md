@@ -4,6 +4,10 @@
 
 Version `0.4.0rc2` replaces the `0.4.0rc1` identifier, which was already used by the earlier `ai-workbench` candidate.
 
+- Search quality: the FTS index uses the porter stemmer (index schema 3, rebuilt automatically), and English/Portuguese function words are dropped from queries. Only the last term is matched as a prefix, so "web" no longer matches "webos". Hybrid mode adds the query instruction that BGE embedding models expect, and ranks documents that contain every term ahead of those sharing one word. On a 10-query reference benchmark, precision@5 rose from 0.76 to 0.80.
+- Release: the tag gate accepts PEP 440 pre-releases (`vX.Y.ZaN`, `bN`, `rcN`) that match the package version, and the release job publishes them as GitHub pre-releases.
+- Catalog maintenance: 29 reviewed projects added from new GitHub stars, and 7 items rejected privately. Removed 12 references that no longer exist or are blocked (HTTP 404/451/403), plus 3 duplicates that appeared through renames. Updated 5 moved URLs. Archived repositories that are still useful are marked `archived: true`, and the freshness report no longer counts them as actionable. 431 more references record a GitHub-detected SPDX license pinned to the license file at a commit (755 of 1006 in total).
+- Areas now contain everything their profiles install (skills, agents, MCPs, utilities), and a test enforces it.
 - Catalog growth from curated lists:
   - `forge-workbench catalog expand --output FILE` (opt-in, through `gh`) drafts `curate --decisions` entries for projects cited by list-type references. Per list it keeps the most-starred active repositories, plus those cited by several lists. Candidates are deduplicated by the URL GitHub resolves to and against the catalog. It writes nothing to the catalog.
   - References can record `cited_by` (the keys of the catalog lists that cite them). It is validated, carried through `curate --decisions`, backfilled for the 306 list-cited projects, and used as a tie-breaker in reference ordering and the recommend shortlist.

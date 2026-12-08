@@ -128,13 +128,13 @@ class FreshnessMarkdownTest(unittest.TestCase):
             {'id': 'gone', 'url': 'https://github.com/a/d', 'status': 'missing', 'reason': 'HTTP 404'},
             {'id': 'old', 'url': 'https://github.com/a/e', 'status': 'stale', 'renamed_to': None},
         ]
-        body = freshness_markdown(report)
+        body = freshness_markdown(report, acknowledged=set())
         self.assertTrue(body.startswith('<!-- actionable: 2 -->'))
         self.assertIn('| renamed | moved to https://github.com/z/c |', body)
         self.assertIn('| missing | HTTP 404 |', body)
         self.assertNotIn('ok-one', body)
         self.assertNotIn('[old]', body)
-        self.assertTrue(freshness_markdown(report[:1]).startswith('<!-- actionable: 0 -->'))
+        self.assertTrue(freshness_markdown(report[:1], acknowledged=set()).startswith('<!-- actionable: 0 -->'))
 
 
 if __name__ == '__main__':

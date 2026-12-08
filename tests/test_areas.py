@@ -79,6 +79,24 @@ class AreaTests(unittest.TestCase):
             self.assertEqual(main(['recommend',str(project),'--area','marketing','--json']),0)
 
 
+class AreaProfileConsistencyTests(unittest.TestCase):
+    def test_each_area_contains_what_its_profiles_install(self):
+        import json
+        from forge_workbench.areas import catalog
+        from forge_workbench.workbench import registry
+        reg = registry()
+        problems = []
+        for area_id, area in catalog().items():
+            for name in area.get('profiles', []):
+                self.assertIn(name, reg['profiles'], f'{area_id} lists unknown profile {name}')
+                profile = json.loads((Path(__file__).resolve().parents[1] / 'capabilities' / 'profiles' / f'{name}.json').read_text(encoding='utf-8'))
+                for field in ('skills', 'agents', 'mcps', 'utilities'):
+                    missing = sorted(set(profile.get(field, [])) - set(area.get(field, [])))
+                    if missing:
+                        problems.append(f'{area_id}.{field} lacks {missing} from profile {name}')
+        self.assertEqual(problems, [])
+
+
 class AreaBenchmarkTests(unittest.TestCase):
     def test_synthetic_labeled_scenarios_hit_rate_and_advisor(self):
         scenarios = [

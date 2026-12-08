@@ -56,10 +56,15 @@ class ReleaseTagGateTests(unittest.TestCase):
         self.module = load_release_tag_module()
 
     def test_stable_matching_tag_passes(self):
-        self.module['check_tag']('v1.2.3', '1.2.3')
+        self.assertEqual(self.module['check_tag']('v1.2.3', '1.2.3'), 'stable')
 
-    def test_prerelease_mismatch_and_malformed_tags_are_refused(self):
-        cases = [('v0.4.0rc2', '0.4.0rc2'), ('v1.2.4', '1.2.3'), ('1.2.3', '1.2.3'), ('v1.2', '1.2'),
+    def test_pep440_prerelease_matching_tag_passes_as_prerelease(self):
+        for tag in ('v0.4.0rc2', 'v1.0.0a1', 'v2.1.0b3'):
+            with self.subTest(tag=tag):
+                self.assertEqual(self.module['check_tag'](tag, tag[1:]), 'prerelease')
+
+    def test_mismatch_and_malformed_tags_are_refused(self):
+        cases = [('v0.4.0rc2', '0.4.0rc3'), ('v0.4.0rc', '0.4.0rc'), ('v0.4.0.dev1', '0.4.0.dev1'), ('v1.2.4', '1.2.3'), ('1.2.3', '1.2.3'), ('v1.2', '1.2'),
                  ('v1.2.3-beta', '1.2.3-beta'), ('v1.2.3\n', '1.2.3'), ('', '1.2.3'), (None, '1.2.3')]
         for tag, version in cases:
             with self.subTest(tag=tag, version=version), self.assertRaisesRegex(ValueError, 'Refusing release'):
@@ -72,7 +77,9 @@ class ReleaseTagGateTests(unittest.TestCase):
                                  encoding='utf-8')
             main = self.module['main']
             with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
-                self.assertEqual(main(['v2.0.1', '--pyproject', str(pyproject)]), 0)
+                with patch.dict(os.environ, {'GITHUB_OUTPUT': str(Path(directory) / 'out')}):
+                    self.assertEqual(main(['v2.0.1', '--pyproject', str(pyproject)]), 0)
+                self.assertEqual((Path(directory) / 'out').read_text(encoding='utf-8'), 'prerelease=false\n')
                 self.assertEqual(main(['v2.0.2', '--pyproject', str(pyproject)]), 1)
                 self.assertEqual(main(['v2.0.1', '--pyproject', str(Path(directory) / 'missing.toml')]), 1)
 
@@ -89,12 +96,7 @@ class ReleaseTagGateTests(unittest.TestCase):
         version = self.module['read_version'](ROOT / 'pyproject.toml')
         with self.assertRaises(ValueError):
             self.module['check_tag'](f'v{version}.1', version)
-        stable = re.fullmatch(r'\d+\.\d+\.\d+', version) is not None
-        if stable:
-            self.module['check_tag'](f'v{version}', version)
-        else:
-            with self.assertRaises(ValueError):
-                self.module['check_tag'](f'v{version}', version)
+        self.assertIn(self.module['check_tag'](f'v{version}', version), ('stable', 'prerelease'))
 
 
 class McpRegistryTests(unittest.TestCase):

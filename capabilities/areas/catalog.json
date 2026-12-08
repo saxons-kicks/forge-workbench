@@ -126,7 +126,8 @@
       ],
       "skills": [
         "wb-frontend-engineering",
-        "wb-backend-services"
+        "wb-backend-services",
+        "wb-ui-accessibility"
       ],
       "agents": [
         "frontend-engineer",
@@ -134,7 +135,9 @@
       ],
       "mcps": [
         "playwright",
-        "context7"
+        "context7",
+        "chrome-devtools",
+        "github"
       ],
       "plugins": [
         "figma",
@@ -142,7 +145,11 @@
       ],
       "utilities": [
         "node",
-        "docker"
+        "docker",
+        "npm",
+        "playwright",
+        "python",
+        "curl"
       ]
     },
     "api-integration": {
@@ -213,20 +220,26 @@
       ],
       "skills": [
         "wb-extension-mv3",
-        "wb-ui-accessibility"
+        "wb-ui-accessibility",
+        "wb-board-snapshots"
       ],
       "agents": [
-        "browser-engineer"
+        "browser-engineer",
+        "qa-strategist",
+        "code-reviewer"
       ],
       "mcps": [
         "chrome-devtools",
-        "playwright"
+        "playwright",
+        "azure-devops"
       ],
       "plugins": [
         "github"
       ],
       "utilities": [
-        "node"
+        "node",
+        "chrome-devtools-cli",
+        "git"
       ]
     },
     "mobile-app": {
@@ -259,17 +272,21 @@
         "wb-android-reverse-engineering"
       ],
       "agents": [
-        "mobile-engineer"
+        "mobile-engineer",
+        "qa-strategist",
+        "release-auditor"
       ],
       "mcps": [
-        "context7"
+        "context7",
+        "github"
       ],
       "plugins": [
         "figma"
       ],
       "utilities": [
         "gradle",
-        "adb"
+        "adb",
+        "git"
       ]
     },
     "desktop": {
@@ -401,10 +418,14 @@
       ],
       "skills": [
         "wb-pr-release",
-        "wb-deployment-operations"
+        "wb-deployment-operations",
+        "wb-repo-intake",
+        "wb-test-planning",
+        "wb-project-continuity"
       ],
       "agents": [
-        "release-auditor"
+        "release-auditor",
+        "root-cause-debugger"
       ],
       "mcps": [
         "github",
@@ -415,7 +436,10 @@
       ],
       "utilities": [
         "git",
-        "docker"
+        "docker",
+        "gh",
+        "node",
+        "python"
       ]
     },
     "cloud-infrastructure": {
@@ -748,13 +772,17 @@
       "skills": [
         "wb-vulkan-frame-pacing",
         "wb-shader-cache-triage",
-        "wb-gameplay-acceptance"
+        "wb-gameplay-acceptance",
+        "wb-reverse-engineering"
       ],
       "agents": [
-        "graphics-performance"
+        "graphics-performance",
+        "reverse-engineer",
+        "release-auditor"
       ],
       "mcps": [
-        "github"
+        "github",
+        "context7"
       ],
       "plugins": [
         "github"
@@ -762,7 +790,10 @@
       "utilities": [
         "vulkaninfo",
         "renderdoc",
-        "scskiller"
+        "scskiller",
+        "vulkan-validation-layers",
+        "ffmpeg",
+        "git"
       ]
     },
     "ai-automation": {
@@ -801,10 +832,14 @@
       "skills": [
         "wb-capability-curation",
         "wb-ai-evaluation",
-        "wb-llm-redteam"
+        "wb-llm-redteam",
+        "wb-repo-intake",
+        "wb-debug-rigorous",
+        "wb-context-handoff"
       ],
       "agents": [
-        "triage-orchestrator"
+        "triage-orchestrator",
+        "code-reviewer"
       ],
       "mcps": [
         "context7",
@@ -817,7 +852,9 @@
       ],
       "utilities": [
         "python",
-        "node"
+        "node",
+        "git",
+        "gh"
       ]
     },
     "data-engineering": {

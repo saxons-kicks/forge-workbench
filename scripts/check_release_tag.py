@@ -1,7 +1,8 @@
-"""Gate for release tags: only stable ``vX.Y.Z`` tags that equal the package version may be released.
+"""Gate for release tags: ``vX.Y.Z`` or a PEP 440 pre-release ``vX.Y.Z(a|b|rc)N`` equal to the package version.
 
 Usage: ``python scripts/check_release_tag.py TAG [--pyproject PATH]`` (``TAG`` defaults to ``$TAG``).
-Exit status: 0 when the tag is releasable, 1 when it is refused, 2 on usage errors.
+Exit status: 0 when the tag is releasable, 1 when it is refused, 2 on usage errors. When ``$GITHUB_OUTPUT``
+is set, ``prerelease=true|false`` is appended to it so the workflow can mark the GitHub release.
 """
 import argparse
 import os
@@ -9,7 +10,7 @@ import re
 import sys
 from pathlib import Path
 
-STABLE_TAG = re.compile(r'v\d+\.\d+\.\d+')
+RELEASE_TAG = re.compile(r'v\d+\.\d+\.\d+(?P<pre>(?:a|b|rc)\d+)?')
 VERSION_LINE = re.compile(r'''^version\s*=\s*(["'])(?P<version>[^"']+)\1\s*(?:#.*)?$''')
 
 
@@ -38,9 +39,12 @@ def read_version(pyproject):
 
 
 def check_tag(tag, version):
-    """Raise ``ValueError`` unless ``tag`` is a stable tag matching ``version`` exactly."""
-    if not STABLE_TAG.fullmatch(tag or '') or tag != f'v{version}':
-        raise ValueError(f'Refusing release for {tag}: expected a stable tag matching package version {version}')
+    """Return ``'prerelease'`` or ``'stable'``; raise ``ValueError`` unless ``tag`` matches ``version`` exactly."""
+    match = RELEASE_TAG.fullmatch(tag or '')
+    if not match or tag != f'v{version}':
+        raise ValueError(f'Refusing release for {tag}: expected vX.Y.Z or vX.Y.Z(a|b|rc)N matching '
+                         f'package version {version}')
+    return 'prerelease' if match.group('pre') else 'stable'
 
 
 def main(argv=None):
@@ -51,11 +55,15 @@ def main(argv=None):
     if not args.tag:
         parser.error('a tag is required (argument or $TAG)')
     try:
-        check_tag(args.tag, read_version(args.pyproject))
+        kind = check_tag(args.tag, read_version(args.pyproject))
     except (OSError, ValueError) as error:
         print(error, file=sys.stderr)
         return 1
-    print(f'Tag {args.tag} matches the package version.')
+    output = os.environ.get('GITHUB_OUTPUT')
+    if output:
+        with open(output, 'a', encoding='utf-8') as handle:
+            handle.write(f"prerelease={'true' if kind == 'prerelease' else 'false'}\n")
+    print(f'Tag {args.tag} matches the package version ({kind}).')
     return 0
 
 
