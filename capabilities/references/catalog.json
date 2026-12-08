@@ -20600,6 +20600,934 @@
         "source": "https://github.com/Usagi-org/ai-goofish-monitor/blob/b1e30162da05870cf4d89a7598703b2f0b11f9b0/README.md",
         "checked": "2026-12-08"
       }
+    },
+    "google-gemini-gemini-cli": {
+      "title": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-claude-code, sickn33/agentic-awesome-skills",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "cited_by": [
+        "jqueryscript-awesome-claude-code",
+        "sickn33-agentic-awesome-skills"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/google-gemini/gemini-cli/blob/47337ee168e88a99efc7a3f88fefcb539156d9e6/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions macOS and Linux; refers to Claude Code, Codex, Gemini CLI and MCP clients; mentions Node.js; shows installation through npm/npx and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/google-gemini/gemini-cli/blob/47337ee168e88a99efc7a3f88fefcb539156d9e6/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "github-spec-kit": {
+      "title": "github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation",
+        "product-management"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by claude-code-best-practice",
+      "description": "💫 Toolkit to help you get started with SDD or any other process!",
+      "cited_by": [
+        "shanraisshan-claude-code-best-practice"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/github/spec-kit/blob/80556f5d4e9c12ae1d0ea99118ce8d28495245b3/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; refers to GitHub Copilot; mentions Python; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/github/spec-kit/blob/80556f5d4e9c12ae1d0ea99118ce8d28495245b3/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "fission-ai-openspec": {
+      "title": "Fission-AI/OpenSpec",
+      "url": "https://github.com/Fission-AI/OpenSpec",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation",
+        "product-management"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by claude-code-best-practice",
+      "description": "Spec-driven development (SDD) for AI coding assistants.",
+      "cited_by": [
+        "shanraisshan-claude-code-best-practice"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/Fission-AI/OpenSpec/blob/7413e4142d8e1639f03dd718f654b771cc2b874d/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; refers to Codex; mentions Python and Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/Fission-AI/OpenSpec/blob/7413e4142d8e1639f03dd718f654b771cc2b874d/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "bmad-code-org-bmad-method": {
+      "title": "bmad-code-org/BMAD-METHOD",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "product-management"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by claude-code-best-practice",
+      "description": "Breakthrough Method for Agile Ai Driven Development",
+      "cited_by": [
+        "shanraisshan-claude-code-best-practice"
+      ],
+      "compatibility": {
+        "claim": "The README refers to Claude Code, Codex, Cursor and GitHub Copilot; mentions Python and Node.js; shows installation through pip and npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/bmad-code-org/BMAD-METHOD/blob/5b9138e610fb5f9d16e302b4be3f5f031f440864/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "unslothai-unsloth": {
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by sickn33/agentic-awesome-skills, vinta/awesome-python",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "cited_by": [
+        "sickn33-agentic-awesome-skills",
+        "vinta-awesome-python"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/unslothai/unsloth/blob/c29f5bd7bb6fa74a24be62f1ddbaf5ba0795d560/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; refers to Claude Code, Codex, OpenCode and MCP clients; mentions Python and NVIDIA CUDA GPUs; shows installation through pip, Docker and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/unslothai/unsloth/blob/c29f5bd7bb6fa74a24be62f1ddbaf5ba0795d560/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "mintplex-labs-anything-llm": {
+      "title": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-selfhosted/awesome-selfhosted",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "cited_by": [
+        "awesome-selfhosted-awesome-selfhosted"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/Mintplex-Labs/anything-llm/blob/6addb45d6659a573e35d7b33794d2e9e81c7e0ba/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux and Android; refers to MCP clients; mentions Node.js, NVIDIA CUDA GPUs and Chrome or Firefox extensions; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/Mintplex-Labs/anything-llm/blob/6addb45d6659a573e35d7b33794d2e9e81c7e0ba/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "chromedevtools-chrome-devtools-mcp": {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation",
+        "qa-testing",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-reverse-engineering (morluto), Awesome-REA",
+      "description": "Chrome DevTools for coding agents",
+      "cited_by": [
+        "morluto-awesome-reverse-engineering",
+        "reacher-z-awesome-rea"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/df9c2410fd016eb67514afb07f5b2d8c548b6cc7/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Android; refers to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot and MCP clients; mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/df9c2410fd016eb67514afb07f5b2d8c548b6cc7/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "anthropics-knowledge-work-plugins": {
+      "title": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by aicodedecode/awesome-muse-skills, awesome-claude-code",
+      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "cited_by": [
+        "aicodedecode-awesome-muse-skills",
+        "jqueryscript-awesome-claude-code"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/anthropics/knowledge-work-plugins/blob/dd766e19e97d2aec04c83df34fbde08760e13171/LICENSE",
+      "compatibility": {
+        "claim": "The README refers to Claude Code and MCP clients. Not tested by Workbench.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/blob/dd766e19e97d2aec04c83df34fbde08760e13171/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "vercel-labs-agent-skills": {
+      "title": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by aicodedecode/awesome-muse-skills, awesome-claude-code (+1)",
+      "description": "Vercel's official collection of agent skills",
+      "cited_by": [
+        "aicodedecode-awesome-muse-skills",
+        "jqueryscript-awesome-claude-code",
+        "sickn33-agentic-awesome-skills"
+      ],
+      "compatibility": {
+        "claim": "The README mentions Android and iOS; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "openai-skills": {
+      "title": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by aicodedecode/awesome-muse-skills, sickn33/agentic-awesome-skills",
+      "description": "Skills Catalog for Codex",
+      "cited_by": [
+        "aicodedecode-awesome-muse-skills",
+        "sickn33-agentic-awesome-skills"
+      ],
+      "compatibility": {
+        "claim": "The README refers to Codex. Not tested by Workbench.",
+        "source": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "huggingface-skills": {
+      "title": "huggingface/skills",
+      "url": "https://github.com/huggingface/skills",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by aicodedecode/awesome-muse-skills, awesome-claude-code (+1)",
+      "description": "Give your agents the power of the Hugging Face ecosystem",
+      "cited_by": [
+        "aicodedecode-awesome-muse-skills",
+        "jqueryscript-awesome-claude-code",
+        "sickn33-agentic-awesome-skills"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/huggingface/skills/blob/8ab9f63527603e0422cbc81aa275a1c11dcffa64/LICENSE",
+      "compatibility": {
+        "claim": "The README refers to Claude Code, Codex, Gemini CLI, Cursor and MCP clients; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/huggingface/skills/blob/8ab9f63527603e0422cbc81aa275a1c11dcffa64/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "google-gemini-gemini-skills": {
+      "title": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by aicodedecode/awesome-muse-skills, awesome-claude-code (+1)",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "cited_by": [
+        "aicodedecode-awesome-muse-skills",
+        "jqueryscript-awesome-claude-code",
+        "sickn33-agentic-awesome-skills"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/google-gemini/gemini-skills/blob/4f9ba8fd7796074d3818b8f4bd16891687e89c09/LICENSE",
+      "compatibility": {
+        "claim": "The README refers to Claude Code, Codex, Cursor and MCP clients; mentions Python; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/google-gemini/gemini-skills/blob/4f9ba8fd7796074d3818b8f4bd16891687e89c09/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "microsoft-skills": {
+      "title": "microsoft/skills",
+      "url": "https://github.com/microsoft/skills",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by aicodedecode/awesome-muse-skills, awesome-claude-code (+1)",
+      "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
+      "cited_by": [
+        "aicodedecode-awesome-muse-skills",
+        "jqueryscript-awesome-claude-code",
+        "sickn33-agentic-awesome-skills"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/microsoft/skills/blob/97ff865966d669c47be27703977f30df64d3533b/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows; refers to GitHub Copilot, OpenCode and MCP clients; mentions Python, Node.js, Java, .NET and Rust; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/microsoft/skills/blob/97ff865966d669c47be27703977f30df64d3533b/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "czlonkowski-n8n-mcp": {
+      "title": "czlonkowski/n8n-mcp",
+      "url": "https://github.com/czlonkowski/n8n-mcp",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation",
+        "api-integration"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-claude-code-toolkit",
+      "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
+      "cited_by": [
+        "rohitg00-awesome-claude-code-toolkit"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/czlonkowski/n8n-mcp/blob/12fa823e7c5053fb3d739394ac2cb81400688846/LICENSE",
+      "compatibility": {
+        "claim": "The README refers to Claude Code, Codex, Cursor, GitHub Copilot and MCP clients; mentions Python; shows installation through npm/npx and Docker. Not tested by Workbench.",
+        "source": "https://github.com/czlonkowski/n8n-mcp/blob/12fa823e7c5053fb3d739394ac2cb81400688846/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "awslabs-mcp": {
+      "title": "awslabs/mcp",
+      "url": "https://github.com/awslabs/mcp",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "cloud-infrastructure"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-mcp-servers",
+      "description": "Open source MCP Servers for AWS",
+      "cited_by": [
+        "punkpeye-awesome-mcp-servers"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/awslabs/mcp/blob/73a2390ebe59b08e1c0750dae2dca59a689d17a5/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; refers to Claude Code, Cursor, GitHub Copilot and MCP clients; mentions Python and .NET; shows installation through pip and npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/awslabs/mcp/blob/73a2390ebe59b08e1c0750dae2dca59a689d17a5/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "browsermcp-mcp": {
+      "title": "BrowserMCP/mcp",
+      "url": "https://github.com/BrowserMCP/mcp",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation",
+        "qa-testing"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-mcp-servers",
+      "description": "Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser",
+      "cited_by": [
+        "punkpeye-awesome-mcp-servers"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/BrowserMCP/mcp/blob/a51ddc4ee2210b102468a52b114e6f00e5bd206e/LICENSE",
+      "compatibility": {
+        "claim": "The README refers to Claude Code, Codex, Cursor and MCP clients; mentions Node.js and Chrome or Firefox extensions; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/BrowserMCP/mcp/blob/a51ddc4ee2210b102468a52b114e6f00e5bd206e/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "voltagent-awesome-codex-subagents": {
+      "title": "VoltAgent/awesome-codex-subagents",
+      "url": "https://github.com/VoltAgent/awesome-codex-subagents",
+      "category": "agent-tooling",
+      "kind": "list",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by VoltAgent/awesome-claude-code-subagents",
+      "description": "A collection of 130+ specialized Codex subagents covering a wide range of development use cases.",
+      "cited_by": [
+        "voltagent-awesome-claude-code-subagents"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/VoltAgent/awesome-codex-subagents/blob/9abe3279a0aa4ee518381af800ca1062398f5433/LICENSE"
+    },
+    "e2b-dev-awesome-ai-agents": {
+      "title": "e2b-dev/awesome-ai-agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "category": "agent-tooling",
+      "kind": "list",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-claude-code-toolkit",
+      "description": "A list of AI autonomous agents",
+      "cited_by": [
+        "rohitg00-awesome-claude-code-toolkit"
+      ]
+    },
+    "iofficeai-aionui": {
+      "title": "iOfficeAI/AionUi",
+      "url": "https://github.com/iOfficeAI/AionUi",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-claude-code-toolkit",
+      "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
+      "cited_by": [
+        "rohitg00-awesome-claude-code-toolkit"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; refers to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode and MCP clients; mentions Python, Java and Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "yusufkaraaslan-skill-seekers": {
+      "title": "yusufkaraaslan/Skill_Seekers",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by ComposioHQ/awesome-claude-skills",
+      "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+      "cited_by": [
+        "composiohq-awesome-claude-skills"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/7c9da8f5baeb99c1e99f73641eb5ff51ed4b6d23/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions macOS; refers to Claude Code, Codex, Cursor, GitHub Copilot, OpenCode and MCP clients; mentions Python; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/7c9da8f5baeb99c1e99f73641eb5ff51ed4b6d23/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "vibrantlabsai-ragas": {
+      "title": "vibrantlabsai/ragas",
+      "url": "https://github.com/vibrantlabsai/ragas",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation",
+        "qa-testing"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by llm-course",
+      "description": "Supercharge Your LLM Application Evaluations 🚀",
+      "cited_by": [
+        "mlabonne-llm-course"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/vibrantlabsai/ragas/blob/8c63f10d500c44efbf24fdb9e2920de2104c321c/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/vibrantlabsai/ragas/blob/8c63f10d500c44efbf24fdb9e2920de2104c321c/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "eleutherai-lm-evaluation-harness": {
+      "title": "EleutherAI/lm-evaluation-harness",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation",
+        "qa-testing"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by llm-course",
+      "description": "A framework for few-shot evaluation of language models.",
+      "cited_by": [
+        "mlabonne-llm-course"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/EleutherAI/lm-evaluation-harness/blob/4490c7bfd2444febf50103c5b607927ae80ea80b/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; mentions Python and NVIDIA CUDA GPUs; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/EleutherAI/lm-evaluation-harness/blob/4490c7bfd2444febf50103c5b607927ae80ea80b/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "dottxt-ai-outlines": {
+      "title": "dottxt-ai/outlines",
+      "url": "https://github.com/dottxt-ai/outlines",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by llm-course",
+      "description": "Structured Outputs",
+      "cited_by": [
+        "mlabonne-llm-course"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/dottxt-ai/outlines/blob/38a453c85ec108ab2e4e90c0323b94bebc386f06/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions iOS; mentions Python and NVIDIA CUDA GPUs; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/dottxt-ai/outlines/blob/38a453c85ec108ab2e4e90c0323b94bebc386f06/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "mnfst-llm-gateway": {
+      "title": "mnfst/llm-gateway",
+      "url": "https://github.com/mnfst/llm-gateway",
+      "category": "llm-gateways",
+      "kind": "tool",
+      "areas": [
+        "ai-automation",
+        "api-integration"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-claude-code (+1)",
+      "description": "Open Source LLM Gateway 🦚",
+      "cited_by": [
+        "awesome-selfhosted-awesome-selfhosted",
+        "jqueryscript-awesome-claude-code",
+        "runacapital-awesome-oss-alternatives"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/mnfst/llm-gateway/blob/f22ccd366bd313df7a780b9b2fe9437da57ecee0/LICENSE",
+      "compatibility": {
+        "claim": "The README refers to Codex, GitHub Copilot and OpenCode; mentions NVIDIA CUDA GPUs. Not tested by Workbench.",
+        "source": "https://github.com/mnfst/llm-gateway/blob/f22ccd366bd313df7a780b9b2fe9437da57ecee0/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "shareai-lab-learn-claude-code": {
+      "title": "shareAI-lab/learn-claude-code",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "category": "llm-learning",
+      "kind": "course",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by hesreallyhim/awesome-claude-code, awesome-claude-code",
+      "description": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
+      "cited_by": [
+        "hesreallyhim-awesome-claude-code",
+        "jqueryscript-awesome-claude-code"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/shareAI-lab/learn-claude-code/blob/448c75bb596917ad196cc1fb7558f459c5c50fdd/LICENSE"
+    },
+    "rasbt-reasoning-from-scratch": {
+      "title": "rasbt/reasoning-from-scratch",
+      "url": "https://github.com/rasbt/reasoning-from-scratch",
+      "category": "llm-learning",
+      "kind": "course",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by build-your-own-x",
+      "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
+      "cited_by": [
+        "codecrafters-io-build-your-own-x"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/rasbt/reasoning-from-scratch/blob/4a43236459670b92989a5771a9ca31c506ab0c9c/LICENSE"
+    },
+    "zebbern-claude-code-guide": {
+      "title": "zebbern/claude-code-guide",
+      "url": "https://github.com/zebbern/claude-code-guide",
+      "category": "llm-learning",
+      "kind": "guide",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by hesreallyhim/awesome-claude-code, awesome-claude-code (+1)",
+      "description": "Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!",
+      "cited_by": [
+        "hesreallyhim-awesome-claude-code",
+        "jqueryscript-awesome-claude-code",
+        "sickn33-agentic-awesome-skills"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/zebbern/claude-code-guide/blob/45fa078aff0dd83580d3f09c902c080df8f6a313/LICENSE"
+    },
+    "ykdojo-claude-code-tips": {
+      "title": "ykdojo/claude-code-tips",
+      "url": "https://github.com/ykdojo/claude-code-tips",
+      "category": "llm-learning",
+      "kind": "guide",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by ComposioHQ/awesome-claude-skills, awesome-claude-code",
+      "description": "45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for",
+      "cited_by": [
+        "composiohq-awesome-claude-skills",
+        "jqueryscript-awesome-claude-code"
+      ]
+    },
+    "danielmiessler-seclists": {
+      "title": "danielmiessler/SecLists",
+      "url": "https://github.com/danielmiessler/SecLists",
+      "category": "red-team",
+      "kind": "repository",
+      "areas": [
+        "security"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by Hack-with-Github/Awesome-Hacking, trimstray/the-book-of-secret-knowledge",
+      "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensi",
+      "cited_by": [
+        "hack-with-github-awesome-hacking",
+        "trimstray-the-book-of-secret-knowledge"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/danielmiessler/SecLists/blob/d768eca266c5332ba677e03db1a7f4b41e4e1eb4/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Linux. Not tested by Workbench.",
+        "source": "https://github.com/danielmiessler/SecLists/blob/d768eca266c5332ba677e03db1a7f4b41e4e1eb4/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "owasp-cheatsheetseries": {
+      "title": "OWASP/CheatSheetSeries",
+      "url": "https://github.com/OWASP/CheatSheetSeries",
+      "category": "review-security",
+      "kind": "guide",
+      "areas": [
+        "security"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by Hack-with-Github/Awesome-Hacking",
+      "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
+      "cited_by": [
+        "hack-with-github-awesome-hacking"
+      ],
+      "license": "CC-BY-SA-4.0.",
+      "license_source": "https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/LICENSE.md"
+    },
+    "analysis-tools-dev-static-analysis": {
+      "title": "analysis-tools-dev/static-analysis",
+      "url": "https://github.com/analysis-tools-dev/static-analysis",
+      "category": "review-security",
+      "kind": "list",
+      "areas": [
+        "security",
+        "qa-testing"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by Hack-with-Github/Awesome-Hacking, trimstray/the-book-of-secret-knowledge (+1)",
+      "description": "⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.",
+      "cited_by": [
+        "hack-with-github-awesome-hacking",
+        "trimstray-the-book-of-secret-knowledge",
+        "vinta-awesome-python"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/analysis-tools-dev/static-analysis/blob/e3d50ece11ce17fc0a2600f13084a1b466d54a56/LICENSE"
+    },
+    "bittersecurity-decepticon": {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "category": "red-team",
+      "kind": "tool",
+      "areas": [
+        "security",
+        "ai-automation"
+      ],
+      "risk": [
+        "authorized-only",
+        "experimental"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by Awesome-REA",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "cited_by": [
+        "reacher-z-awesome-rea"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/BitterSecurity/Decepticon/blob/a3fa57b60a23b47c17afd15adfd63a49b78bb032/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; refers to Claude Code, Codex, Gemini CLI, GitHub Copilot and MCP clients; mentions Python, NVIDIA CUDA GPUs and Rust; shows installation through pip and Docker. Not tested by Workbench.",
+        "source": "https://github.com/BitterSecurity/Decepticon/blob/a3fa57b60a23b47c17afd15adfd63a49b78bb032/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "mandiant-flare-vm": {
+      "title": "mandiant/flare-vm",
+      "url": "https://github.com/mandiant/flare-vm",
+      "category": "re-tools",
+      "kind": "tool",
+      "areas": [
+        "reverse-engineering",
+        "security"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-reverse-engineering (morluto)",
+      "description": "A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.",
+      "cited_by": [
+        "morluto-awesome-reverse-engineering"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/mandiant/flare-vm/blob/5dc321d336f2d1b0c77343bdfd8cd3ac01ba1b37/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Windows. Not tested by Workbench.",
+        "source": "https://github.com/mandiant/flare-vm/blob/5dc321d336f2d1b0c77343bdfd8cd3ac01ba1b37/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "bpftrace-bpftrace": {
+      "title": "bpftrace/bpftrace",
+      "url": "https://github.com/bpftrace/bpftrace",
+      "category": "re-tools",
+      "kind": "tool",
+      "areas": [
+        "reverse-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by awesome-reverse-engineering (morluto), trimstray/the-book-of-secret-knowledge",
+      "description": "High-level tracing language for Linux",
+      "cited_by": [
+        "morluto-awesome-reverse-engineering",
+        "trimstray-the-book-of-secret-knowledge"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/bpftrace/bpftrace/blob/c2914b4381b056e3599a602fababcb9966bbf5c3/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/bpftrace/bpftrace/blob/c2914b4381b056e3599a602fababcb9966bbf5c3/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "n64recomp-n64recomp": {
+      "title": "N64Recomp/N64Recomp",
+      "url": "https://github.com/N64Recomp/N64Recomp",
+      "category": "gaming",
+      "kind": "tool",
+      "areas": [
+        "recompilation",
+        "game-port",
+        "reverse-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-08",
+      "group": "Cited by Awesome-REA",
+      "description": "Tool to statically recompile N64 games into native executables",
+      "cited_by": [
+        "reacher-z-awesome-rea"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/N64Recomp/N64Recomp/blob/598ce2080004a5672d604dceadbda436045307b7/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows. Not tested by Workbench.",
+        "source": "https://github.com/N64Recomp/N64Recomp/blob/598ce2080004a5672d604dceadbda436045307b7/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "zelda64recomp-zelda64recomp": {
+      "title": "Zelda64Recomp/Zelda64Recomp",
+      "url": "https://github.com/Zelda64Recomp/Zelda64Recomp",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "recompilation",
+        "game-port"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by SubmitGame/awesome-decomp-games, yibie/awesome-rea",
+      "description": "Static recompilation of Majora's Mask (and soon Ocarina of Time) for PC (Windows/Linux/Mac)",
+      "cited_by": [
+        "submitgame-awesome-decomp-games",
+        "yibie-awesome-rea"
+      ],
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/Zelda64Recomp/Zelda64Recomp/blob/b65c482ed672258eb684ab94a4e8c8aa662615ee/COPYING",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; mentions NVIDIA CUDA GPUs; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/Zelda64Recomp/Zelda64Recomp/blob/b65c482ed672258eb684ab94a4e8c8aa662615ee/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "zeldaret-oot": {
+      "title": "zeldaret/oot",
+      "url": "https://github.com/zeldaret/oot",
+      "category": "re-tools",
+      "kind": "repository",
+      "areas": [
+        "decompilation",
+        "reverse-engineering"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by SubmitGame/awesome-decomp-games, yibie/awesome-rea",
+      "description": "Decompilation of The Legend of Zelda: Ocarina of Time",
+      "cited_by": [
+        "submitgame-awesome-decomp-games",
+        "yibie-awesome-rea"
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; mentions Python; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/zeldaret/oot/blob/62a67e2fecc66386f054973d9557dc327da90e30/README.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "quantconnect-lean": {
+      "title": "QuantConnect/Lean",
+      "url": "https://github.com/QuantConnect/Lean",
+      "category": "quant-finance",
+      "kind": "tool",
+      "areas": [
+        "quant-finance",
+        "backend"
+      ],
+      "risk": [
+        "financial-risk"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by paperswithbacktest/awesome-systematic-trading, awesome-quant",
+      "description": "Lean Algorithmic Trading Engine by QuantConnect (Python, C#)",
+      "cited_by": [
+        "paperswithbacktest-awesome-systematic-trading",
+        "wilsonfreitas-awesome-quant"
+      ],
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/QuantConnect/Lean/blob/58c3d0e53eae4e39b51afab36c58bba6a5fdd680/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS and Linux; mentions Python and .NET; shows installation through pip and prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/QuantConnect/Lean/blob/58c3d0e53eae4e39b51afab36c58bba6a5fdd680/readme.md",
+        "checked": "2026-12-08"
+      }
+    },
+    "virattt-ai-hedge-fund": {
+      "title": "virattt/ai-hedge-fund",
+      "url": "https://github.com/virattt/ai-hedge-fund",
+      "category": "quant-finance",
+      "kind": "repository",
+      "areas": [
+        "quant-finance",
+        "ai-automation"
+      ],
+      "risk": [
+        "financial-risk",
+        "experimental"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by paperswithbacktest/awesome-systematic-trading",
+      "description": "An AI Hedge Fund Team",
+      "cited_by": [
+        "paperswithbacktest-awesome-systematic-trading"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/LICENSE"
+    },
+    "stefan-jansen-machine-learning-for-trading": {
+      "title": "stefan-jansen/machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "quant-finance",
+      "kind": "course",
+      "areas": [
+        "quant-finance"
+      ],
+      "risk": [
+        "financial-risk"
+      ],
+      "reviewed": "2026-12-08",
+      "group": "Cited by paperswithbacktest/awesome-systematic-trading, awesome-quant",
+      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
+      "cited_by": [
+        "paperswithbacktest-awesome-systematic-trading",
+        "wilsonfreitas-awesome-quant"
+      ],
+      "license": "MIT.",
+      "license_source": "https://github.com/stefan-jansen/machine-learning-for-trading/blob/845641f6f94629dbff477a8e4746c75eda75e390/LICENSE"
     }
   }
 }
