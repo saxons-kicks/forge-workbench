@@ -583,7 +583,7 @@
     },
     "egonex-ai-understand-anything": {
       "title": "Understand-Anything",
-      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
       "category": "agent-tooling",
       "kind": "repository",
       "areas": [
@@ -592,14 +592,14 @@
       "risk": [],
       "group": "Code understanding",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-      "reviewed": "2026-11-29",
+      "reviewed": "2026-12-15",
       "compatibility": {
         "claim": "Understand Anything offers a native Claude Code plugin and documents integration with Codex, Cursor and Gemini CLI.",
-        "source": "https://github.com/Egonex-AI/Understand-Anything/blob/b232f356446295e4eaa05b9b285e08ce5cd5e8a0/README.md",
-        "checked": "2026-11-29"
+        "source": "https://github.com/KnowifyLab/Understand-Anything/blob/e9cf0198834776e2f63310cb4c160107a194d07b/README.md",
+        "checked": "2026-12-15"
       },
       "license": "MIT.",
-      "license_source": "https://github.com/Egonex-AI/Understand-Anything/blob/b232f356446295e4eaa05b9b285e08ce5cd5e8a0/LICENSE"
+      "license_source": "https://github.com/KnowifyLab/Understand-Anything/blob/e9cf0198834776e2f63310cb4c160107a194d07b/LICENSE"
     },
     "storytold-craft-anything": {
       "title": "craft-anything",
@@ -4869,17 +4869,22 @@
       }
     },
     "recomp-launcher": {
-      "title": "RecompLauncher",
-      "url": "https://recomplauncher.com/",
+      "title": "elripalda/RecompLauncher",
+      "url": "https://github.com/elripalda/RecompLauncher",
       "category": "pc-gaming",
-      "kind": "site",
+      "kind": "repository",
       "areas": [
-        "game-port"
+        "game-port",
+        "recompilation"
       ],
       "risk": [
         "licensing-check"
       ],
-      "group": "Launchers/catalogs (verify content licensing)"
+      "group": "Launchers/catalogs (verify content licensing)",
+      "description": "PC static recompilation launcher to find, install, update and play PC recomps from one place.",
+      "reviewed": "2026-12-15",
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/elripalda/RecompLauncher/blob/87a643135dd8b728278515a7f212109e6c9d1b91/LICENSE"
     },
     "openportsgames-android": {
       "title": "OpenPortsGames — Android ports",
@@ -21528,6 +21533,767 @@
       ],
       "license": "MIT.",
       "license_source": "https://github.com/stefan-jansen/machine-learning-for-trading/blob/845641f6f94629dbff477a8e4746c75eda75e390/LICENSE"
+    },
+    "airbnb-lottie-web": {
+      "title": "airbnb/lottie-web",
+      "url": "https://github.com/airbnb/lottie-web",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "mobile-app",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Render After Effects animations natively on Web, Android, iOS and React Native.",
+      "license_source": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/LICENSE.md"
+    },
+    "amir1376-ab-download-manager": {
+      "title": "amir1376/ab-download-manager",
+      "url": "https://github.com/amir1376/ab-download-manager",
+      "category": "desktop-tools",
+      "kind": "tool",
+      "areas": [
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "Apache-2.0.",
+      "description": "Cross-platform Kotlin desktop download manager designed to accelerate downloads.",
+      "license_source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/LICENSE"
+    },
+    "aykutucesai-motionforge": {
+      "title": "aykutucesai/motionforge",
+      "url": "https://github.com/aykutucesai/motionforge",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Open-source AI motion design toolkit built for coding agents.",
+      "license_source": "https://github.com/aykutucesai/motionforge/blob/a7e53dfdb64feadc0813c5f982595f51ae99bef5/LICENSE"
+    },
+    "berlified-video-skills": {
+      "title": "berlified/video-skills",
+      "url": "https://github.com/berlified/video-skills",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Collection of Claude skills for producing vertical 9:16 explainer videos in distinct visual styles.",
+      "license_source": "https://github.com/berlified/video-skills/blob/1502681c1ca77847012208ac321247a35c2e8204/LICENSE"
+    },
+    "bevyengine-bevy": {
+      "title": "bevyengine/bevy",
+      "url": "https://github.com/bevyengine/bevy",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT (dual-licensed MIT OR Apache-2.0).",
+      "description": "Data-driven ECS game engine built in Rust.",
+      "license_source": "https://github.com/bevyengine/bevy/blob/a4caf9f0a0975d18427011840ffe9dd5792e4459/LICENSE-MIT"
+    },
+    "calinou-awesome-gamedev": {
+      "title": "Calinou/awesome-gamedev",
+      "url": "https://github.com/Calinou/awesome-gamedev",
+      "category": "gaming",
+      "kind": "list",
+      "areas": [
+        "game-port",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "CC-BY-SA-4.0.",
+      "description": "Curated list of free-software and free-culture resources for game development.",
+      "license_source": "https://github.com/Calinou/awesome-gamedev/blob/9918eea4f16a122e86df4e1176b1346ea8a22aac/LICENSE.md"
+    },
+    "chr15m-jsfxr": {
+      "title": "chr15m/jsfxr",
+      "url": "https://github.com/chr15m/jsfxr",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "frontend",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "Unlicense.",
+      "description": "JavaScript retro 8-bit sound effects generator library.",
+      "license_source": "https://github.com/chr15m/jsfxr/blob/b7b6aa27d62f8f356db267276bf54b451555c49d/UNLICENSE"
+    },
+    "coding-solo-godot-mcp": {
+      "title": "Coding-Solo/godot-mcp",
+      "url": "https://github.com/Coding-Solo/godot-mcp",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "MCP server for interfacing with the Godot editor, running projects and capturing debug output.",
+      "license_source": "https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/LICENSE"
+    },
+    "coqui-ai-tts": {
+      "title": "coqui-ai/TTS",
+      "url": "https://github.com/coqui-ai/TTS",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-15",
+      "license": "MPL-2.0.",
+      "description": "Deep-learning text-to-speech toolkit supporting multi-speaker synthesis and voice cloning.",
+      "license_source": "https://github.com/coqui-ai/TTS/blob/dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e/LICENSE.txt"
+    },
+    "davidhdev-canvas-ui": {
+      "title": "DavidHDev/canvas-ui",
+      "url": "https://github.com/DavidHDev/canvas-ui",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "ux-design"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-15",
+      "description": "Library of creative canvas UI components combining HTML with WebGL effects for React, Vue, Svelte and vanilla JS."
+    },
+    "deepnight-ldtk": {
+      "title": "deepnight/ldtk",
+      "url": "https://github.com/deepnight/ldtk",
+      "category": "gaming",
+      "kind": "tool",
+      "areas": [
+        "game-modding",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Lightweight 2D game level editor with structured tilemaps and entity layers.",
+      "license_source": "https://github.com/deepnight/ldtk/blob/2b7b5512f2f88fa281cb6492debbb26ead7838d4/LICENSE"
+    },
+    "devanshutak25-3d-resources": {
+      "title": "devanshutak25/3d-resources",
+      "url": "https://github.com/devanshutak25/3d-resources",
+      "category": "content-media",
+      "kind": "list",
+      "areas": [
+        "content-creation",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "CC0-1.0.",
+      "description": "CC0 curated reference hub for 3D, VFX and game development tools, assets and tutorials.",
+      "license_source": "https://github.com/devanshutak25/3d-resources/blob/68ea3a7ee1d281041a6d9fbaf739f7e375326ae3/LICENSE"
+    },
+    "doorlessai-explainer-video": {
+      "title": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Agent skill for recreating 3D and animated explainer video styles using Three.js and Canvas code.",
+      "license_source": "https://github.com/doorlessai/explainer-video/blob/94d8889b0caa869d4d901c31a4327c115c728095/LICENSE"
+    },
+    "doorlessai-stickman-video-director": {
+      "title": "doorlessai/stickman-video-director",
+      "url": "https://github.com/doorlessai/stickman-video-director",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Agent skill turning scripts into animated stickman videos with voiceover, captions and SFX.",
+      "license_source": "https://github.com/doorlessai/stickman-video-director/blob/4c7e8c091991fc2d403b3a748ba16e6aca305898/LICENSE"
+    },
+    "educlopez-smoothui": {
+      "title": "educlopez/smoothui",
+      "url": "https://github.com/educlopez/smoothui",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "ux-design"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Animated UI component collection built with React, Tailwind CSS, shadcn/ui and Motion.",
+      "license_source": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/LICENSE"
+    },
+    "el4cteo-blender-skills": {
+      "title": "EL4CTEO/blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Agent skills for Blender modeling, UVs, PBR texturing, baking, rigging, animation, export and QA.",
+      "license_source": "https://github.com/EL4CTEO/blender-skills/blob/ab56338e2c785a959d99fbaf31424e3dbae301fd/LICENSE"
+    },
+    "ellisonleao-magictools": {
+      "title": "ellisonleao/magictools",
+      "url": "https://github.com/ellisonleao/magictools",
+      "category": "gaming",
+      "kind": "list",
+      "areas": [
+        "game-port",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Curated list of game development engines, frameworks, art tools and resources.",
+      "license_source": "https://github.com/ellisonleao/magictools/blob/9f5f0b4fd6553a2c89d892050b942fb5f65782a0/LICENSE"
+    },
+    "github-mona-sans": {
+      "title": "github/mona-sans",
+      "url": "https://github.com/github/mona-sans",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "ux-design",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "OFL-1.1.",
+      "description": "Open-source variable sans-serif typeface published by GitHub.",
+      "license_source": "https://github.com/github/mona-sans/blob/4bc6ba8b354c36b4fb66d32cd67b4c1f2beb0a06/LICENSE"
+    },
+    "givemotion-givemotion": {
+      "title": "givemotion/givemotion",
+      "url": "https://github.com/givemotion/givemotion",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Code-to-video engine for AI agents that authors HTML/CSS scenes, previews frames and renders MP4.",
+      "license_source": "https://github.com/givemotion/givemotion/blob/5d7080a6b2c2481bccdf261f182a59bff424e1b9/LICENSE"
+    },
+    "haziqahmedqasmi-peakcut": {
+      "title": "haziqahmedqasmi/PeakCut",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Self-hosted AI clipper turning long videos and streams into captioned 9:16 short-form clips.",
+      "license_source": "https://github.com/haziqahmedqasmi/PeakCut/blob/79221a9b7fdb6d2a9c7d4f1072d4bb29af4d91cd/LICENSE"
+    },
+    "intelfy-co-rbx-headless": {
+      "title": "Intelfy-Co/rbx-headless",
+      "url": "https://github.com/Intelfy-Co/rbx-headless",
+      "category": "gaming",
+      "kind": "tool",
+      "areas": [
+        "game-modding",
+        "qa-testing",
+        "ai-automation"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Rust headless Roblox Luau test runner with simulated clients, fault injection and a local MCP server.",
+      "license_source": "https://github.com/Intelfy-Co/rbx-headless/blob/dfb54f194115f3f410757e0ebe6c55f076b860e9/LICENSE"
+    },
+    "jonobr1-two-js": {
+      "title": "jonobr1/two.js",
+      "url": "https://github.com/jonobr1/two.js",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Renderer-agnostic 2D drawing API for the web supporting SVG, Canvas 2D and WebGL.",
+      "license_source": "https://github.com/jonobr1/two.js/blob/47dc4f43974fc439a5f74bb800362a17bd5779e4/LICENSE"
+    },
+    "justshivv-opentune": {
+      "title": "justshivv/Opentune",
+      "url": "https://github.com/justshivv/Opentune",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "mobile-app"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-15",
+      "license": "GPL-3.0.",
+      "description": "Open-source Android music player with synced lyrics, background playback and customizable themes (GPL-3.0).",
+      "license_source": "https://github.com/justshivv/Opentune/blob/af9ea0b06671903f01df0b51da3c4b432fc756fd/LICENSE"
+    },
+    "lottiefiles-motion-design-skill": {
+      "title": "LottieFiles/motion-design-skill",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "ux-design",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Motion design principles skill for AI agents covering timing, easing and UI choreography.",
+      "license_source": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/LICENSE"
+    },
+    "maobao-ai-banana3-25d-parallax": {
+      "title": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Pipeline turning flat images into 60fps 2.5D parallax reels with layered RGBA compositing and camera presets.",
+      "license_source": "https://github.com/maobao-ai/banana3-25d-parallax/blob/a78e63015e6cb18a83f02917c18af2d3cd704623/LICENSE"
+    },
+    "mapeditor-tiled": {
+      "title": "mapeditor/tiled",
+      "url": "https://github.com/mapeditor/tiled",
+      "category": "gaming",
+      "kind": "tool",
+      "areas": [
+        "game-modding",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-15",
+      "description": "Flexible open-source 2D tile map and level editor built with Qt."
+    },
+    "mattdesl-gifenc": {
+      "title": "mattdesl/gifenc",
+      "url": "https://github.com/mattdesl/gifenc",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Fast JavaScript GIF encoder for browser and Node.js pipelines.",
+      "license_source": "https://github.com/mattdesl/gifenc/blob/27db5b982dba701ca440b55ea36fad3999040973/LICENSE.md"
+    },
+    "michaelheina-threejs-cinematic-skill-for-agents": {
+      "title": "michaelheina/threejs-cinematic-skill-for-agents",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "frontend",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Agent skill for building real-time cinematic Three.js scenes and trailers from reference images.",
+      "license_source": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents/blob/97cabb3a2703d4793ac7ae94aba950fd8318267a/LICENSE"
+    },
+    "microsoft-trellis-2": {
+      "title": "microsoft/TRELLIS.2",
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Native and compact structured-latent 3D generation model and code from Microsoft.",
+      "license_source": "https://github.com/microsoft/TRELLIS.2/blob/75fbf0183001ed9876c8dbb35de6b68552ee08bd/LICENSE"
+    },
+    "nateherkai-scroll-craft": {
+      "title": "nateherkai/scroll-craft",
+      "url": "https://github.com/nateherkai/scroll-craft",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "ux-design",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Agent skill and Claude Code plugin for building scroll-driven interactive websites.",
+      "license_source": "https://github.com/nateherkai/scroll-craft/blob/75d81f74e83692add18cd7a8a8e078b8a887a579/LICENSE"
+    },
+    "phaserjs-phaser": {
+      "title": "phaserjs/phaser",
+      "url": "https://github.com/phaserjs/phaser",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "HTML5 2D game framework for desktop and mobile browsers using Canvas and WebGL.",
+      "license_source": "https://github.com/phaserjs/phaser/blob/f23171b8caf432b53c2600fe4bfdb40a608ea08e/LICENSE.md"
+    },
+    "pixijs-pixijs": {
+      "title": "pixijs/pixijs",
+      "url": "https://github.com/pixijs/pixijs",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "game-port"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "High-performance 2D WebGL and HTML5 rendering engine for interactive graphics and games.",
+      "license_source": "https://github.com/pixijs/pixijs/blob/279e1bbe570ed75f24371425715f4ec175f4f69f/LICENSE"
+    },
+    "pmndrs-react-three-fiber": {
+      "title": "pmndrs/react-three-fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "React renderer for Three.js enabling declarative 3D scenes and animations.",
+      "license_source": "https://github.com/pmndrs/react-three-fiber/blob/d23a8b4b6415ba8df3516a37d379c076c5343e28/LICENSE"
+    },
+    "rektdeckard-departure-mono": {
+      "title": "rektdeckard/departure-mono",
+      "url": "https://github.com/rektdeckard/departure-mono",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "ux-design",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Monospaced pixel font designed with a retro lo-fi technical aesthetic.",
+      "license_source": "https://github.com/rektdeckard/departure-mono/blob/75152a3f1e6dacdd248a6c397c97dbf27e33eea0/LICENSE"
+    },
+    "resemble-ai-chatterbox": {
+      "title": "resemble-ai/chatterbox",
+      "url": "https://github.com/resemble-ai/chatterbox",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Open-source neural text-to-speech synthesis model and inference code by Resemble AI.",
+      "license_source": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/LICENSE"
+    },
+    "ritonchain-awesome-claude-trading": {
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "category": "quant-finance",
+      "kind": "list",
+      "areas": [
+        "quant-finance",
+        "ai-automation"
+      ],
+      "risk": [
+        "financial-risk"
+      ],
+      "reviewed": "2026-12-15",
+      "description": "Curated list of Claude-based algorithmic trading resources and workflows."
+    },
+    "rvanwijnen-spectral-js": {
+      "title": "rvanwijnen/spectral.js",
+      "url": "https://github.com/rvanwijnen/spectral.js",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "ux-design"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "JavaScript pigment-like color mixing library based on Kubelka-Munk theory.",
+      "license_source": "https://github.com/rvanwijnen/spectral.js/blob/bb2b05c9d1e65ae824d47e3b1cc17ea32c8ee68f/LICENSE"
+    },
+    "scenario-labs-skills": {
+      "title": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "content-creation",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Agent skills and Scenario MCP integration for generating images, video, audio and 3D assets.",
+      "license_source": "https://github.com/scenario-labs/skills/blob/ba5474f9524b504f77834029e88bc6eac863325d/LICENSE"
+    },
+    "shawtim-gemini-app2api": {
+      "title": "ShawTim/gemini-app2api",
+      "url": "https://github.com/ShawTim/gemini-app2api",
+      "category": "llm-gateways",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "api-integration"
+      ],
+      "risk": [
+        "tos-check",
+        "experimental"
+      ],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Native Gemini HTTP/2 gateway exposing OpenAI-compatible endpoints for coding agents.",
+      "license_source": "https://github.com/ShawTim/gemini-app2api/blob/2c1157bf14029042859e1c0265b4d4e5711204bd/LICENSE"
+    },
+    "stability-ai-stable-audio-tools": {
+      "title": "Stability-AI/stable-audio-tools",
+      "url": "https://github.com/Stability-AI/stable-audio-tools",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Training and inference toolkit for conditional generative audio models (verify separate model-weight license).",
+      "license_source": "https://github.com/Stability-AI/stable-audio-tools/blob/3241adba4fc2a85cf5b29d9eb68d42f40a28e820/LICENSE"
+    },
+    "subframe7536-maple-font": {
+      "title": "subframe7536/maple-font",
+      "url": "https://github.com/subframe7536/maple-font",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "ux-design",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "OFL-1.1.",
+      "description": "Open-source monospace coding font with ligatures and Nerd Font icons.",
+      "license_source": "https://github.com/subframe7536/maple-font/blob/ca6ddbae9fddddb5ab906352ee35752ac8e9f420/OFL.txt"
+    },
+    "swivid-f5-tts": {
+      "title": "SWivid/F5-TTS",
+      "url": "https://github.com/SWivid/F5-TTS",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Official implementation of F5-TTS flow-matching speech synthesis.",
+      "license_source": "https://github.com/SWivid/F5-TTS/blob/aed054c8d7f5f2ad1d9e87901b45bb8b1edbe3ba/LICENSE"
+    },
+    "ui-layouts-uilayouts": {
+      "title": "ui-layouts/uilayouts",
+      "url": "https://github.com/ui-layouts/uilayouts",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "ux-design"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "React UI component library with interactive layouts, motion effects and reusable blocks.",
+      "license_source": "https://github.com/ui-layouts/uilayouts/blob/9fc82686b4252048201f9276728634daa8f9a8a0/LICENSE"
+    },
+    "wyzowl-sfx-kit": {
+      "title": "wyzowl/sfx-kit",
+      "url": "https://github.com/wyzowl/sfx-kit",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "CC0-1.0.",
+      "description": "CC0 collection of 320 original sound effects with metadata structured for AI video and audio tools.",
+      "license_source": "https://github.com/wyzowl/sfx-kit/blob/92780e7ab0cdfb557497a988089c47f46e8c7412/LICENSE"
+    },
+    "yasserrmd-cadra": {
+      "title": "YASSERRMD/Cadra",
+      "url": "https://github.com/YASSERRMD/Cadra",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation",
+        "frontend"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-15",
+      "license": "Apache-2.0.",
+      "description": "Code-first, agent-first 3D video animation framework and studio built on Three.js and WebGPU with MCP support.",
+      "license_source": "https://github.com/YASSERRMD/Cadra/blob/0f24bf2e6554cd22ebc89d42cd816521b3c813bc/LICENSE"
+    },
+    "yuan-manx-ai-game-devtools": {
+      "title": "Yuan-ManX/ai-game-devtools",
+      "url": "https://github.com/Yuan-ManX/ai-game-devtools",
+      "category": "gaming",
+      "kind": "list",
+      "areas": [
+        "game-port",
+        "game-modding",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Curated hub of AI-powered game development tools covering agents, textures, shaders, 3D, audio and world models.",
+      "license_source": "https://github.com/Yuan-ManX/ai-game-devtools/blob/87a3c6c8a222643339d609a2dabf143c64edffaa/LICENSE"
+    },
+    "zhenbai123-gpt-code-video-skills": {
+      "title": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-15",
+      "license": "MIT.",
+      "description": "Collection of code-driven AI video skills, prompt reverse-analysis guides and local rendering scripts.",
+      "license_source": "https://github.com/zhenbai123/GPT-code-video-skills/blob/ef323efe68a14e215307f067cc45782fcab9a279/LICENSE"
+    },
+    "mandaboa-com": {
+      "title": "Manda Boa",
+      "url": "https://mandaboa.com/",
+      "category": "content-media",
+      "kind": "site",
+      "areas": [
+        "marketing",
+        "ecommerce"
+      ],
+      "risk": [
+        "tos-check"
+      ],
+      "reviewed": "2026-12-15",
+      "description": "Portuguese-language affiliate deals group automation platform."
+    },
+    "vidlab-ai": {
+      "title": "VidLab",
+      "url": "https://vidlab.ai/",
+      "category": "llm-gateways",
+      "kind": "site",
+      "areas": [
+        "ai-automation",
+        "content-creation"
+      ],
+      "risk": [
+        "tos-check"
+      ],
+      "reviewed": "2026-12-15",
+      "description": "Multi-model API platform for video, image and audio generation."
     }
   }
 }
