@@ -22294,6 +22294,163 @@
       ],
       "reviewed": "2026-12-15",
       "description": "Multi-model API platform for video, image and audio generation."
+    },
+    "blivre-biblialivre": {
+      "title": "blivre/BibliaLivre",
+      "url": "https://github.com/blivre/BibliaLivre",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "data-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "CC-BY-3.0-BR (Bíblia Livre Portuguese Bible translation).",
+      "description": "Open-license Portuguese Bible translation (BLIVRE) from original Hebrew and Greek texts, distributed under CC BY 3.0 Brasil.",
+      "license_source": "https://github.com/blivre/BibliaLivre/blob/a315a15e9f4d01883b62206fe441d57762f126b3/LICENCA.md"
+    },
+    "damarals-biblias": {
+      "title": "damarals/biblias",
+      "url": "https://github.com/damarals/biblias",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "data-engineering"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "MIT for repository code and scripts; bundled third-party Bible translations carry their own copyright terms (BLIVRE is CC-BY-3.0-BR).",
+      "description": "Collection of 18 Portuguese Bible translations normalized into Zefania XML, SQLite, and canonical JSON datasets.",
+      "license_source": "https://github.com/damarals/biblias/blob/7b1f423dcee621b3687e50ecdfaccde1ec325994/LICENSE"
+    },
+    "gitbrent-pptxgenjs": {
+      "title": "gitbrent/PptxGenJS",
+      "url": "https://github.com/gitbrent/PptxGenJS",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Client-side and Node.js JavaScript library for generating PowerPoint (.pptx) presentations with slides, images, shapes, and speaker notes.",
+      "license_source": "https://github.com/gitbrent/PptxGenJS/blob/3c9ec1b687c174952166f6a34b5e87ebf69fa469/LICENSE"
+    },
+    "dexie-dexie-js": {
+      "title": "dexie/Dexie.js",
+      "url": "https://github.com/dexie/Dexie.js",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "mobile-app"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Minimalistic, reactive IndexedDB wrapper for offline-first web applications and PWAs.",
+      "license_source": "https://github.com/dexie/Dexie.js/blob/c293506814563ee55b5b2f5075370f271c7af87e/LICENSE"
+    },
+    "parallax-jspdf": {
+      "title": "parallax/jsPDF",
+      "url": "https://github.com/parallax/jsPDF",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Client-side JavaScript library for generating PDF documents directly in the browser or Node.js.",
+      "license_source": "https://github.com/parallax/jsPDF/blob/20d32998267745aa5336e299baa65d4f95916fb5/LICENSE"
+    },
+    "stuk-jszip": {
+      "title": "Stuk/jszip",
+      "url": "https://github.com/Stuk/jszip",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Dual-licensed MIT or GPL-3.0.",
+      "description": "JavaScript library for creating, reading, and editing .zip archives and Office Open XML formats (.pptx, .docx) client-side.",
+      "license_source": "https://github.com/Stuk/jszip/blob/609d95f4098a11507160cd101e0b181cfad6a582/LICENSE.markdown"
+    },
+    "vite-pwa-vite-plugin-pwa": {
+      "title": "vite-pwa/vite-plugin-pwa",
+      "url": "https://github.com/vite-pwa/vite-plugin-pwa",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "mobile-app"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Zero-config Progressive Web App (PWA) plugin for Vite generating offline Workbox service workers and web manifests.",
+      "license_source": "https://github.com/vite-pwa/vite-plugin-pwa/blob/e23e1a52d70d94274b5456ed85ac2e122c750377/LICENSE"
+    },
+    "churchapps-freeshow": {
+      "title": "ChurchApps/FreeShow",
+      "url": "https://github.com/ChurchApps/FreeShow",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop",
+        "content-creation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Free and open-source cross-platform presentation and stage-display software for churches with mobile remote control.",
+      "license_source": "https://github.com/ChurchApps/FreeShow/blob/9107f605f925970dae4e52cb71cf4c1b4ffb4765/LICENSE"
+    },
+    "quelea-projection-quelea": {
+      "title": "quelea-projection/Quelea",
+      "url": "https://github.com/quelea-projection/Quelea",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop",
+        "content-creation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Open-source church projection software supporting Zefania XML Bibles, schedules, stage layouts, and mobile lyrics views.",
+      "license_source": "https://github.com/quelea-projection/Quelea/blob/2ccd3994103136b5d680996b37d8994d8fdfcc35/LICENSE"
+    },
+    "open-mission-open-sermon": {
+      "title": "open-mission/open-sermon",
+      "url": "https://github.com/open-mission/open-sermon",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "content-creation"
+      ],
+      "risk": [
+        "licensing-check",
+        "experimental"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Open-source offline-first block-based sermon preparation and Bible study workspace PWA for pastors and church leaders."
     }
   }
 }
