@@ -1,0 +1,15 @@
+# Forge Workbench — Historical Completion Notes
+
+Archived milestone completion notes moved from [ROADMAP.md](ROADMAP.md) to keep the active queue concise. Each dated entry retains the package, version, and command names in effect when that check ran.
+
+## Milestone history (v0.3.0 through v0.4.0rc2)
+
+- **Planning baseline (v0.3.0 → v0.4.0.dev0):** Roadmap expanded from M0–M4 into versioned tasks (`RM-001` through `RM-024`).
+- **RM-001 – RM-003 (baseline, registry validation & packaging):** Reconciled CLI commands and adapter evidence, added fail-closed skill/profile/MCP registry validation, bundled canonical `capabilities/` assets, configured Windows/Ubuntu CI (`Python 3.10/3.12/3.14`), and passed clean-wheelhouse smoke tests on Windows/Python 3.10.22.
+- **RM-004 – RM-006 (transactional managed lifecycle):** Added SHA-256 `.ai-workbench/managed-files.json`, hash-verified `init` updates, `managed remove`, and preimage transaction journals (`.ai-workbench/managed-files.transaction`) with idempotent rollback recovery.
+- **RM-007 – RM-009 (durable continuity):** Added `.ai-workbench/state.json` schema v2 with bounded 10-snapshot history, session deltas, `depends_on` task dependencies, explicit decisions/rejections, and non-executing `resume` / `handoff` workflows.
+- **RM-010 – RM-012 (supervised validation):** Added preview-by-default `validate` with `--approve`, secret redaction (`secret_scan.py`), timeout process-tree termination (`proc.py`), and revision-bound staleness checks.
+- **RM-013a – RM-013t (reference evidence batches, 2026-11-28 to 2026-12-08):** Added dated upstream compatibility claims and pinned `license_source` links incrementally across the public catalog (from 10 entries in `RM-013b` up to 806/1046 in `bb10223` and continuing under `RM-013`).
+- **RM-014 – RM-015, RM-025 – RM-029a (Contextual Resource Intelligence):** Added labeled area benchmarks, `negative_keywords`, shortlist + Skill/MCP Advisor, explicit project resource feedback (`--no-feedback` baseline), bilingual screenshot equivalence, source sync history, and installed-wheel verification.
+- **RM-016 – RM-018, RM-020, RM-022 – RM-024b (adapters, onboarding & pre-release):** Rehearsed all five adapters on Windows, recorded hosted Codex and Claude Code evidence in [AGENTS.md](AGENTS.md), delivered minimal/standard/cleanroom presets, verified `0.4.0rc1` offline across Python 3.10/3.12/3.14, migrated identity to Forge Workbench ([archive/FORGE-MIGRATION-REPORT.md](archive/FORGE-MIGRATION-REPORT.md), [archive/PHASE1-REPORT.md](archive/PHASE1-REPORT.md)), and published `0.4.0rc2` pre-release ([PUBLISHING.md](PUBLISHING.md)).
+- **Backlogs B1–B20, C1–C14, D1–D12, AE-01–AE-12:** Delivered `curate`, `references`, `catalog check`, `catalog expand`, `skills lint/eval/import`, `mcp plan/serve`, clean-room tooling (`inspect`, `spec check`, `cleanroom init`), `handoff plan/check/lint/claim/export` (including `toon`, `wiki`, `slides`), `map`, `audit --security`, FTS5/hybrid `search`, `favorite`, `report --html`, and local Ollama `--enrich`.

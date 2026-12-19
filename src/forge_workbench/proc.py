@@ -65,16 +65,47 @@ def build_command(argv):
 
 
 class _WindowsJob:
-    """Best-effort Job Object wrapper so the full tree can be terminated."""
+    """Best-effort Job Object wrapper with KILL_ON_JOB_CLOSE so the full tree is terminated."""
 
     def __init__(self):
         self.handle = None
         try:
             import ctypes
             from ctypes import wintypes
+
+            class _IoCounters(ctypes.Structure):
+                _fields_ = [(n, ctypes.c_uint64) for n in (
+                    'ReadOperationCount', 'WriteOperationCount', 'OtherOperationCount',
+                    'ReadTransferCount', 'WriteTransferCount', 'OtherTransferCount')]
+
+            class _BasicLimit(ctypes.Structure):
+                _fields_ = [
+                    ('PerProcessUserTimeLimit', ctypes.c_int64),
+                    ('PerJobUserTimeLimit', ctypes.c_int64),
+                    ('LimitFlags', wintypes.DWORD),
+                    ('MinimumWorkingSetSize', ctypes.c_size_t),
+                    ('MaximumWorkingSetSize', ctypes.c_size_t),
+                    ('ActiveProcessLimit', wintypes.DWORD),
+                    ('Affinity', ctypes.c_size_t),
+                    ('PriorityClass', wintypes.DWORD),
+                    ('SchedulingClass', wintypes.DWORD),
+                ]
+
+            class _ExtendedLimit(ctypes.Structure):
+                _fields_ = [
+                    ('BasicLimitInformation', _BasicLimit),
+                    ('IoInfo', _IoCounters),
+                    ('ProcessMemoryLimit', ctypes.c_size_t),
+                    ('JobMemoryLimit', ctypes.c_size_t),
+                    ('PeakProcessMemoryUsed', ctypes.c_size_t),
+                    ('PeakJobMemoryUsed', ctypes.c_size_t),
+                ]
+
             k32 = ctypes.WinDLL('kernel32', use_last_error=True)
             k32.CreateJobObjectW.restype = wintypes.HANDLE
             k32.CreateJobObjectW.argtypes = (ctypes.c_void_p, wintypes.LPCWSTR)
+            k32.SetInformationJobObject.argtypes = (wintypes.HANDLE, ctypes.c_int, ctypes.c_void_p, wintypes.DWORD)
+            k32.SetInformationJobObject.restype = wintypes.BOOL
             k32.AssignProcessToJobObject.argtypes = (wintypes.HANDLE, wintypes.HANDLE)
             k32.AssignProcessToJobObject.restype = wintypes.BOOL
             k32.TerminateJobObject.argtypes = (wintypes.HANDLE, wintypes.UINT)
@@ -82,7 +113,12 @@ class _WindowsJob:
             k32.CloseHandle.argtypes = (wintypes.HANDLE,)
             k32.CloseHandle.restype = wintypes.BOOL
             self._k32 = k32
-            self.handle = k32.CreateJobObjectW(None, None) or None
+            handle = k32.CreateJobObjectW(None, None) or None
+            if handle:
+                info = _ExtendedLimit()
+                info.BasicLimitInformation.LimitFlags = 0x2000  # JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE
+                k32.SetInformationJobObject(handle, 9, ctypes.byref(info), ctypes.sizeof(info))
+            self.handle = handle
         except (OSError, AttributeError, ImportError):
             self.handle = None
 
@@ -96,7 +132,8 @@ class _WindowsJob:
 
     def terminate(self):
         if self.handle:
-            self._k32.TerminateJobObject(self.handle, 1)
+            return bool(self._k32.TerminateJobObject(self.handle, 1))
+        return False
 
     def close(self):
         if self.handle:
@@ -108,22 +145,26 @@ def _kill_tree(proc, job=None):
     if proc.poll() is not None and job is None:
         return
     if os.name == 'nt':
-        if job is not None:
-            job.terminate()
+        terminated = job.terminate() if job is not None else False
         try:
-            subprocess.run(['taskkill', '/T', '/F', '/PID', str(proc.pid)],
-                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10, check=False)
-        except (OSError, subprocess.SubprocessError):
+            proc.kill()
+        except OSError:
             pass
+        if not terminated:
+            try:
+                subprocess.run(['taskkill', '/T', '/F', '/PID', str(proc.pid)],
+                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=3, check=False)
+            except (OSError, subprocess.SubprocessError):
+                pass
     else:
         try:
             os.killpg(proc.pid, signal.SIGKILL)
         except (OSError, AttributeError):
             pass
-    try:
-        proc.kill()
-    except OSError:
-        pass
+        try:
+            proc.kill()
+        except OSError:
+            pass
 
 
 def _read_capture(handle):

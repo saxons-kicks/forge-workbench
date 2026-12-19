@@ -507,7 +507,14 @@
           "security-researchers",
           "hacking",
           "cybersecurity",
-          "cheatsheets"
+          "cheatsheets",
+          "codeql",
+          "osv",
+          "vulnerability-scanner",
+          "secret-scanning",
+          "devsecops",
+          "sbom",
+          "side-channel"
         ]
       },
       "profiles": [
@@ -633,7 +640,11 @@
           "mod loader",
           "game assets",
           "plugin loader",
-          "skyrim mod"
+          "skyrim mod",
+          "level-editor",
+          "tilesets",
+          "game-assets",
+          "pixel-art"
         ]
       },
       "profiles": [
@@ -763,7 +774,15 @@
           "frametime",
           "porting games",
           "graphics pipeline",
-          "the order 1886"
+          "the order 1886",
+          "game-engine",
+          "gamedev",
+          "game-development",
+          "godot",
+          "level-editor",
+          "tilemap",
+          "imgui",
+          "bgfx"
         ]
       },
       "profiles": [
@@ -823,7 +842,15 @@
           "whisper",
           "generative-ai",
           "text-to-image",
-          "text-to-video"
+          "text-to-video",
+          "computer-vision",
+          "object-detection",
+          "ocr",
+          "vision-language",
+          "fine-tuning",
+          "lora",
+          "post-training",
+          "computer-use"
         ]
       },
       "profiles": [
@@ -1164,7 +1191,24 @@
           "ai-video-generation",
           "voice-to-text",
           "dictation",
-          "image-to-video"
+          "image-to-video",
+          "daw",
+          "vst",
+          "vst3",
+          "synthesizer",
+          "midi",
+          "audio-processing",
+          "text-to-speech",
+          "tts",
+          "music-generation",
+          "vocal-remover",
+          "drum-machine",
+          "sheet-music",
+          "motion-graphics",
+          "3d-reconstruction",
+          "depth-estimation",
+          "threejs",
+          "webgl"
         ]
       },
       "profiles": [

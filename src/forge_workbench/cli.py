@@ -51,6 +51,8 @@ def get_parser():
     cu.add_argument('--include-rejected', action='store_true', help='also list privately rejected URLs')
     cu.add_argument('--accept', metavar='URL', help='add a reviewed URL to capabilities/references/catalog.json')
     cu.add_argument('--review', metavar='ID', help='record upstream compatibility for an existing public reference')
+    cu.add_argument('--review-batch', type=Path, metavar='FILE',
+                    help='apply a reviewed JSON batch of compatibility/license evidence')
     cu.add_argument('--compatibility', metavar='CLAIM', help='documented requirement for --review')
     cu.add_argument('--compatibility-source', metavar='URL', help='public upstream source for --review')
     cu.add_argument('--license', metavar='LICENSE', help='optional license note for --review')
@@ -91,6 +93,8 @@ def get_parser():
     cc.add_argument('--json', action='store_true')
     cc.add_argument('--markdown', action='store_true',
                     help='print an issue-ready summary of archived, missing, renamed and unreachable references')
+    cc.add_argument('--apply-renames', action='store_true',
+                    help='update catalog URLs in-place for renamed GitHub repositories')
     ce = ca_sub.add_parser('expand', help='opt-in network: draft decisions for projects cited by list-type '
                                           'references (review, then apply with curate --decisions)')
     ce.add_argument('--output', type=Path, required=True, metavar='FILE', help='write the decisions draft here')
@@ -102,6 +106,10 @@ def get_parser():
     ce.add_argument('--max-age-days', type=int, default=540, help='skip projects without a push in this window')
     ce.add_argument('--source', action='append', default=[], metavar='KEY', help='only these list references')
     ce.add_argument('--exclude', action='append', default=[], metavar='KEY', help='skip these list references')
+    cev = ca_sub.add_parser('evidence', help='opt-in network: draft pinned license and README compatibility reviews '
+                                             'for references missing evidence (apply with curate --review-batch)')
+    cev.add_argument('--draft', type=Path, required=True, metavar='FILE', help='write the review batch draft here')
+    cev.add_argument('--limit', type=int, default=30, help='maximum GitHub references to inspect (default 30)')
     sk = sub.add_parser('skills', help='skill quality lint and provenance-tracked local imports')
     sk_sub = sk.add_subparsers(dest='skills_action', required=True)
     sl = sk_sub.add_parser('lint', help='report vague, oversized and boilerplate skills (warnings)')
@@ -455,7 +463,7 @@ def _main(args):
     if cmd == 'references':
         return run_references(args, home, refresh_report=_refresh_existing_report)
     if cmd == 'catalog':
-        return run_catalog(args)
+        return run_catalog(args, home=home)
     if cmd == 'skills':
         return run_skills(args)
     if cmd == 'mcp':

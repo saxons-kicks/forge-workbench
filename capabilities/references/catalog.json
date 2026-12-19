@@ -12741,15 +12741,13 @@
     "ossu-computer-science": {
       "title": "ossu/computer-science",
       "url": "https://github.com/ossu/computer-science",
-      "category": "other",
+      "category": "guides",
       "kind": "list",
       "areas": [
-        "security",
-        "backend"
+        "backend",
+        "data-engineering"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by trimstray/the-book-of-secret-knowledge",
       "description": "🎓 Path to a free self-taught education in Computer Science!",
@@ -13373,16 +13371,13 @@
     "bregman-arie-devops-exercises": {
       "title": "bregman-arie/devops-exercises",
       "url": "https://github.com/bregman-arie/devops-exercises",
-      "category": "other",
+      "category": "guides",
       "kind": "repository",
       "areas": [
-        "security",
         "devops",
         "cloud-infrastructure"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by trimstray/the-book-of-secret-knowledge",
       "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
@@ -13398,15 +13393,13 @@
     "junegunn-fzf": {
       "title": "junegunn/fzf",
       "url": "https://github.com/junegunn/fzf",
-      "category": "review-security",
+      "category": "desktop-tools",
       "kind": "repository",
       "areas": [
-        "security",
-        "devops"
+        "devops",
+        "desktop"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by trimstray/the-book-of-secret-knowledge",
       "description": ":cherry_blossom: A command-line fuzzy finder",
@@ -13541,12 +13534,10 @@
       "category": "other",
       "kind": "list",
       "areas": [
-        "devops",
-        "cloud-infrastructure"
+        "data-engineering",
+        "data-analytics"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, trimstray/the-book-of-secret-knowledge",
       "description": "A topic-centric list of HQ open datasets.",
@@ -13700,15 +13691,14 @@
     "dani-garcia-vaultwarden": {
       "title": "dani-garcia/vaultwarden",
       "url": "https://github.com/dani-garcia/vaultwarden",
-      "category": "reverse-engineering",
+      "category": "other",
       "kind": "repository",
       "areas": [
-        "devops",
-        "reverse-engineering"
+        "security",
+        "devops"
       ],
       "risk": [
-        "licensing-check",
-        "authorized-only"
+        "licensing-check"
       ],
       "reviewed": "2026-12-07",
       "group": "Cited by awesome-reverse-engineered, awesome-selfhosted/awesome-selfhosted (+1)",
@@ -14055,15 +14045,13 @@
     "tmux-tmux": {
       "title": "tmux/tmux",
       "url": "https://github.com/tmux/tmux",
-      "category": "agent-tooling",
+      "category": "desktop-tools",
       "kind": "repository",
       "areas": [
-        "ai-automation",
-        "security"
+        "devops",
+        "desktop"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by claude-code-best-practice, trimstray/the-book-of-secret-knowledge (+1)",
       "description": "tmux source code",
@@ -14362,11 +14350,11 @@
       "category": "other",
       "kind": "repository",
       "areas": [
+        "api-integration",
+        "backend",
         "devops"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, trimstray/the-book-of-secret-knowledge",
       "description": "🦍 The API and AI Gateway",
@@ -14924,15 +14912,12 @@
     "cfenollosa-os-tutorial": {
       "title": "cfenollosa/os-tutorial",
       "url": "https://github.com/cfenollosa/os-tutorial",
-      "category": "agent-tooling",
+      "category": "guides",
       "kind": "repository",
       "areas": [
-        "ai-automation",
-        "fullstack"
+        "backend"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by build-your-own-x, practical-tutorials/project-based-learning (+1)",
       "description": "How to create an OS from scratch",
@@ -15121,10 +15106,10 @@
     "locustio-locust": {
       "title": "locustio/locust",
       "url": "https://github.com/locustio/locust",
-      "category": "other",
+      "category": "qa",
       "kind": "repository",
       "areas": [
-        "security",
+        "qa-testing",
         "backend"
       ],
       "risk": [
@@ -16116,12 +16101,10 @@
       "category": "other",
       "kind": "repository",
       "areas": [
-        "security",
-        "backend"
+        "backend",
+        "data-engineering"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python",
       "description": "Postgres CLI with autocompletion and syntax highlighting",
@@ -16311,12 +16294,10 @@
       "category": "other",
       "kind": "list",
       "areas": [
-        "security",
-        "backend"
+        "backend",
+        "data-engineering"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python",
       "description": "A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql",
@@ -16360,12 +16341,10 @@
       "category": "other",
       "kind": "repository",
       "areas": [
-        "security",
-        "backend"
+        "backend",
+        "data-engineering"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python",
       "description": "Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes",
@@ -18225,12 +18204,10 @@
       "category": "other",
       "kind": "repository",
       "areas": [
-        "security",
-        "backend"
+        "backend",
+        "data-engineering"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python",
       "description": "CLI for SQLite Databases with auto-completion and syntax highlighting",
@@ -18491,15 +18468,13 @@
     "laixintao-iredis": {
       "title": "laixintao/iredis",
       "url": "https://github.com/laixintao/iredis",
-      "category": "review-security",
+      "category": "other",
       "kind": "repository",
       "areas": [
-        "security",
-        "devops"
+        "backend",
+        "data-engineering"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python",
       "description": "Interactive Redis: A Terminal Client for Redis with AutoCompletion and Syntax Highlighting.",
@@ -18544,15 +18519,13 @@
     "strace-strace": {
       "title": "strace/strace",
       "url": "https://github.com/strace/strace",
-      "category": "reverse-engineering",
+      "category": "re-tools",
       "kind": "repository",
       "areas": [
         "reverse-engineering",
-        "decompilation"
+        "devops"
       ],
-      "risk": [
-        "authorized-only"
-      ],
+      "risk": [],
       "reviewed": "2026-12-07",
       "group": "Cited by awesome-reverse-engineering (morluto), trimstray/the-book-of-secret-knowledge",
       "description": "strace is a diagnostic, debugging and instructional userspace utility for Linux",

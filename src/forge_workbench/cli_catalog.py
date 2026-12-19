@@ -10,9 +10,25 @@ from .core import (browser_html_export, catalog_metadata, chromelike_bookmarks, 
 
 
 def run_curate(args, home, *, load_github, refresh_report):
-    from .references import (accept_reference, curate, curate_markdown, draft_decisions, load_decisions,
-                             read_rejections, reject_reference, review_reference, write_document,
-                             write_readme_counts)
+    from .references import (accept_references, curate, curate_markdown, draft_decisions, load_decisions,
+                             read_rejections, reject_reference, review_reference, review_references_batch,
+                             write_document, write_readme_counts)
+    if args.review_batch:
+        if args.review or args.accept or args.reject or args.decisions:
+            raise ValueError('--review-batch cannot be combined with --review, --accept, --reject or --decisions')
+        raw = json_read(args.review_batch)
+        reviews = raw.get('reviews') if isinstance(raw, dict) else raw
+        if not isinstance(reviews, list):
+            raise ValueError(f'{args.review_batch}: expected a list of reviews or {{"reviews": [...]}}')
+        outcome = review_references_batch(reviews)
+        for key in outcome['updated']:
+            print(f'Reviewed: {key}')
+        for key, err in outcome['errors']:
+            print(f'Not reviewed {key}: {err}', file=sys.stderr)
+        if outcome['updated']:
+            print(f'Written: {write_document()}')
+            refresh_report(home)
+        return 1 if outcome['errors'] else 0
     if args.review:
         if args.accept or args.reject or args.decisions:
             raise ValueError('--review cannot be combined with --accept, --reject or --decisions')
@@ -39,14 +55,19 @@ def run_curate(args, home, *, load_github, refresh_report):
             accepts += loaded['accept']
             rejects += loaded['reject']
         failures = 0
-        for entry in accepts:
+        if accepts:
+            batch = accept_references(accepts)
+            for key in batch['accepted']:
+                print(f'Accepted: {key}')
+            for url, err in batch['errors']:
+                failures += 1
+                print(f'Not accepted {url}: {err}', file=sys.stderr)
+        for entry in rejects:
             try:
-                print(f'Accepted: {accept_reference(entry)}')
+                print(f'Rejected (private): {reject_reference(home, entry["url"], entry.get("reason", ""))}')
             except ValueError as error:
                 failures += 1
-                print(f'Not accepted {entry.get("url")}: {error}', file=sys.stderr)
-        for entry in rejects:
-            print(f'Rejected (private): {reject_reference(home, entry["url"], entry.get("reason", ""))}')
+                print(f'Not rejected {entry.get("url")}: {error}', file=sys.stderr)
         if accepts and failures < len(accepts):
             print(f'Written: {write_document()}')
             if write_readme_counts():
@@ -158,12 +179,18 @@ def run_references(args, home, *, refresh_report):
     return 0
 
 
-def run_catalog(args):
+def run_catalog(args, *, home=None):
     if args.catalog_action == 'check':
-        from .references import check_references
+        from .references import apply_renames, check_references, write_document
         report = check_references(stale_days=args.stale_days)
+        applied = None
+        if args.apply_renames:
+            applied = apply_renames(report)
+            if applied['updated']:
+                write_document()
         if args.json:
-            print(json.dumps(report, indent=2, ensure_ascii=False))
+            payload = {'report': report, 'renames': applied} if applied is not None else report
+            print(json.dumps(payload, indent=2, ensure_ascii=False))
         elif args.markdown:
             from .references import freshness_markdown
             print(freshness_markdown(report, stale_days=args.stale_days))
@@ -173,6 +200,8 @@ def run_catalog(args):
                     extra = row.get('reason') or ('last push ' + str(row.get('pushed_at') or '')[:10])
                     print(f'{row["status"]:<12} {row["url"]} ({extra})')
             print('Summary:', dict(Counter(row['status'] for row in report)))
+            if applied is not None:
+                print(f'Renames applied: {len(applied["updated"])}, skipped: {len(applied["skipped"])}')
         return 0
     if args.catalog_action == 'expand':
         from .references import expand_lists
@@ -181,7 +210,8 @@ def run_catalog(args):
                 raise ValueError(f'--{name.replace("_", "-")} is out of range')
         result = expand_lists(per_list=args.per_list, min_stars=args.min_stars,
                               cross_min_stars=args.cross_min_stars, cross_min_lists=args.cross_min_lists,
-                              max_age_days=args.max_age_days, include=args.source, exclude=args.exclude)
+                              max_age_days=args.max_age_days, include=args.source, exclude=args.exclude,
+                              home=home)
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(result['decisions'], indent=2, ensure_ascii=False) + '\n',
                                encoding='utf-8', newline='\n')
@@ -190,6 +220,18 @@ def run_catalog(args):
             print(f'{key:<55} {detail}')
         print(f"{result['candidates']} candidates written to {args.output}. Review it, then run: "
               f'forge-workbench curate --decisions {args.output}')
+        return 0
+    if args.catalog_action == 'evidence':
+        from .references import draft_evidence
+        if args.limit < 1:
+            raise ValueError('--limit must be >= 1')
+        result = draft_evidence(limit=args.limit)
+        args.draft.parent.mkdir(parents=True, exist_ok=True)
+        args.draft.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n',
+                              encoding='utf-8', newline='\n')
+        print(f"{len(result['reviews'])} review drafts written to {args.draft} "
+              f"(inspected {result['inspected']} of {result['missing_total']} missing evidence). "
+              f"Review, then run: forge-workbench curate --review-batch {args.draft}")
         return 0
     return 2
 

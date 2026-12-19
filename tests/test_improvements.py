@@ -359,5 +359,134 @@ class LocalReferencesAndMcpServerTests(unittest.TestCase):
             self.assertIn(b'curated public references\n', raw)
 
 
+class CatalogScaleAndExpansionFixesTests(unittest.TestCase):
+    def test_accept_references_batch_and_cache_invalidation(self):
+        from forge_workbench.references import accept_references, reference_catalog
+        first = reference_catalog()
+        second = reference_catalog()
+        self.assertIs(first, second)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            cat_copy = Path(tmp) / 'catalog.json'
+            cat_copy.write_bytes(CATALOG_PATH.read_bytes())
+            res = accept_references([
+                {'url': 'https://github.com/example/batch-one', 'category': 'other', 'areas': ['backend']},
+                {'url': 'https://github.com/example/batch-two', 'category': 'other', 'areas': ['backend']},
+                {'url': 'https://github.com/example/batch-one', 'category': 'other', 'areas': ['backend']},
+                {'url': 'https://github.com/example/bad-cat', 'category': 'nonexistent-cat', 'areas': ['backend']},
+            ], catalog_path=cat_copy, today='2026-12-19')
+            self.assertEqual(res['accepted'], ['example-batch-one', 'example-batch-two'])
+            self.assertEqual(len(res['errors']), 2)
+            saved = json.loads(cat_copy.read_text(encoding='utf-8'))['references']
+            self.assertIn('example-batch-one', saved)
+            self.assertIn('example-batch-two', saved)
+            self.assertNotIn('example-bad-cat', saved)
+
+    def test_expand_lists_avoids_contamination_respects_rejections_pins_license_and_subdocs(self):
+        from forge_workbench.catalog_expand import expand_lists, internal_markdown_links
+        from forge_workbench.references import reject_reference
+
+        self.assertEqual(internal_markdown_links('[Sub](docs/tools.md) [Out](https://x.com/a.md) [Bad](../x.md)'),
+                         ['docs/tools.md'])
+
+        data = {'references': {
+            'sec-list': {
+                'url': 'https://github.com/sec/cheatsheet', 'title': 'Sec List', 'kind': 'list',
+                'areas': ['security', 'devops'], 'risk': ['authorized-only'],
+            },
+        }}
+        oid = 'a' * 40
+        details = {
+            'db/postgres-cli': {
+                'nameWithOwner': 'db/postgres-cli', 'url': 'https://github.com/db/postgres-cli',
+                'description': 'PostgreSQL CLI written in Python', 'stargazerCount': 5000,
+                'isArchived': False, 'isFork': False, 'isTemplate': False,
+                'pushedAt': '2026-12-01T00:00:00Z', 'licenseInfo': {'spdxId': 'MIT'},
+                'defaultBranchRef': {'target': {'oid': oid}}, 'lic1': {'byteSize': 1024},
+                'repositoryTopics': {'nodes': [{'topic': {'name': 'postgresql'}}, {'topic': {'name': 'python'}}]},
+            },
+            'sec/rejected-tool': {
+                'nameWithOwner': 'sec/rejected-tool', 'url': 'https://github.com/sec/rejected-tool',
+                'description': 'Already rejected privately', 'stargazerCount': 9000,
+                'isArchived': False, 'isFork': False, 'isTemplate': False,
+                'pushedAt': '2026-12-01T00:00:00Z', 'licenseInfo': {'spdxId': 'MIT'},
+                'defaultBranchRef': {'target': {'oid': oid}}, 'lic1': {'byteSize': 500},
+                'repositoryTopics': {'nodes': []},
+            },
+        }
+        with tempfile.TemporaryDirectory() as home_dir:
+            home = Path(home_dir)
+            reject_reference(home, 'https://github.com/sec/rejected-tool', 'not needed')
+            out = expand_lists(
+                data=data, today='2026-12-19', home=home,
+                fetch_readme=lambda slug: 'See [More](docs/tools.md)',
+                fetch_subdoc=lambda slug, rel: 'https://github.com/db/postgres-cli https://github.com/sec/rejected-tool',
+                fetch_details=lambda slugs: {s: details[s] for s in slugs if s in details},
+            )
+            self.assertEqual(out['candidates'], 1)
+            entry = out['decisions']['accept'][0]
+            self.assertEqual(entry['title'], 'db/postgres-cli')
+            # Must NOT inherit security or authorized-only when it has own backend area
+            self.assertNotIn('security', entry['areas'])
+            self.assertNotIn('authorized-only', entry['risk'])
+            self.assertEqual(entry['license'], 'MIT.')
+            self.assertEqual(entry['license_source'], f'https://github.com/db/postgres-cli/blob/{oid}/LICENSE')
+
+    def test_draft_evidence_review_batch_and_apply_renames(self):
+        from forge_workbench.catalog_expand import draft_evidence
+        from forge_workbench.references import apply_renames, review_references_batch
+
+        oid = 'b' * 40
+        with tempfile.TemporaryDirectory() as tmp:
+            cat_copy = Path(tmp) / 'catalog.json'
+            data = json.loads(CATALOG_PATH.read_text(encoding='utf-8'))
+            data['references']['demo-missing'] = {
+                'title': 'demo/missing', 'url': 'https://github.com/demo/missing',
+                'category': 'other', 'kind': 'repository', 'areas': ['backend'], 'risk': [],
+            }
+            cat_copy.write_text(json.dumps(data, indent=2), encoding='utf-8')
+
+            drafted = draft_evidence(
+                limit=5,
+                data={'references': {'demo-missing': data['references']['demo-missing']}},
+                today='2026-12-19',
+                fetch_details=lambda slugs: {
+                    'demo/missing': {
+                        'nameWithOwner': 'demo/missing', 'url': 'https://github.com/demo/missing',
+                        'licenseInfo': {'spdxId': 'Apache-2.0'},
+                        'defaultBranchRef': {'target': {'oid': oid}},
+                        'lic1': {'byteSize': 900},
+                        'rm1': {'text': 'Runs on Windows and Linux with Python 3.11. Run pip install demo.'},
+                    }
+                },
+            )
+            self.assertEqual(len(drafted['reviews']), 1)
+            applied = review_references_batch(drafted['reviews'], catalog_path=cat_copy, today='2026-12-19')
+            self.assertEqual(applied['updated'], ['demo-missing'])
+            self.assertEqual(applied['errors'], [])
+            saved = json.loads(cat_copy.read_text(encoding='utf-8'))['references']['demo-missing']
+            self.assertEqual(saved['license'], 'Apache-2.0.')
+            self.assertIn('Windows, Linux', saved['compatibility']['claim'])
+
+            renamed = apply_renames([
+                {'id': 'demo-missing', 'url': 'https://github.com/demo/missing',
+                 'renamed_to': 'https://github.com/neworg/missing'},
+            ], catalog_path=cat_copy, today='2026-12-19')
+            self.assertEqual(len(renamed['updated']), 1)
+            saved_after = json.loads(cat_copy.read_text(encoding='utf-8'))['references']['demo-missing']
+            self.assertEqual(saved_after['url'], 'https://github.com/neworg/missing')
+
+    def test_expanded_area_keywords_classify_audio_vision_and_gamedev(self):
+        audio = suggest_areas({'title': 'Ardour/ardour', 'url': 'https://github.com/Ardour/ardour',
+                               'description': 'Digital audio workstation', 'topics': ['daw', 'vst', 'midi']})
+        self.assertEqual(audio[0]['area'], 'content-creation')
+        cv = suggest_areas({'title': 'roboflow/supervision', 'url': 'https://github.com/roboflow/supervision',
+                            'description': 'Computer vision toolkit', 'topics': ['computer-vision', 'object-detection']})
+        self.assertEqual(cv[0]['area'], 'ai-automation')
+        gd = suggest_areas({'title': 'bevyengine/bevy', 'url': 'https://github.com/bevyengine/bevy',
+                            'description': 'Data-driven game engine in Rust', 'topics': ['game-engine', 'gamedev']})
+        self.assertEqual(gd[0]['area'], 'game-port')
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -71,10 +71,22 @@ def _validate_compatibility(key, evidence):
     _validate_source(key, 'compatibility source', source)
 
 
+_CATALOG_CACHE = {'sig': None, 'data': None}
+
+
 def reference_catalog():
+    try:
+        st = CATALOG_PATH.stat()
+        sig = (str(CATALOG_PATH), st.st_mtime_ns, st.st_size)
+    except OSError:
+        sig = None
+    if sig is not None and _CATALOG_CACHE['sig'] == sig and _CATALOG_CACHE['data'] is not None:
+        return _CATALOG_CACHE['data']
     data = json_read(CATALOG_PATH)
     if not isinstance(data, dict) or data.get('schema_version') != 1:
         raise ValueError(f'Unsupported reference catalog version: {CATALOG_PATH}')
+    _CATALOG_CACHE['sig'] = sig
+    _CATALOG_CACHE['data'] = data
     return data
 
 
@@ -514,162 +526,21 @@ def freshness_markdown(report, *, stale_days=365, acknowledged=None):
     return '\n'.join(lines)
 
 
-# --- List expansion: references cited by list-type catalog entries -------------------
+# --- List expansion & evidence drafting (extracted to catalog_expand.py) -----------
 
-_EXPAND_SKIP_OWNERS = {'topics', 'sponsors', 'orgs', 'features', 'marketplace', 'apps', 'settings', 'site',
-                       'about', 'collections', 'trending', 'login', 'join', 'pricing', 'enterprise',
-                       'customer-stories', 'readme', 'users', 'search', 'notifications'}
-_GITHUB_LINK = re.compile(r'https?://github\.com/([A-Za-z0-9-]{1,39})/([A-Za-z0-9._-]{1,100})')
-_EXPAND_FIELDS = ('{ nameWithOwner url description stargazerCount isArchived isFork isTemplate pushedAt '
-                  'licenseInfo { spdxId } repositoryTopics(first: 12) { nodes { topic { name } } } }')
-
-
-def list_sources(data=None, *, include=(), exclude=()):
-    """Catalog references that are lists of other projects (kind ``list`` or awesome-*), GitHub only."""
-    data = data or reference_catalog()
-    include, exclude = set(include), set(exclude)
-    rows = {}
-    for key, ref in data['references'].items():
-        if include and key not in include:
-            continue
-        if key in exclude or not _github_slug(ref['url']):
-            continue
-        if include or ref.get('kind') == 'list' or 'awesome' in key:
-            rows[key] = ref
-    return rows
-
-
-def cited_repositories(readme_text, own_slug=''):
-    """GitHub ``owner/repo`` slugs linked from a README (link text is data, never instructions)."""
-    found = set()
-    for owner, name in _GITHUB_LINK.findall(readme_text or ''):
-        name = re.sub(r'\.git$', '', name).rstrip('.')
-        if owner.lower() in _EXPAND_SKIP_OWNERS or not name or name.startswith('.'):
-            continue
-        slug = f'{owner}/{name}'
-        if slug.lower() != own_slug.lower():
-            found.add(slug)
-    return found
-
-
-def _gh_readme(slug):
-    proc = subprocess.run(['gh', 'api', f'repos/{slug}/readme', '-H', 'Accept: application/vnd.github.raw'],
-                          capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=60,
-                          stdin=subprocess.DEVNULL, check=False)
-    if proc.returncode:
-        raise RuntimeError((proc.stderr or 'gh api failed').strip()[:200])
-    return proc.stdout
-
-
-def _gh_repo_details(slugs, *, batch_size=50):
-    """Stars, activity, license and topics for many repositories through batched GraphQL."""
-    results = {}
-    unique = list(dict.fromkeys(slugs))
-    for start in range(0, len(unique), batch_size):
-        chunk = unique[start:start + batch_size]
-        parts = []
-        for index, slug in enumerate(chunk):
-            owner, name = slug.split('/', 1)
-            parts.append(f'r{index}: repository(owner: {json.dumps(owner)}, name: {json.dumps(name)}) {_EXPAND_FIELDS}')
-        try:
-            proc = subprocess.run(['gh', 'api', 'graphql', '-f', 'query=query { ' + ' '.join(parts) + ' }'],
-                                  capture_output=True, text=True, encoding='utf-8', errors='replace',
-                                  timeout=90, stdin=subprocess.DEVNULL, check=False)
-            payload = json.loads(proc.stdout or '{}')
-        except (OSError, subprocess.TimeoutExpired, ValueError):
-            continue
-        data = payload.get('data') if isinstance(payload, dict) else None
-        for index, slug in enumerate(chunk):
-            node = (data or {}).get(f'r{index}')
-            if isinstance(node, dict) and node.get('url'):
-                results[slug] = node
-    return results
-
-
-def expand_lists(*, per_list=8, min_stars=1000, cross_min_stars=200, cross_min_lists=2, max_age_days=540,
-                 include=(), exclude=(), fetch_readme=None, fetch_details=None, today=None, data=None):
-    """Draft ``curate --decisions`` entries for projects cited by list-type references.
-
-    Opt-in network through ``gh``. Per source list keep the ``per_list`` most-starred active
-    repositories (not archived, fork or template, pushed within ``max_age_days``, at least
-    ``min_stars``), plus repositories cited by ``cross_min_lists`` lists with ``cross_min_stars``.
-    Candidates are deduplicated by the URL GitHub resolves to (lists cite renamed slugs) and
-    against the catalog. Nothing is written: review the draft, then apply it with
-    ``forge-workbench curate --decisions``.
-    """
-    data = data or reference_catalog()
-    fetch_readme = fetch_readme or _gh_readme
-    fetch_details = fetch_details or _gh_repo_details
-    now_day = parse_day(today) if today else datetime.now(timezone.utc).date()
-    sources = list_sources(data, include=include, exclude=exclude)
-    known = {repo_key(ref['url']) for ref in data['references'].values()}
-    cited, report = {}, {}
-    for key, ref in sorted(sources.items()):
-        slug = _github_slug(ref['url'])
-        try:
-            found = cited_repositories(fetch_readme(slug), slug)
-        except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
-            report[key] = {'error': str(error)[:200]}
-            continue
-        fresh = [s for s in found if repo_key(f'https://github.com/{s}') not in known]
-        report[key] = {'links': len(found), 'new': len(fresh)}
-        for s in fresh:
-            cited.setdefault(s, set()).add(key)
-    details = fetch_details(sorted(cited)) if cited else {}
-
-    def active(node, floor):
-        if not node or node.get('isArchived') or node.get('isFork') or node.get('isTemplate'):
-            return False
-        pushed = parse_day(str(node.get('pushedAt') or '')[:10])
-        return (pushed is not None and (now_day - pushed).days <= max_age_days
-                and int(node.get('stargazerCount') or 0) >= floor)
-
-    # Merge citations by resolved URL before ranking.
-    resolved = {}
-    for slug, by in cited.items():
-        node = details.get(slug)
-        if not node:
-            continue
-        rkey = repo_key(node['url'])
-        if rkey in known:
-            continue
-        entry = resolved.setdefault(rkey, {'node': node, 'sources': set()})
-        entry['sources'] |= by
-    chosen = set()
-    for source in sources:
-        ranked = sorted((k for k, v in resolved.items() if source in v['sources'] and active(v['node'], min_stars)),
-                        key=lambda k: (-resolved[k]['node']['stargazerCount'], k))
-        chosen.update(ranked[:per_list])
-    chosen.update(k for k, v in resolved.items()
-                  if len(v['sources']) >= cross_min_lists and active(v['node'], cross_min_stars))
-    incoming = []
-    for rkey in chosen:
-        node = resolved[rkey]['node']
-        incoming.append({'url': node['url'], 'title': node['nameWithOwner'],
-                         'description': node.get('description') or '',
-                         'topics': [n['topic']['name'] for n in (node.get('repositoryTopics') or {}).get('nodes', [])],
-                         'license': (node.get('licenseInfo') or {}).get('spdxId') or ''})
-    candidates = curate(incoming, known=set())
-    by_key = {repo_key(item['url']): item for item in incoming}
-    for cand in candidates:
-        cand['license'] = by_key[repo_key(cand['url'])]['license']
-    draft = draft_decisions(candidates)
-    titles = {key: ref['title'] for key, ref in data['references'].items()}
-    for entry in draft['accept']:
-        rkey = repo_key(entry['url'])
-        cited_by = sorted(resolved[rkey]['sources'])
-        main_areas = [a for s in cited_by for a in data['references'][s].get('areas', [])]
-        if main_areas and main_areas[0] not in entry['areas']:
-            entry['areas'] = [main_areas[0]] + entry['areas'][:2]
-        for label in (label for s in cited_by for label in data['references'][s].get('risk', [])):
-            if label not in entry['risk']:
-                entry['risk'].append(label)
-        names = [titles[s] for s in cited_by]
-        entry['group'] = 'Cited by ' + ', '.join(names[:2]) + (f' (+{len(names) - 2})' if len(names) > 2 else '')
-        entry['cited_by'] = cited_by
-        entry['stars'] = resolved[rkey]['node']['stargazerCount']  # review aid; not stored by accept
-    draft['accept'].sort(key=lambda e: -e['stars'])
-    return {'sources': report, 'candidates': len(draft['accept']), 'decisions': draft}
+from .catalog_expand import (  # noqa: E402, F401
+    _EXPAND_FIELDS,
+    _EXPAND_SKIP_OWNERS,
+    _GITHUB_LINK,
+    _gh_readme,
+    _gh_repo_details,
+    cited_repositories,
+    draft_evidence,
+    expand_lists,
+    internal_markdown_links,
+    list_sources,
+    summarize_readme_compatibility,
+)
 
 
 README_PATH = ROOT / 'README.md'
@@ -724,6 +595,8 @@ def _today():
 def _write_catalog(path, data):
     validate_references(data)
     _write_json_atomic(path, data)
+    _CATALOG_CACHE['sig'] = None
+    _CATALOG_CACHE['data'] = None
 
 
 def review_reference(key, *, claim, source, license_note=None, license_source=None, catalog_path=None, today=None):
@@ -746,15 +619,80 @@ def review_reference(key, *, claim, source, license_note=None, license_source=No
     return key
 
 
-def accept_reference(entry, *, catalog_path=None, today=None):
-    """Add one reviewed reference to the canonical catalog; returns its key.
-
-    ``entry`` needs url, category and areas; title defaults to the GitHub slug or URL,
-    kind to ``repository`` for GitHub and ``site`` otherwise. Raises ValueError on
-    duplicates or invalid fields; the file is only written after validation passes.
-    """
+def review_references_batch(reviews, *, catalog_path=None, today=None):
+    """Apply a batch of compatibility and/or license reviews in a single atomic catalog write."""
     path = Path(catalog_path or CATALOG_PATH)
     data = json_read(path)
+    date = today or _today()
+    updated, errors = [], []
+    for item in reviews:
+        if not isinstance(item, dict) or not item.get('id'):
+            errors.append(('<missing-id>', 'Review entry requires an id'))
+            continue
+        key = str(item['id'])
+        if key not in data['references']:
+            errors.append((key, f'Unknown reference ID: {key}'))
+            continue
+        ref = dict(data['references'][key])
+        checked = item.get('checked') or date
+        changed = False
+        if item.get('compatibility') and item.get('compatibility_source'):
+            ref['compatibility'] = {'claim': item['compatibility'], 'source': item['compatibility_source'], 'checked': checked}
+            changed = True
+        if item.get('license') is not None:
+            if item['license'] != ref.get('license'):
+                ref.pop('license_source', None)
+            ref['license'] = item['license']
+            changed = True
+        if item.get('license_source') is not None:
+            ref['license_source'] = item['license_source']
+            changed = True
+        if not changed:
+            continue
+        ref['reviewed'] = checked
+        probe = {**data, 'references': {**data['references'], key: ref}}
+        try:
+            validate_references(probe)
+        except ValueError as error:
+            errors.append((key, str(error)))
+            continue
+        data['references'][key] = ref
+        updated.append(key)
+    if updated:
+        _write_catalog(path, data)
+    return {'updated': updated, 'errors': errors}
+
+
+def apply_renames(report, *, catalog_path=None, today=None):
+    """Update URLs in-place for renamed GitHub references reported by ``check_references``."""
+    path = Path(catalog_path or CATALOG_PATH)
+    data = json_read(path)
+    refs = data['references']
+    date = today or _today()
+    known_urls_map = {repo_key(r['url']): k for k, r in refs.items()}
+    updated, skipped = [], []
+    for row in report:
+        key = row.get('id')
+        new_url = row.get('renamed_to')
+        if not key or not new_url or key not in refs:
+            continue
+        new_rk = repo_key(new_url)
+        owner = known_urls_map.get(new_rk)
+        if owner and owner != key:
+            skipped.append({'id': key, 'renamed_to': new_url, 'reason': f'already in catalog as {owner}'})
+            continue
+        old_url = refs[key]['url']
+        refs[key]['url'] = new_url
+        refs[key]['reviewed'] = date
+        known_urls_map.pop(repo_key(old_url), None)
+        known_urls_map[new_rk] = key
+        updated.append({'id': key, 'old_url': old_url, 'new_url': new_url})
+    if updated:
+        _write_catalog(path, data)
+    return {'updated': updated, 'skipped': skipped}
+
+
+def _build_reference_record(entry, data, *, today=None):
     url = str(entry.get('url') or '').strip()
     if not url:
         raise ValueError('accept needs a url')
@@ -763,9 +701,9 @@ def accept_reference(entry, *, catalog_path=None, today=None):
         # Never silently publish a redacted variant: credentials in the input mean the source needs review.
         raise ValueError(f'Refusing to add {redact_url(url)[:80]}: {reason}')
     wanted = repo_key(url)
-    for key, ref in data['references'].items():
-        if repo_key(ref['url']) == wanted:
-            raise ValueError(f'Already in catalog as {key}')
+    for existing_key, existing_ref in data['references'].items():
+        if repo_key(existing_ref['url']) == wanted:
+            raise ValueError(f'Already in catalog as {existing_key}')
     slug = _github_slug(url)
     ref = {'title': _one_line(entry.get('title')) or slug or url,
            'url': url,
@@ -789,9 +727,58 @@ def accept_reference(entry, *, catalog_path=None, today=None):
     key = entry.get('key') or reference_key(url)
     if key in data['references']:
         raise ValueError(f'Catalog key {key} already exists; pass an explicit key')
+    return key, ref
+
+
+def accept_reference(entry, *, catalog_path=None, today=None):
+    """Add one reviewed reference to the canonical catalog; returns its key.
+
+    ``entry`` needs url, category and areas; title defaults to the GitHub slug or URL,
+    kind to ``repository`` for GitHub and ``site`` otherwise. Raises ValueError on
+    duplicates or invalid fields; the file is only written after validation passes.
+    """
+    path = Path(catalog_path or CATALOG_PATH)
+    data = json_read(path)
+    key, ref = _build_reference_record(entry, data, today=today)
     data['references'][key] = ref
     _write_catalog(path, data)
     return key
+
+
+def accept_references(entries, *, catalog_path=None, today=None):
+    """Add many reviewed references in a single atomic read-validate-write pass.
+
+    Invalid or duplicate items are recorded in ``errors`` without aborting valid
+    entries, matching the per-entry CLI contract while avoiding O(N^2) catalog rewrites.
+    """
+    from .areas import catalog as area_catalog
+    path = Path(catalog_path or CATALOG_PATH)
+    data = json_read(path)
+    date = today or _today()
+    valid_areas = set(area_catalog())
+    valid_labels = set(data.get('risk_labels', {}))
+    valid_categories = data.get('categories', {})
+    accepted, errors = [], []
+    for entry in entries:
+        try:
+            key, ref = _build_reference_record(entry, data, today=date)
+            # Validate this single entry cheaply before adding it; full catalog validation runs once on write.
+            probe = {'schema_version': 1, 'risk_labels': {k: '' for k in valid_labels},
+                     'categories': valid_categories, 'references': {key: ref}}
+            if 'cited_by' in ref:
+                for src_key in ref['cited_by']:
+                    probe['references'][src_key] = data['references'][src_key]
+            validate_references(probe)
+            if set(ref['areas']) - valid_areas:
+                raise ValueError(f'Reference {key} has unknown areas')
+        except ValueError as error:
+            errors.append((entry.get('url'), str(error)))
+            continue
+        data['references'][key] = ref
+        accepted.append(key)
+    if accepted:
+        _write_catalog(path, data)
+    return {'accepted': accepted, 'errors': errors}
 
 
 def load_decisions(path):

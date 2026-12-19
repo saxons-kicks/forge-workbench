@@ -1,24 +1,17 @@
 # Compatibility, Schema, and Migration Contract
 
 ## CLI & Python Floor
-- **Python:** `>=3.10` (tested on Windows Python 3.10+ and 3.14; CI configured for Windows and Ubuntu across 3.10, 3.12, 3.14).
+- **Python:** `>=3.10` (CI configured for Windows and Ubuntu across Python 3.10, 3.12, and 3.14).
 - **Mandatory runtime dependency:** `PyYAML>=6.0.3,<7`.
-- **Optional extras:** `forge-workbench[semantic]` (`sqlite-vec`, `fastembed`) is strictly opt-in; core commands fall back to stdlib `sqlite3` FTS5 or deterministic heuristics when absent.
-- **Private home:** `~/.forge-workbench` by default; existing data under `~/.ai-workbench-hub` is copied on first use when the new home is absent. `FORGE_WORKBENCH_HOME` and explicit `--home` select a location without automatic copying. See [data migration](DATA-MIGRATION.md).
+- **Optional extras:**
+  - `forge-workbench[semantic]` (`sqlite-vec`, `fastembed`): local hybrid vector + BM25 RRF search; falls back to stdlib SQLite FTS5 when absent.
+  - `forge-workbench[docs]` (`docling`), `forge-workbench[docs-lite]` (`pypdf`), and `forge-workbench[ingest]` (`markitdown[pdf,docx,pptx,xlsx]`): optional local document text extraction for `forge-workbench docs` + `search`.
+- **Private home:** `~/.forge-workbench` by default; existing data under `~/.ai-workbench-hub` is copied on first use when the new home is absent. `FORGE_WORKBENCH_HOME`, legacy `AIWH_HOME`, and `--home` select an explicit location without automatic copying. See [data migration](DATA-MIGRATION.md).
 
-### Windows candidate matrix
+## Distribution & Verification Evidence
 
-The pre-rebrand `ai-workbench` 0.4.0rc1 candidate was verified on Windows 11 x64 (build 26300) with PyYAML 6.0.4 on 2026-11-28. These results do not certify the `forge-workbench` distribution.
-
-| Python | Unit suite | Offline wheel and source verification | Installed managed lifecycle |
-| --- | ---: | --- | --- |
-| 3.10.22 | 238 passed | Passed | Passed |
-| 3.12.10 | 238 passed | Passed | Passed |
-| 3.14.6 | 238 passed | Passed | Passed |
-
-The full unit suite runs from source in isolated environments. The package verifier separately installs the same candidate wheel offline with the corresponding Windows PyYAML wheel and checks the loaded package version. It runs bootstrap, resume, profile update and managed removal, and checks that modified skills, private handoffs and the catalog survive the managed lifecycle.
-
-This matrix covers the Workbench CLI. See [Agent compatibility](AGENTS.md) for hosted model and runtime discovery evidence. CI is configured for Ubuntu as well as Windows. Record hosted runs separately from the Windows workbench checks.
+- **Current candidate (`forge-workbench 0.4.0rc2`):** Published as a pre-release with hosted CI and packaging checks recorded in [PUBLISHING.md](PUBLISHING.md) and adapter runtime checks in [AGENTS.md](AGENTS.md).
+- **Historical Windows baseline (`ai-workbench 0.4.0rc1`, 2026-11-28):** Verified offline on Windows 11 x64 (build 26300) across Python `3.10.22`, `3.12.10`, and `3.14.6` with PyYAML `6.0.4` (238 tests passed on each interpreter, offline wheel/sdist payload checks and installed managed-lifecycle smoke passed). Archived migration reports live in [archive/FORGE-MIGRATION-REPORT.md](archive/FORGE-MIGRATION-REPORT.md) and [archive/PHASE1-REPORT.md](archive/PHASE1-REPORT.md).
 
 ## Private State Schema (`.ai-workbench/state.json`)
 - **Current version:** `schema_version: 2`.
@@ -31,6 +24,10 @@ This matrix covers the Workbench CLI. See [Agent compatibility](AGENTS.md) for h
 - **Current version:** `schema_version: 1`.
 - **Ownership & rollback:** Every `init` and `managed remove` operation is journaled in `.ai-workbench/managed-files.transaction` with preimage backups. Modified user files and conflicting unmanifested files are preserved, never overwritten or deleted.
 
-## Deprecation Policy
-- Pre-1.0 (`0.x.y`): additive CLI flags and optional schema fields are introduced without breaking existing consumers; breaking schema changes require an explicit migration path.
-- Post-1.0: incompatible CLI, schema, or manifest changes require a major version increment.
+## Legacy Aliases & Deprecation Policy
+- **Retained through `1.x` (planned removal no earlier than `2.0`):**
+  - `aiwh` CLI entry point and `import aiwh` module alias (`src/aiwh/`).
+  - `AIWH_HOME` and `AIWH_TAXONOMY` environment variable fallbacks.
+  - First-use migration copy from `~/.ai-workbench-hub` to `~/.forge-workbench`.
+- **Stable across `1.x`:** project-local `.ai-workbench/` directories, `<!-- AIWH:BEGIN --> ... <!-- AIWH:END -->` managed instruction markers, and `aiwh-map/1` project-map schema identifiers remain stable so existing manifests and transaction recovery continue working.
+- **Versioning rules:** Pre-1.0 (`0.x.y`) additive CLI flags and optional schema fields remain backward compatible; post-1.0 incompatible CLI, schema, or manifest changes require a major version increment.
