@@ -22451,6 +22451,196 @@
       ],
       "reviewed": "2026-12-19",
       "description": "Open-source offline-first block-based sermon preparation and Bible study workspace PWA for pastors and church leaders."
+    },
+    "imranr98-obtainium": {
+      "title": "ImranR98/Obtainium",
+      "url": "https://github.com/ImranR98/Obtainium",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "mobile-app"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Android app updater that tracks and installs releases directly from official GitHub, GitLab, F-Droid, and web sources.",
+      "license_source": "https://github.com/ImranR98/Obtainium/blob/9f0bb2c82a4d91361f5c2f709a3f730cd9d39629/LICENSE.txt"
+    },
+    "rikkaapps-shizuku": {
+      "title": "RikkaApps/Shizuku",
+      "url": "https://github.com/RikkaApps/Shizuku",
+      "category": "android-managed",
+      "kind": "repository",
+      "areas": [
+        "mobile-app",
+        "security"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Android service that exposes system APIs to ordinary apps over ADB/Wireless Debugging without requiring root access.",
+      "license_source": "https://github.com/RikkaApps/Shizuku/blob/b844bc491f1790c72328e1a8e5b2349f8978f0ea/LICENSE"
+    },
+    "aistra0528-hail": {
+      "title": "aistra0528/Hail",
+      "url": "https://github.com/aistra0528/Hail",
+      "category": "android-managed",
+      "kind": "repository",
+      "areas": [
+        "mobile-app"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Open-source Android utility to disable, suspend, or hide rarely used apps via Shizuku or Device Owner to reduce background RAM and battery drain.",
+      "license_source": "https://github.com/aistra0528/Hail/blob/f53e7bb255c2f51fbd8e5e46591907d89453c5db/LICENSE"
+    },
+    "samolego-canta": {
+      "title": "samolego/Canta",
+      "url": "https://github.com/samolego/Canta",
+      "category": "android-managed",
+      "kind": "repository",
+      "areas": [
+        "mobile-app"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "LGPL-3.0.",
+      "description": "On-device rootless Android debloater using Shizuku and the Universal Android Debloater safety classifications.",
+      "license_source": "https://github.com/samolego/Canta/blob/bbebcda963ac0eb416ef37c89038612317f5c12f/LICENSE"
+    },
+    "ente-io-ente": {
+      "title": "ente/ente",
+      "url": "https://github.com/ente/ente",
+      "category": "review-security",
+      "kind": "repository",
+      "areas": [
+        "security",
+        "mobile-app",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "AGPL-3.0.",
+      "description": "End-to-end encrypted open-source platform including Ente Auth (cross-platform 2FA/TOTP authenticator) and Ente Photos.",
+      "license_source": "https://github.com/ente/ente/blob/074c770cd049f955bb3b9ca4558981268da155ac/LICENSE"
+    },
+    "beemdevelopment-aegis": {
+      "title": "beemdevelopment/Aegis",
+      "url": "https://github.com/beemdevelopment/Aegis",
+      "category": "review-security",
+      "kind": "repository",
+      "areas": [
+        "security",
+        "mobile-app"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Free, secure, and open-source Android 2FA authenticator with encrypted local vault backups and broad import/export support.",
+      "license_source": "https://github.com/beemdevelopment/Aegis/blob/d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8/LICENSE"
+    },
+    "researchxxl-syncthing-android": {
+      "title": "researchxxl/syncthing-android",
+      "url": "https://github.com/researchxxl/syncthing-android",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "mobile-app",
+        "cloud-infrastructure",
+        "devops"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MPL-2.0.",
+      "description": "Actively maintained Syncthing-Fork wrapper for Android enabling continuous peer-to-peer local folder synchronization.",
+      "license_source": "https://github.com/researchxxl/syncthing-android/blob/4ef0b4cc9fc8ce35dfca3177898544f60900668b/LICENSE"
+    },
+    "termux-termux-app": {
+      "title": "termux/termux-app",
+      "url": "https://github.com/termux/termux-app",
+      "category": "android-managed",
+      "kind": "repository",
+      "areas": [
+        "mobile-app",
+        "devops",
+        "security"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0 (with component notices in LICENSE.md).",
+      "description": "Android terminal emulator and Linux environment app supporting OpenSSH, rsync, Python, and Git without root.",
+      "license_source": "https://github.com/termux/termux-app/blob/e2b18af452cd4a67e349e85a2de74b226613717b/LICENSE.md"
+    },
+    "junkfood02-seal": {
+      "title": "JunkFood02/Seal",
+      "url": "https://github.com/JunkFood02/Seal",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "mobile-app",
+        "content-creation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Material You Android video and audio downloader powered by yt-dlp.",
+      "license_source": "https://github.com/JunkFood02/Seal/blob/5a4f5fb920e668424b4ffffa321d36f269c2e019/LICENSE"
+    },
+    "mrrfv-open-android-backup": {
+      "title": "mrrfv/open-android-backup",
+      "url": "https://github.com/mrrfv/open-android-backup",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "mobile-app",
+        "operations"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Cross-platform rootless Android backup tool using ADB and a companion app with encrypted 7-Zip archives instead of deprecated adb backup.",
+      "license_source": "https://github.com/mrrfv/open-android-backup/blob/55eb8b3c3bf4936bfd38f9f13c5eb41e0bd0eaf8/LICENSE"
+    },
+    "jpstotz-better-adb-sync": {
+      "title": "jpstotz/better-adb-sync",
+      "url": "https://github.com/jpstotz/better-adb-sync",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "mobile-app",
+        "devops"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Python 3 rsync-like bidirectional file synchronization utility over ADB with exclude patterns.",
+      "license_source": "https://github.com/jpstotz/better-adb-sync/blob/e09619169906820707f49a11504ac5ce2abed564/LICENSE"
+    },
+    "uad-ng": {
+      "title": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+      "url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+      "category": "android-managed",
+      "kind": "repository",
+      "areas": [
+        "mobile-app",
+        "desktop"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Cross-platform GUI and community-curated safety database for rootless Android package debloating over ADB.",
+      "license_source": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/61fda8ba7b07aff0fb1351e705455ae3961fb868/LICENSE"
     }
   }
 }
