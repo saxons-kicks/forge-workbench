@@ -30,8 +30,9 @@ def _slug(text):
 
 
 def build_handoff(project):
+    from .manifest import project_state_dir
     data = inspect_project(project)
-    state_path = Path(project).expanduser().resolve() / '.ai-workbench' / 'state.json'
+    state_path = project_state_dir(project) / 'state.json'
     state = _continuity_state(data, state_path)  # read-only: nothing is written here
     return data, state
 

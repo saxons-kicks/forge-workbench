@@ -142,7 +142,7 @@ def smoke_install(wheel, expected_version, wheelhouse=None, reuse_dependencies=F
             raise ValueError(f'Installed version {evidence["workbench"]} differs from pyproject.toml ({expected_version})')
         private = directory / 'private'
         cli = [executable, '-I', '-m', 'forge_workbench', '--home', private]
-        for command in ('init', 'managed', 'resume', 'audit', 'profiles', 'areas', 'recommend',
+        for command in ('init', 'managed', 'migrate', 'resume', 'audit', 'profiles', 'areas', 'recommend',
                         'capabilities', 'sync', 'attach', 'report', 'favorite', 'doctor', 'global-integration'):
             run([*cli, command, '--help'], directory)
         run([*cli, 'managed', 'remove', '--help'], directory)
@@ -172,10 +172,10 @@ def smoke_install(wheel, expected_version, wheelhouse=None, reuse_dependencies=F
         json.loads(run([*cli, 'audit', project], directory))
         json.loads(run([*cli, 'recommend', project, '--area', 'frontend', '--json'], directory))
         run([*cli, 'resume', project, '--dry-run'], directory)
-        if (project / '.ai-workbench/CONTEXT.md').exists():
+        if (project / '.forge-workbench/CONTEXT.md').exists():
             raise ValueError('Resume preview wrote a handoff')
         run([*cli, 'resume', project], directory)
-        if not (project / '.ai-workbench/CONTEXT.md').is_file():
+        if not (project / '.forge-workbench/CONTEXT.md').is_file():
             raise ValueError('Resume did not write a handoff')
         stars = directory / 'stars.json'
         stars.write_text(json.dumps([
@@ -199,7 +199,7 @@ def smoke_install(wheel, expected_version, wheelhouse=None, reuse_dependencies=F
         run([launcher, '--home', private, 'handoff', 'feedback', project, '--id', baseline[1]['id'],
              '--selection', 'selected', '--usefulness', 'useful', '--goal', 'Compare Playwright screenshots',
              '--rationale', 'Helped compare screenshot differences'], directory)
-        state_file = project / '.ai-workbench/state.json'
+        state_file = project / '.forge-workbench/state.json'
         catalog_file = private / 'catalog.json'
         before = state_file.read_bytes(), catalog_file.read_bytes()
         ranked = json.loads(run(task_command, directory))['task_resources']
@@ -212,7 +212,7 @@ def smoke_install(wheel, expected_version, wheelhouse=None, reuse_dependencies=F
             raise ValueError('Recommendation wrote to private state or the catalog')
         evidence['recommendation_feedback'] = {'base_rank': 2, 'rank': 1}
         run([*cli, 'attach', '--project', project, '--dry-run'], directory)
-        handoff = project / '.ai-workbench/CONTEXT.md'
+        handoff = project / '.forge-workbench/CONTEXT.md'
         private_before = (state_file.read_bytes(), handoff.read_bytes(), catalog_file.read_bytes())
         update = [*options, '--profile', 'backend']
         preview = json.loads(run([*cli, *update, '--dry-run'], directory))

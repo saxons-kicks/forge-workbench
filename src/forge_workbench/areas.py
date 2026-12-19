@@ -12,7 +12,7 @@ from .workbench import CAPABILITIES, registry
 
 IGNORED = {'.git', '.venv', 'venv', 'node_modules', 'dist', 'build', 'coverage',
            '.next', '.idea', '__pycache__', 'vendor', '.gradle', 'bin', 'obj',
-           '.ai-workbench', '.agents', '.claude', '.openclaude'}
+           '.forge-workbench', '.ai-workbench', '.agents', '.claude', '.openclaude'}
 MAX_FILES = 2500
 MAX_TEXT = 40000
 
@@ -69,9 +69,9 @@ def _generated_files(project: Path):
     Without this, a second ``init --auto-areas`` would read the AGENTS.md/CLAUDE.md the first run wrote
     and recruit areas from its own output, so re-running init would not be idempotent.
     """
-    from .manifest import BEGIN, END
+    from .manifest import _block_span, has_managed_markers, project_state_dir
     try:
-        data = json.loads((project / '.ai-workbench' / 'managed-files.json').read_text(encoding='utf-8'))
+        data = json.loads((project_state_dir(project) / 'managed-files.json').read_text(encoding='utf-8'))
     except (OSError, ValueError):
         return set()
     files = data.get('files') if isinstance(data, dict) else None
@@ -84,11 +84,12 @@ def _generated_files(project: Path):
             text = target.read_text(encoding='utf-8', errors='replace')
         except OSError:
             continue
-        if BEGIN in text and END in text and text.index(BEGIN) < text.index(END):
-            text = text[:text.index(BEGIN)] + text[text.index(END) + len(END):]
+        span = _block_span(text)
+        if span is not None:
+            text = text[:span[0]] + text[span[1]:]
             if not text.strip():
                 generated.add(rel)
-        elif BEGIN not in text and END not in text:
+        elif not has_managed_markers(text):
             generated.add(rel)
     return generated
 

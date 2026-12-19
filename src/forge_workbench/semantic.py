@@ -80,7 +80,8 @@ def _source_fingerprint(source, home, project=None):
     if source == 'handoffs':
         if project is None:
             return 'none'
-        state_file = Path(project).expanduser().resolve() / '.ai-workbench' / 'state.json'
+        from .manifest import project_state_dir
+        state_file = project_state_dir(project) / 'state.json'
         return f'{state_file}:{_stat_sig(state_file)}'
     return 'unknown'
 
@@ -122,7 +123,8 @@ def _collect_documents(home=None, source='all', project=None):
                 'body': text,
             })
     if source in ('all', 'handoffs') and project is not None:
-        root = Path(project).expanduser().resolve() / '.ai-workbench'
+        from .manifest import project_state_dir
+        root = project_state_dir(project)
         state_file = root / 'state.json'
         if state_file.is_file():
             try:

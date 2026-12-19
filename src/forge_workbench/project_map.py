@@ -217,8 +217,9 @@ def project_map_markdown(mapping):
 
 
 def save_project_map(project, mapping):
-    """Persist ``PROJECT_MAP.json`` and ``PROJECT_MAP.md`` inside ``.ai-workbench/``."""
-    folder = Path(project).expanduser().resolve() / '.ai-workbench'
+    """Persist ``PROJECT_MAP.json`` and ``PROJECT_MAP.md`` inside the private state directory."""
+    from .manifest import project_state_dir
+    folder = project_state_dir(project)
     folder.mkdir(exist_ok=True)
     json_path = folder / 'PROJECT_MAP.json'
     md_path = folder / 'PROJECT_MAP.md'
@@ -254,8 +255,9 @@ def project_map_to_graph(mapping):
 
 
 def save_graph(repo, mapping, path=None):
-    """Write the graph JSON (default ``.ai-workbench/graph.json``, a gitignored area)."""
-    target = Path(path) if path else Path(repo).expanduser().resolve() / '.ai-workbench' / 'graph.json'
+    """Write the graph JSON (default ``.forge-workbench/graph.json`` or legacy ``.ai-workbench/graph.json``)."""
+    from .manifest import project_state_dir
+    target = Path(path) if path else project_state_dir(repo) / 'graph.json'
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(project_map_to_graph(mapping), indent=2, ensure_ascii=False) + '\n',
                       encoding='utf-8', newline='\n')

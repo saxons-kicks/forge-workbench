@@ -19,8 +19,8 @@ from forge_workbench.manifest import (ManagedFilePlan, ManagedFileTransaction,  
                                       remove_managed)
 from forge_workbench.workbench import bootstrap, global_integration  # noqa: E402
 
-TRANSACTION = '.ai-workbench/managed-files.transaction'
-LOCK = '.ai-workbench/managed-files.lock'
+TRANSACTION = '.forge-workbench/managed-files.transaction'
+LOCK = '.forge-workbench/managed-files.lock'
 
 
 def snapshot(root):
@@ -67,7 +67,7 @@ class JunctionTests(AuditCase):
 
         self.assertEqual(list(outside.iterdir()), [])
         self.assertTrue(any(name.startswith('.claude/') for name in result['managed_files']['conflicting']))
-        manifest_files = json.loads((self.project / '.ai-workbench/managed-files.json').read_text(encoding='utf-8'))
+        manifest_files = json.loads((self.project / '.forge-workbench/managed-files.json').read_text(encoding='utf-8'))
         self.assertFalse(any(name.startswith('.claude/') for name in manifest_files['files']))
 
     def test_remove_does_not_delete_or_prune_through_junction(self):
@@ -87,7 +87,7 @@ class JunctionTests(AuditCase):
     def test_transaction_refuses_junction_target(self):
         outside = self.root / 'outside'
         outside.mkdir()
-        (self.project / '.ai-workbench').mkdir()
+        (self.project / '.forge-workbench').mkdir()
         self.junction(self.project / 'linked', outside)
         transaction = ManagedFileTransaction(self.project, False)
         self.addCleanup(transaction.release)
@@ -106,7 +106,7 @@ class RollbackTests(AuditCase):
 
     def test_ambiguous_markers_are_a_conflict_not_a_half_applied_init(self):
         agents = self.project / 'AGENTS.md'
-        original = 'mine\n<!-- AIWH:BEGIN -->\nx\n<!-- AIWH:END -->\n<!-- AIWH:BEGIN -->\n'
+        original = 'mine\n<!-- FORGE-WORKBENCH:BEGIN -->\nx\n<!-- FORGE-WORKBENCH:END -->\n<!-- FORGE-WORKBENCH:BEGIN -->\n'
         agents.write_text(original, encoding='utf-8')
 
         result = self.init()
@@ -131,19 +131,19 @@ class RollbackTests(AuditCase):
 
     def test_non_dict_attachment_does_not_crash(self):
         self.init()
-        attachment = self.project / '.ai-workbench/attachment.json'
+        attachment = self.project / '.forge-workbench/attachment.json'
         attachment.write_text('[]', encoding='utf-8')
         result = self.init()
         # attachment.json is regenerated private output: it is rebuilt, not a traceback/conflict.
         self.assertIsInstance(json.loads(attachment.read_text(encoding='utf-8')), dict)
-        self.assertNotIn('.ai-workbench/attachment.json', result['managed_files']['conflicting'])
+        self.assertNotIn('.forge-workbench/attachment.json', result['managed_files']['conflicting'])
         self.assertFalse((self.project / TRANSACTION).exists())
 
     def test_corrupt_catalog_fails_before_any_write(self):
         (self.home / 'catalog.json').write_text('{', encoding='utf-8')
         with self.assertRaises(ValueError):
             self.init()
-        self.assertFalse((self.project / '.ai-workbench').exists())
+        self.assertFalse((self.project / '.forge-workbench').exists())
         (self.home / 'catalog.json').unlink()
         self.assert_clean_after({})
 
@@ -219,7 +219,7 @@ class LockTests(AuditCase):
         first.finish()
         self.assertFalse((self.project / LOCK).exists())
         self.assertIn('extra.txt', json.loads(
-            (self.project / '.ai-workbench/managed-files.json').read_text(encoding='utf-8'))['files'])
+            (self.project / '.forge-workbench/managed-files.json').read_text(encoding='utf-8'))['files'])
 
 
 class InstructionBlockTests(AuditCase):
@@ -257,7 +257,7 @@ class InstructionBlockTests(AuditCase):
         agents = self.project / 'AGENTS.md'
         agents.write_text('# Team rules\n', encoding='utf-8')
         self.init()
-        manifest_path = self.project / '.ai-workbench/managed-files.json'
+        manifest_path = self.project / '.forge-workbench/managed-files.json'
         data = json.loads(manifest_path.read_text(encoding='utf-8'))
         data['files']['AGENTS.md'] = hashlib.sha256(agents.read_bytes()).hexdigest()
         manifest_path.write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')
@@ -271,7 +271,7 @@ class InstructionBlockTests(AuditCase):
 class LineEndingTests(AuditCase):
     def to_crlf(self):
         for path in self.project.rglob('*'):
-            if path.is_file() and '.ai-workbench' not in path.parts:
+            if path.is_file() and '.forge-workbench' not in path.parts:
                 data = path.read_bytes()
                 path.write_bytes(data.replace(b'\r\n', b'\n').replace(b'\n', b'\r\n'))
 
@@ -288,11 +288,11 @@ class LineEndingTests(AuditCase):
     def test_fresh_clone_without_manifest_adopts_identical_files(self):
         self.init()
         import shutil
-        shutil.rmtree(self.project / '.ai-workbench')
+        shutil.rmtree(self.project / '.forge-workbench')
         self.to_crlf()
         result = self.init()
         self.assertEqual(result['managed_files']['conflicting'], [])
-        files = json.loads((self.project / '.ai-workbench/managed-files.json').read_text(encoding='utf-8'))['files']
+        files = json.loads((self.project / '.forge-workbench/managed-files.json').read_text(encoding='utf-8'))['files']
         self.assertIn('.agents/skills/wb-project-bootstrap/SKILL.md', files)
         self.assertIn('AGENTS.md', files)
         removal = remove_managed(self.project)
@@ -344,13 +344,13 @@ class IgnoreFileTests(AuditCase):
         ignore.write_bytes(ignore.read_bytes() + b'node_modules/\n')
         result = self.init()
         self.assertNotIn('.gitignore', result['managed_files']['conflicting'])
-        self.assertEqual(ignore.read_text(encoding='utf-8').count('.ai-workbench/'), 1)
+        self.assertEqual(ignore.read_text(encoding='utf-8').count('.forge-workbench/'), 1)
         self.assertIn('node_modules/', ignore.read_text(encoding='utf-8'))
 
     def test_equivalent_rules_are_not_duplicated(self):
         ignore = self.project / '.gitignore'
-        for content in ('.ai-workbench\n', '/.ai-workbench/\n', '﻿.ai-workbench/\n',
-                        'build/\n.ai-workbench/   \n', '/.ai-workbench\r\n'):
+        for content in ('.forge-workbench\n', '/.forge-workbench/\n', '﻿.forge-workbench/\n',
+                        'build/\n.forge-workbench/   \n', '/.forge-workbench\r\n'):
             with self.subTest(content=content):
                 ignore.write_bytes(content.encode('utf-8'))
                 self.init(dry_run=False)
@@ -365,7 +365,7 @@ class PruneTests(AuditCase):
         remove_managed(self.project)
         self.assertTrue((self.project / '.agents').is_dir())
         self.assertFalse((self.project / '.agents/skills').exists())
-        self.assertFalse((self.project / '.ai-workbench/agents').exists())
+        self.assertFalse((self.project / '.forge-workbench/agents').exists())
 
     def test_directory_with_user_files_is_kept(self):
         self.init()
@@ -404,7 +404,7 @@ class RecoveryEscapeHatchTests(AuditCase):
 
         self.assertFalse((self.project / TRANSACTION).exists())
         self.assertEqual(target.read_text(encoding='utf-8'), 'user edit after the crash')
-        self.assertTrue(list((self.project / '.ai-workbench').glob('managed-files.abandoned-*')))
+        self.assertTrue(list((self.project / '.forge-workbench').glob('managed-files.abandoned-*')))
         self.assertFalse(list(target.parent.glob('*.aiwh-*.tmp')))
         self.init(dry_run=True)
 
@@ -440,7 +440,7 @@ class InitExitCodeTests(AuditCase):
     def test_init_exits_1_on_conflicts(self):
         arguments = ['--home', str(self.home), 'init', str(self.project), '--profile', 'devops']
         self.assertEqual(quiet_main(arguments), 0)
-        (self.project / 'AI-WORKBENCH.md').write_text('user owned', encoding='utf-8')
+        (self.project / 'FORGE-WORKBENCH.md').write_text('user owned', encoding='utf-8')
         self.assertEqual(quiet_main(arguments + ['--dry-run']), 1)
         self.assertEqual(quiet_main(arguments), 1)
 
@@ -451,8 +451,9 @@ class HelperTests(unittest.TestCase):
         self.assertNotEqual(manifest.content_digest(b'\0a\r\n'), manifest.content_digest(b'\0a\n'))
 
     def test_has_ignore_rule(self):
-        self.assertTrue(manifest.has_ignore_rule('**/.ai-workbench/\n'))
-        self.assertFalse(manifest.has_ignore_rule('.ai-workbench-other/\n# .ai-workbench/\n'))
+        self.assertTrue(manifest.has_ignore_rule('**/.forge-workbench/\n'))
+        self.assertFalse(manifest.has_ignore_rule('.forge-workbench-other/\n# .forge-workbench/\n'))
+        self.assertTrue(manifest.has_ignore_rule('**/.ai-workbench/\n', '.ai-workbench'))
 
 
 if __name__ == '__main__':
@@ -473,7 +474,7 @@ class AttachInteropTests(AuditCase):
         self.assertEqual(result['managed_files']['conflicting'], [])
         agents = (self.project / 'AGENTS.md').read_text(encoding='utf-8')
         self.assertIn('## Forge Workbench project context', agents)
-        self.assertEqual(agents.count('<!-- AIWH:BEGIN -->'), 1)
+        self.assertEqual(agents.count('<!-- FORGE-WORKBENCH:BEGIN -->'), 1)
 
     def test_init_attach_init_and_remove_have_no_conflicts(self):
         self.init()
@@ -482,7 +483,7 @@ class AttachInteropTests(AuditCase):
         self.attach()
         removed = workbench.remove_managed(self.project)
         self.assertEqual(removed['conflicting'], [])
-        self.assertFalse((self.project / '.ai-workbench' / 'RESOURCES.md').exists())
+        self.assertFalse((self.project / '.forge-workbench' / 'RESOURCES.md').exists())
 
 
 @unittest.skipUnless(os.name == 'nt', 'Windows 8.3 short names')

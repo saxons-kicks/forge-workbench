@@ -11,8 +11,17 @@ import uuid
 from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
 
-BEGIN, END = '<!-- AIWH:BEGIN -->', '<!-- AIWH:END -->'
-APPENDED = '<!-- AIWH:APPENDED -->'
+STATE_DIR = '.forge-workbench'
+LEGACY_STATE_DIR = '.ai-workbench'
+STATE_DIRS = (STATE_DIR, LEGACY_STATE_DIR)
+PROJECT_GUIDE = 'FORGE-WORKBENCH.md'
+LEGACY_PROJECT_GUIDE = 'AI-WORKBENCH.md'
+PROJECT_GUIDES = (PROJECT_GUIDE, LEGACY_PROJECT_GUIDE)
+
+BEGIN, END = '<!-- FORGE-WORKBENCH:BEGIN -->', '<!-- FORGE-WORKBENCH:END -->'
+APPENDED = '<!-- FORGE-WORKBENCH:APPENDED -->'
+LEGACY_BEGIN, LEGACY_END = '<!-- AIWH:BEGIN -->', '<!-- AIWH:END -->'
+LEGACY_APPENDED = '<!-- AIWH:APPENDED -->'
 IGNORE_NOTE = '# Forge Workbench private local context'
 APPENDED_IGNORE_NOTE = IGNORE_NOTE + ' (appended)'
 
@@ -22,9 +31,14 @@ INSTRUCTION_FILES = ('AGENTS.md', 'CLAUDE.md')
 IGNORE_FILE = '.gitignore'
 # Private outputs that `attach` and `init` both regenerate; overwriting or removing
 # them never loses user work, so they are owned without whole-file hash checks.
-REGENERATED_FILES = frozenset({'.ai-workbench/RESOURCES.md', '.ai-workbench/attachment.json'})
-LOCK_FILE = '.ai-workbench/managed-files.lock'
-DIRECTORIES_FILE = '.ai-workbench/managed-dirs.json'
+REGENERATED_FILES = frozenset({
+    f'{STATE_DIR}/RESOURCES.md',
+    f'{STATE_DIR}/attachment.json',
+    f'{LEGACY_STATE_DIR}/RESOURCES.md',
+    f'{LEGACY_STATE_DIR}/attachment.json',
+})
+LOCK_FILE = f'{STATE_DIR}/managed-files.lock'
+DIRECTORIES_FILE = f'{STATE_DIR}/managed-dirs.json'
 RECOVER_HINT = ('run `forge-workbench managed recover PROJECT --abandon` to keep the current files '
                 'and set the interrupted transaction aside')
 
@@ -33,13 +47,49 @@ _NAME_SURROGATE = 0x20000000
 _UNSET = object()
 
 
+def project_state_dirname(project) -> str:
+    """Return ``.forge-workbench`` for new/migrated projects, ``.ai-workbench`` for legacy ones."""
+    root = Path(project).expanduser()
+    try:
+        root = root.resolve()
+    except OSError:
+        pass
+    new_dir = root / STATE_DIR
+    legacy_dir = root / LEGACY_STATE_DIR
+    if new_dir.exists() or _is_link_like(new_dir):
+        return STATE_DIR
+    if legacy_dir.exists() or _is_link_like(legacy_dir):
+        return LEGACY_STATE_DIR
+    return STATE_DIR
+
+
+def project_state_dir(project) -> Path:
+    """Return the resolved per-project private state directory."""
+    root = Path(project).expanduser().resolve()
+    return root / project_state_dirname(root)
+
+
+def project_guide_name(project) -> str:
+    """Return ``AI-WORKBENCH.md`` only for legacy ``.ai-workbench`` projects without ``FORGE-WORKBENCH.md``."""
+    root = Path(project).expanduser()
+    try:
+        root = root.resolve()
+    except OSError:
+        pass
+    if (root / PROJECT_GUIDE).exists():
+        return PROJECT_GUIDE
+    if project_state_dirname(root) == LEGACY_STATE_DIR:
+        return LEGACY_PROJECT_GUIDE
+    return PROJECT_GUIDE
+
+
 def line_ending(content):
     return '\r\n' if '\r\n' in content else '\n'
 
 
-def managed_ignore_text(original):
+def managed_ignore_text(original, state_dirname=STATE_DIR):
     eol = line_ending(original)
-    return original + eol.join(('', '', APPENDED_IGNORE_NOTE, '.ai-workbench/', ''))
+    return original + eol.join(('', '', APPENDED_IGNORE_NOTE, f'{state_dirname}/', ''))
 
 
 def _long_path(path):
@@ -63,8 +113,9 @@ def _long_path(path):
     return Path(buffer.value, *tail)
 
 
-def has_ignore_rule(text):
-    """True when an ignore file already contains an equivalent ``.ai-workbench/`` rule."""
+def has_ignore_rule(text, state_dirname=STATE_DIR):
+    """True when an ignore file already contains an equivalent rule for ``state_dirname``."""
+    accepted = (state_dirname, f'{state_dirname}/', f'{state_dirname}/*', f'{state_dirname}/**')
     for index, line in enumerate(text.splitlines()):
         value = line.lstrip('﻿') if index == 0 else line
         value = value.rstrip()
@@ -72,7 +123,7 @@ def has_ignore_rule(text):
             value = value[3:]
         elif value.startswith('/'):
             value = value[1:]
-        if value in ('.ai-workbench', '.ai-workbench/', '.ai-workbench/*', '.ai-workbench/**'):
+        if value in accepted:
             return True
     return False
 
@@ -94,13 +145,34 @@ def _digest_matches(data, stored):
     return stored == content_digest(data) or stored == hashlib.sha256(data).hexdigest()
 
 
-def _block_span(text):
-    if text.count(BEGIN) != 1 or text.count(END) != 1:
+def has_managed_markers(text):
+    """True when ``text`` contains any current or legacy Forge Workbench marker."""
+    return any(marker in text for marker in (BEGIN, END, LEGACY_BEGIN, LEGACY_END))
+
+
+def _find_block(text):
+    """Return ``(start, end, begin, end_marker, appended)`` for a single unambiguous block."""
+    has_new = BEGIN in text or END in text
+    has_legacy = LEGACY_BEGIN in text or LEGACY_END in text
+    if has_new and has_legacy:
         return None
-    start, end = text.index(BEGIN), text.index(END) + len(END)
+    if has_new:
+        begin, end_marker, appended = BEGIN, END, APPENDED
+    elif has_legacy:
+        begin, end_marker, appended = LEGACY_BEGIN, LEGACY_END, LEGACY_APPENDED
+    else:
+        return None
+    if text.count(begin) != 1 or text.count(end_marker) != 1:
+        return None
+    start, end = text.index(begin), text.index(end_marker) + len(end_marker)
     if end < start:
         return None
-    return start, end
+    return start, end, begin, end_marker, appended
+
+
+def _block_span(text):
+    found = _find_block(text)
+    return (found[0], found[1]) if found is not None else None
 
 
 def block_digest(data):
@@ -204,9 +276,10 @@ class ProjectLock:
 
     STALE_UNREADABLE_SECONDS = 60
 
-    def __init__(self, project):
+    def __init__(self, project, state_dirname=None):
         self.project = Path(project)
-        self.path = self.project / Path(*PurePosixPath(LOCK_FILE).parts)
+        self.state_dirname = state_dirname or project_state_dirname(self.project)
+        self.path = self.project / self.state_dirname / 'managed-files.lock'
         self.token = None
         self.created_directory = False
 
@@ -318,21 +391,23 @@ def _unique_json_object(pairs):
 
 
 class ManagedFileTransaction:
-    DIRECTORY = '.ai-workbench/managed-files.transaction'
+    DIRECTORY = f'{STATE_DIR}/managed-files.transaction'
 
-    def __init__(self, project, dry_run, *, recover=True):
+    def __init__(self, project, dry_run, *, recover=True, state_dirname=None):
         self.project = Path(project).resolve()
         self.dry_run = dry_run
-        self.root_relative = PurePosixPath(self.DIRECTORY)
+        self.state_dirname = state_dirname or project_state_dirname(self.project)
+        self.root_relative = PurePosixPath(f'{self.state_dirname}/managed-files.transaction')
         self.root = self.project / Path(*self.root_relative.parts)
         self.journal_path = self.root / 'journal.json'
         self.data = None
         self.created_dirs = []
-        self.lock = ProjectLock(self.project)
+        self.lock = ProjectLock(self.project, state_dirname=self.state_dirname)
+        state_path = self.project / self.state_dirname
         if dry_run:
             self.lock.check()
-        elif (self.project / '.ai-workbench').is_dir() or _is_link_like(self.project / '.ai-workbench'):
-            # Without .ai-workbench there is nothing to recover; the lock is taken on first write.
+        elif state_path.is_dir() or _is_link_like(state_path):
+            # Without the state dir there is nothing to recover; the lock is taken on first write.
             self.lock.acquire()
         if recover:
             try:
@@ -669,19 +744,21 @@ def recover_transaction(project):
 
 
 class ManagedFilePlan:
-    MANIFEST = '.ai-workbench/managed-files.json'
+    MANIFEST = f'{STATE_DIR}/managed-files.json'
     DIRECTORIES = DIRECTORIES_FILE
     SCHEMA_VERSION = 1
 
     def __init__(self, project, dry_run):
         self.project = Path(project).resolve()
         self.dry_run = dry_run
-        self.transaction = ManagedFileTransaction(self.project, dry_run)
+        self.state_dirname = project_state_dirname(self.project)
+        self.transaction = ManagedFileTransaction(self.project, dry_run, state_dirname=self.state_dirname)
         try:
-            self.manifest_path = self.project / self.MANIFEST
-            self.manifest_relative = PurePosixPath(self.MANIFEST)
-            self.directories_relative = PurePosixPath(self.DIRECTORIES)
-            self.directories_path = self.project / self.DIRECTORIES
+            self.manifest_relative = PurePosixPath(f'{self.state_dirname}/managed-files.json')
+            self.manifest_path = self.project / Path(*self.manifest_relative.parts)
+            self.directories_relative = PurePosixPath(f'{self.state_dirname}/managed-dirs.json')
+            self.directories_path = self.project / Path(*self.directories_relative.parts)
+            self.lock_relative = PurePosixPath(f'{self.state_dirname}/managed-files.lock')
             self.previous = self._load_manifest()
             self.previous_dirs = self._load_directories()
             self.manifest_present = self.manifest_path.is_file()
@@ -717,8 +794,8 @@ class ManagedFilePlan:
         pure = PurePosixPath(relative)
         if (not relative or pure.is_absolute() or '\\' in relative
                 or any(part in ('', '.', '..') for part in pure.parts)
-                or pure in (self.manifest_relative, PurePosixPath(self.DIRECTORIES),
-                            PurePosixPath(LOCK_FILE))):
+                or pure in (self.manifest_relative, self.directories_relative,
+                            self.lock_relative)):
             raise ValueError(f'Invalid managed path: {path}')
         return pure
 
@@ -1003,12 +1080,12 @@ class ManagedFilePlan:
                 'dry_run': self.dry_run, 'operations': [vars(op) for op in self.operations]}
 
     def _prunable_directories(self):
-        """Empty directories that Workbench itself created, deepest first (never .ai-workbench)."""
+        """Empty directories that Workbench itself created, deepest first (never the private state dir)."""
         candidates = sorted(self.created_dirs, key=lambda name: len(PurePosixPath(name).parts), reverse=True)
         prunable = []
         for name in candidates:
             relative = PurePosixPath(name)
-            if name == '.ai-workbench' or _unsafe_path(self.project, relative):
+            if name in STATE_DIRS or _unsafe_path(self.project, relative):
                 continue
             directory = self.project / Path(*relative.parts)
             if not directory.is_dir():
@@ -1024,13 +1101,13 @@ class ManagedFilePlan:
 
 
 def _remove_managed_instruction_block(content):
-    span = _block_span(content)
-    if span is None:
+    found = _find_block(content)
+    if found is None:
         return None
-    start, end = span
+    start, end, begin_marker, _, appended_marker = found
     prefix, suffix = content[:start], content[end:]
-    eol = '\r\n' if content.startswith(BEGIN + '\r\n', start) else '\n'
-    if content.startswith(BEGIN + eol + APPENDED + eol, start):
+    eol = '\r\n' if content.startswith(begin_marker + '\r\n', start) else '\n'
+    if content.startswith(begin_marker + eol + appended_marker + eol, start):
         # Appended form: original + eol + eol + block + eol. Text the user added before or
         # after the block is kept; only the block and its separators are stripped.
         separator = eol * 2
@@ -1059,3 +1136,231 @@ def remove_managed(project, *, dry_run=False):
     if not project.is_dir():
         raise ValueError(f'Project not found: {project}')
     return ManagedFilePlan(project, dry_run).remove()
+
+
+def _migrate_instruction_block(text):
+    """Upgrade a single legacy AIWH instruction block to FORGE-WORKBENCH markers and paths."""
+    found = _find_block(text)
+    if found is None:
+        return None
+    start, end, begin_marker, end_marker, appended_marker = found
+    block = text[start:end]
+    updated = block
+    if begin_marker == LEGACY_BEGIN:
+        updated = updated.replace(LEGACY_BEGIN, BEGIN, 1)
+        updated = updated.replace(LEGACY_APPENDED, APPENDED, 1)
+        updated = updated.replace(LEGACY_END, END, 1)
+    updated = updated.replace(f'`{LEGACY_PROJECT_GUIDE}`', f'`{PROJECT_GUIDE}`')
+    updated = updated.replace(f'{LEGACY_STATE_DIR}/', f'{STATE_DIR}/')
+    return text[:start] + updated + text[end:]
+
+
+def migrate_project(project, *, dry_run=False):
+    """Explicitly migrate a legacy ``.ai-workbench/`` project to ``.forge-workbench/``.
+
+    Refuses symlinks/junctions, pending transactions, or projects that already contain both
+    directories. Updates manifest paths, ``FORGE-WORKBENCH.md``, hash-verified instruction
+    blocks, and ``.gitignore`` without touching user-edited content.
+    """
+    root = Path(project).expanduser().resolve()
+    if not root.is_dir():
+        raise ValueError(f'Project not found: {root}')
+
+    legacy_dir = root / LEGACY_STATE_DIR
+    new_dir = root / STATE_DIR
+    if _is_link_like(legacy_dir) or _is_link_like(new_dir):
+        raise ValueError('Refusing symlinked or junctioned Forge Workbench state directory')
+    if new_dir.exists() and legacy_dir.exists():
+        raise ValueError(
+            f'Both {STATE_DIR}/ and {LEGACY_STATE_DIR}/ exist in {root}; resolve manually before migrating'
+        )
+    if new_dir.exists():
+        return {'project': str(root), 'status': 'already_migrated', 'from': LEGACY_STATE_DIR,
+                'to': STATE_DIR, 'dry_run': dry_run, 'operations': [], 'conflicts': []}
+    if not legacy_dir.exists():
+        return {'project': str(root), 'status': 'not_needed', 'from': LEGACY_STATE_DIR,
+                'to': STATE_DIR, 'dry_run': dry_run, 'operations': [], 'conflicts': []}
+    if not legacy_dir.is_dir():
+        raise ValueError(f'Legacy path is not a directory: {legacy_dir}')
+
+    # Fail closed if a lock is held or an interrupted transaction exists.
+    legacy_lock = ProjectLock(root, state_dirname=LEGACY_STATE_DIR)
+    legacy_lock.check()
+    tx_dir = legacy_dir / 'managed-files.transaction'
+    if tx_dir.exists() or _is_link_like(tx_dir):
+        raise ValueError(
+            f'Pending managed-file transaction in {LEGACY_STATE_DIR}/; '
+            'run `forge-workbench managed recover` before migrating'
+        )
+
+    # Refuse any symlink or junction inside the legacy state folder.
+    for current, dirnames, filenames in os.walk(legacy_dir, followlinks=False):
+        here = Path(current)
+        for name in sorted(dirnames) + sorted(filenames):
+            entry = here / name
+            if _is_link_like(entry):
+                raise ValueError(f'Refusing symlink or junction inside {LEGACY_STATE_DIR}/: {entry}')
+
+    # Validate manifest and managed-dirs schemas if present (dry-run safe).
+    plan_check = ManagedFilePlan(root, dry_run=True)
+    previous_manifest = dict(plan_check.previous)
+    previous_dirs = set(plan_check.previous_dirs)
+    manifest_present = plan_check.manifest_present
+    plan_check.close()
+
+    operations = []
+    conflicts = []
+    next_manifest = {}
+    for name, digest in previous_manifest.items():
+        if name.startswith(f'{LEGACY_STATE_DIR}/'):
+            next_manifest[f'{STATE_DIR}/' + name[len(LEGACY_STATE_DIR) + 1:]] = digest
+        else:
+            next_manifest[name] = digest
+
+    next_dirs = set()
+    for name in previous_dirs:
+        if name == LEGACY_STATE_DIR:
+            next_dirs.add(STATE_DIR)
+        elif name.startswith(f'{LEGACY_STATE_DIR}/'):
+            next_dirs.add(f'{STATE_DIR}/' + name[len(LEGACY_STATE_DIR) + 1:])
+        else:
+            next_dirs.add(name)
+
+    operations.append(Operation('rename', f'{legacy_dir} -> {new_dir}',
+                                'Move private project state directory'))
+
+    # Plan guide migration: AI-WORKBENCH.md -> FORGE-WORKBENCH.md (only when hash-owned).
+    guide_write = None
+    old_guide = root / LEGACY_PROJECT_GUIDE
+    new_guide = root / PROJECT_GUIDE
+    if old_guide.exists() or _is_link_like(old_guide):
+        if _is_link_like(old_guide) or _is_link_like(new_guide):
+            conflicts.append(LEGACY_PROJECT_GUIDE)
+            operations.append(Operation('skip-conflict', str(old_guide), 'Symlinked guide file'))
+        elif new_guide.exists():
+            conflicts.append(LEGACY_PROJECT_GUIDE)
+            operations.append(Operation('skip-conflict', str(old_guide),
+                                        f'{PROJECT_GUIDE} already exists'))
+        elif old_guide.is_file():
+            raw = old_guide.read_bytes()
+            stored = previous_manifest.get(LEGACY_PROJECT_GUIDE)
+            if stored is not None and _owned(LEGACY_PROJECT_GUIDE, raw, stored):
+                try:
+                    text = raw.decode('utf-8')
+                except UnicodeDecodeError:
+                    conflicts.append(LEGACY_PROJECT_GUIDE)
+                    operations.append(Operation('skip-conflict', str(old_guide), 'Non-UTF-8 guide file'))
+                else:
+                    updated_text = text.replace(f'{LEGACY_STATE_DIR}/', f'{STATE_DIR}/')
+                    updated_bytes = updated_text.encode('utf-8')
+                    guide_write = (old_guide, new_guide, updated_bytes)
+                    next_manifest.pop(LEGACY_PROJECT_GUIDE, None)
+                    next_manifest[PROJECT_GUIDE] = _ownership_digest(PROJECT_GUIDE, updated_bytes)
+                    operations.append(Operation('rename', f'{old_guide} -> {new_guide}',
+                                                'Migrate hash-verified project guide'))
+            else:
+                conflicts.append(LEGACY_PROJECT_GUIDE)
+                operations.append(Operation('skip-conflict', str(old_guide),
+                                            'Guide is unmanaged or modified by user'))
+
+    # Plan managed instruction block migration (AGENTS.md, CLAUDE.md).
+    instruction_writes = []
+    for filename in INSTRUCTION_FILES:
+        path = root / filename
+        if not path.exists() or _is_link_like(path) or not path.is_file():
+            continue
+        stored = previous_manifest.get(filename)
+        if stored is None:
+            continue
+        raw = path.read_bytes()
+        if not _owned(filename, raw, stored):
+            conflicts.append(filename)
+            operations.append(Operation('skip-conflict', str(path),
+                                        'Managed instruction block modified by user'))
+            continue
+        try:
+            text = raw.decode('utf-8')
+        except UnicodeDecodeError:
+            conflicts.append(filename)
+            operations.append(Operation('skip-conflict', str(path), 'Non-UTF-8 instruction file'))
+            continue
+        migrated = _migrate_instruction_block(text)
+        if migrated is None:
+            conflicts.append(filename)
+            operations.append(Operation('skip-conflict', str(path),
+                                        'Managed instruction markers missing or ambiguous'))
+            continue
+        if migrated != text:
+            encoded = migrated.encode('utf-8')
+            instruction_writes.append((path, encoded))
+            next_manifest[filename] = _ownership_digest(filename, encoded)
+            operations.append(Operation('update', str(path),
+                                        'Upgrade managed instruction block to FORGE-WORKBENCH markers'))
+
+    # Plan root .gitignore update when root .gitignore exists and tracks/mentions .ai-workbench/.
+    gitignore_write = None
+    ignore_path = root / IGNORE_FILE
+    if ignore_path.is_file() and not _is_link_like(ignore_path):
+        try:
+            old_ignore = ignore_path.read_bytes().decode('utf-8')
+        except UnicodeDecodeError:
+            conflicts.append(IGNORE_FILE)
+            operations.append(Operation('skip-conflict', str(ignore_path), 'Non-UTF-8 .gitignore'))
+        else:
+            needs_rule = (
+                not has_ignore_rule(old_ignore, STATE_DIR)
+                and (IGNORE_FILE in previous_manifest or has_ignore_rule(old_ignore, LEGACY_STATE_DIR))
+            )
+            if needs_rule:
+                updated_ignore = managed_ignore_text(old_ignore, STATE_DIR).encode('utf-8')
+                gitignore_write = (ignore_path, updated_ignore)
+                if IGNORE_FILE in next_manifest:
+                    next_manifest[IGNORE_FILE] = _ownership_digest(IGNORE_FILE, updated_ignore)
+                operations.append(Operation('update', str(ignore_path),
+                                            f'Add {STATE_DIR}/ ignore rule'))
+
+    if manifest_present:
+        operations.append(Operation('update', str(new_dir / 'managed-files.json'),
+                                    'Update manifest paths and hashes for .forge-workbench/'))
+    if previous_dirs:
+        operations.append(Operation('update', str(new_dir / 'managed-dirs.json'),
+                                    'Update managed-dirs paths for .forge-workbench/'))
+
+    if dry_run:
+        return {'project': str(root), 'status': 'preview', 'from': LEGACY_STATE_DIR,
+                'to': STATE_DIR, 'dry_run': True,
+                'operations': [vars(op) for op in operations], 'conflicts': conflicts}
+
+    # Acquire lock on legacy dir briefly to ensure exclusive access, release to allow rename
+    # on Windows without sharing violations, then rename and lock the new dir.
+    legacy_lock.acquire()
+    legacy_lock.release()
+    os.rename(legacy_dir, new_dir)
+
+    new_lock = ProjectLock(root, state_dirname=STATE_DIR)
+    new_lock.acquire()
+    try:
+        if guide_write is not None:
+            old_g, new_g, data = guide_write
+            _write_atomic(new_g, data)
+            old_g.unlink()
+        for path, data in instruction_writes:
+            _write_atomic(path, data)
+        if gitignore_write is not None:
+            path, data = gitignore_write
+            _write_atomic(path, data)
+        if manifest_present:
+            payload = {'schema_version': ManagedFilePlan.SCHEMA_VERSION,
+                       'files': dict(sorted(next_manifest.items()))}
+            _write_atomic(new_dir / 'managed-files.json',
+                          (json.dumps(payload, indent=2, ensure_ascii=False) + '\n').encode('utf-8'))
+        if previous_dirs:
+            payload = {'schema_version': 1, 'directories': sorted(next_dirs)}
+            _write_atomic(new_dir / 'managed-dirs.json',
+                          (json.dumps(payload, indent=2, ensure_ascii=False) + '\n').encode('utf-8'))
+    finally:
+        new_lock.release()
+
+    return {'project': str(root), 'status': 'migrated', 'from': LEGACY_STATE_DIR,
+            'to': STATE_DIR, 'dry_run': False,
+            'operations': [vars(op) for op in operations], 'conflicts': conflicts}

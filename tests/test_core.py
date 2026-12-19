@@ -62,11 +62,11 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(len(result['plan']['resources']), 1)
             txt = (project/'AGENTS.md').read_text(encoding='utf-8')
             self.assertIn('# Original', txt)
-            self.assertEqual(txt.count('<!-- AIWH:BEGIN -->'), 1)
+            self.assertEqual(txt.count('<!-- FORGE-WORKBENCH:BEGIN -->'), 1)
             attach(project, index, profiles=['game-port'])
-            self.assertEqual((project/'AGENTS.md').read_text(encoding='utf-8').count('<!-- AIWH:BEGIN -->'), 1)
-            self.assertTrue((project/'.ai-workbench/RESOURCES.md').is_file())
-            self.assertIn('.ai-workbench/', (project/'.gitignore').read_text(encoding='utf-8'))
+            self.assertEqual((project/'AGENTS.md').read_text(encoding='utf-8').count('<!-- FORGE-WORKBENCH:BEGIN -->'), 1)
+            self.assertTrue((project/'.forge-workbench/RESOURCES.md').is_file())
+            self.assertIn('.forge-workbench/', (project/'.gitignore').read_text(encoding='utf-8'))
 
     def test_profile_detection(self):
         with tempfile.TemporaryDirectory() as d:

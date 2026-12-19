@@ -201,7 +201,7 @@ def import_skills(source, project, *, agent='claude', allow_scripts=False, dry_r
     found = sorted(p.parent for p in source.rglob('SKILL.md')
                    if len(p.relative_to(source).parts) <= 5)[:MAX_IMPORT_SKILLS]
     plan = ManagedFilePlan(project, dry_run)
-    provenance_path = project / '.ai-workbench' / 'imported-skills.json'
+    provenance_path = project / plan.state_dirname / 'imported-skills.json'
     provenance = {}
     if provenance_path.is_file():
         provenance = json.loads(provenance_path.read_text(encoding='utf-8')).get('skills', {})

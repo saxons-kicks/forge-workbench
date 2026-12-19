@@ -8,8 +8,8 @@ Forge Workbench is an independent, offline-capable CLI and curated capability li
 
 ## Key Capabilities
 
-- **Transactional Project Bootstrap (`forge-workbench init`, `forge-workbench managed remove`):** Detects project technology or composes explicit `--area` / `--profile` selections, installs validated skills into agent-specific directories, preserves existing instructions (`AGENTS.md` / `CLAUDE.md`), and tracks every owned file in `.ai-workbench/managed-files.json` with SHA-256 hashes and rollback journaling.
-- **Durable Cross-Session Continuity (`forge-workbench resume`, `forge-workbench handoff ...`):** Scans local Git state, recent commits, test indicators, and up to 60 documented pending items without executing project code. Maintains `.ai-workbench/state.json` (schema v2, up to 10 snapshots with session deltas), `depends_on` task dependencies, single-owner claims (`handoff claim`), drift checks (`handoff check`), state linting (`handoff lint`), self-contained execution plans (`handoff plan`), and exports (`json`, compact `toon`, `markdown`, `claude-memory`, `wiki`, `slides`).
+- **Transactional Project Bootstrap (`forge-workbench init`, `forge-workbench managed remove`, `forge-workbench migrate`):** Detects project technology or composes explicit `--area` / `--profile` selections, installs validated skills into agent-specific directories, preserves existing instructions (`AGENTS.md` / `CLAUDE.md`), and tracks every owned file in `.forge-workbench/managed-files.json` (with backward-compatible support for legacy `.ai-workbench/` projects and explicit `migrate`) with SHA-256 hashes and rollback journaling.
+- **Durable Cross-Session Continuity (`forge-workbench resume`, `forge-workbench handoff ...`):** Scans local Git state, recent commits, test indicators, and up to 60 documented pending items without executing project code. Maintains `.forge-workbench/state.json` (schema v2, up to 10 snapshots with session deltas), `depends_on` task dependencies, single-owner claims (`handoff claim`), drift checks (`handoff check`), state linting (`handoff lint`), self-contained execution plans (`handoff plan`), and exports (`json`, compact `toon`, `markdown`, `claude-memory`, `wiki`, `slides`).
 - **Explicit CLI State Management (`forge-workbench handoff decide | reject | feedback | task`):** Record approved or retracted decisions, rejected findings, resource usefulness feedback, and task status/blockers/dependencies directly from the CLI without hand-editing JSON.
 - **Supervised Validation Evidence (`forge-workbench validate`):** Previews the validation command, working directory, timeout, and revision by default; executes only with `--approve`, redacts common credential patterns, bounds output, and marks evidence `stale` when `HEAD` moves or the working tree changes.
 - **Contextual Resource Intelligence (`forge-workbench recommend`, `forge-workbench game-port`):** Routes across **27** capability areas, ranks saved resources for the current task, and explains how project feedback affected the ranking. Includes a curated shortlist, an MCP Advisor, and triage across **16** game-porting platforms.
@@ -42,7 +42,7 @@ py -m pip show forge-workbench
 py -c "import forge_workbench; print(forge_workbench.__version__)"
 ```
 
-Existing private catalogs are copied from `~/.ai-workbench-hub` to `~/.forge-workbench` on first use when the new home is absent; the old files remain available. Existing project `.ai-workbench/` state and managed-file ownership stay in place for compatibility. `FORGE_WORKBENCH_HOME`, legacy `AIWH_HOME`, and `--home` select an explicit home. See [private data migration](docs/DATA-MIGRATION.md) for conflicts and rollback.
+Existing private catalogs are copied from `~/.ai-workbench-hub` to `~/.forge-workbench` on first use when the new home is absent; the old files remain available. New projects store private state in `.forge-workbench/` (with `FORGE-WORKBENCH.md`); existing legacy `.ai-workbench/` projects stay compatible automatically and can be upgraded explicitly with `forge-workbench migrate`. `FORGE_WORKBENCH_HOME`, legacy `AIWH_HOME`, and `--home` select an explicit home. See [private data migration](docs/DATA-MIGRATION.md) for conflicts and rollback.
 
 ### Common Workflows
 
@@ -57,7 +57,7 @@ forge-workbench init . --agent all --area frontend --area qa-testing
 
 # 3. Generate continuity handoff & pick the next unblocked task
 forge-workbench resume .
-forge-workbench handoff plan . --output .ai-workbench/NEXT_PLAN.md
+forge-workbench handoff plan . --output .forge-workbench/NEXT_PLAN.md
 forge-workbench handoff claim RM-010 --by codex
 
 # 4. Run explicitly approved validation and store revision-bound evidence
@@ -96,7 +96,7 @@ forge-workbench recommend . --goal "Investigate Playwright screenshot difference
 forge-workbench recommend . --goal "Investigate Playwright screenshot differences" --no-feedback
 ```
 
-Useful feedback from this project adds a 20% score bonus to relevant resources for similar tasks. Older records without a saved goal still work when the resource matches the current task. The explanation shows the bonus and positions before and after feedback. The `feedback` object in `--json` provides the same comparison. Re-record the same resource ID as `not_useful` to remove its bonus. Keep `.ai-workbench/` and redirected recommendation output out of Git.
+Useful feedback from this project adds a 20% score bonus to relevant resources for similar tasks. Older records without a saved goal still work when the resource matches the current task. The explanation shows the bonus and positions before and after feedback. The `feedback` object in `--json` provides the same comparison. Re-record the same resource ID as `not_useful` to remove its bonus. Keep `.forge-workbench/` (or legacy `.ai-workbench/`) and redirected recommendation output out of Git.
 
 ### Refresh the private resource catalog
 
@@ -125,7 +125,8 @@ Global option: `--home PATH` (overrides `~/.forge-workbench`) precedes the subco
 | --- | --- |
 | `init` | Install/update selected skills and managed instructions (`--dry-run`, `--area`, `--auto-areas`, `--exclude-skill`) |
 | `managed remove` | Remove only hash-verified Workbench-owned files and blocks; preserves user edits (`--dry-run`) |
-| `resume` | Refresh `.ai-workbench/CONTEXT.md` and bounded `state.json` v2 history (`--dry-run`) |
+| `migrate` | Explicitly migrate a legacy `.ai-workbench/` project directory, guide, and markers to `.forge-workbench/` (`--dry-run`, `--json`) |
+| `resume` | Refresh `.forge-workbench/CONTEXT.md` (or legacy `.ai-workbench/CONTEXT.md`) and bounded `state.json` v2 history (`--dry-run`) |
 | `audit` | Print observed local project state as JSON without writes |
 | `validate` | Preview or (`--approve`) execute a validation command with secret redaction and revision-bound evidence |
 | `handoff plan \| check \| lint \| claim \| export` | Execution plans (`depends_on`-aware), HEAD drift checks, state lint, task claims, and exports (`json`, compact `toon`, `markdown`, `claude-memory`, `wiki`, `slides`) |
@@ -161,9 +162,9 @@ Global option: `--home PATH` (overrides `~/.forge-workbench`) precedes the subco
 
 ## Safety, Privacy & Architecture
 
-- **Private by default:** `.ai-workbench/` is gitignored by `init`/`attach`; personal catalogs (`~/.forge-workbench/catalog.json`, `catalog.db`, `favorites.json`, and optional `local-references.json`) never enter repositories.
+- **Private by default:** `.forge-workbench/` (or legacy `.ai-workbench/`) is gitignored by `init`/`attach`; personal catalogs (`~/.forge-workbench/catalog.json`, `catalog.db`, `favorites.json`, and optional `local-references.json`) never enter repositories.
 - **Untrusted external data:** Bookmarks, starred repositories, and imported skills are treated as untrusted data—never automatically cloned, installed, or executed.
-- **Transactional ownership:** `init` and `managed remove` use a preimage backup journal (`.ai-workbench/managed-files.transaction`) and atomic file replacement. Modified files are flagged as conflicts and preserved.
+- **Transactional ownership:** `init` and `managed remove` use a preimage backup journal (`.forge-workbench/managed-files.transaction`) and atomic file replacement. Modified files are flagged as conflicts and preserved.
 - **Core modules:** [cli.py](src/forge_workbench/cli.py) + [cli_sync.py](src/forge_workbench/cli_sync.py) / [cli_catalog.py](src/forge_workbench/cli_catalog.py) / [cli_handoff.py](src/forge_workbench/cli_handoff.py) / [cli_project.py](src/forge_workbench/cli_project.py), [workbench.py](src/forge_workbench/workbench.py) (bootstrap & registry), [manifest.py](src/forge_workbench/manifest.py) (SHA-256 transactions), [continuity.py](src/forge_workbench/continuity.py) (state v2 & snapshots), [handoff_plan.py](src/forge_workbench/handoff_plan.py) / [handoff_checks.py](src/forge_workbench/handoff_checks.py) / [handoff_export.py](src/forge_workbench/handoff_export.py), [validate.py](src/forge_workbench/validate.py) / [proc.py](src/forge_workbench/proc.py) / [secret_scan.py](src/forge_workbench/secret_scan.py), [areas.py](src/forge_workbench/areas.py), [core.py](src/forge_workbench/core.py), [references.py](src/forge_workbench/references.py) / [catalog_expand.py](src/forge_workbench/catalog_expand.py), [semantic.py](src/forge_workbench/semantic.py), [runtime_probe.py](src/forge_workbench/runtime_probe.py), [skilltools.py](src/forge_workbench/skilltools.py), [mcp_plan.py](src/forge_workbench/mcp_plan.py) / [mcp_server.py](src/forge_workbench/mcp_server.py), [cleanroom.py](src/forge_workbench/cleanroom.py), [artifact.py](src/forge_workbench/artifact.py), [game_porting.py](src/forge_workbench/game_porting.py), and [html_report.py](src/forge_workbench/html_report.py).
 
 ---

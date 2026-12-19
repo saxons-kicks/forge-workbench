@@ -24,7 +24,7 @@ forge-workbench recommend "C:\projects\ps3-port" --area game-port --area recompi
 forge-workbench init "C:\projects\ps3-port" --agent hermes --area game-port --area recompilation --dry-run
 ```
 
-By default, `forge-workbench game-port` does not write files. With `--save`, it creates `.ai-workbench/GAME_PORT_PLAN.md` containing the assessment for Codex/Hermes. This directory is excluded from Git by Workbench bootstrap. No ROM/executable contents are copied.
+By default, `forge-workbench game-port` does not write files. With `--save`, it creates `.forge-workbench/GAME_PORT_PLAN.md` (or `.ai-workbench/GAME_PORT_PLAN.md` on legacy projects) containing the assessment for Codex/Hermes. This directory is excluded from Git by Workbench bootstrap. No ROM/executable contents are copied.
 
 ## Evidence and uncertainty
 
@@ -66,7 +66,7 @@ Current `decompdecomp` helper agents run inside its own application. Legacy `dec
 
 ## Hermes/Codex handoff
 
-After `--save`, the agent should read `AGENTS.md`, `AI-WORKBENCH.md` and `.ai-workbench/GAME_PORT_PLAN.md`. Select only relevant skills. Keep observed header evidence separate from user-declared platform. Record a complete original binary checksum and build ID separately, verify offsets/RVA against disassembly and run narrow, reproducible tests. Do not publish proprietary game data or secrets.
+After `--save`, the agent should read `AGENTS.md`, `FORGE-WORKBENCH.md` (or legacy `AI-WORKBENCH.md`) and `.forge-workbench/GAME_PORT_PLAN.md` (or `.ai-workbench/GAME_PORT_PLAN.md`). Select only relevant skills. Keep observed header evidence separate from user-declared platform. Record a complete original binary checksum and build ID separately, verify offsets/RVA against disassembly and run narrow, reproducible tests. Do not publish proprietary game data or secrets.
 
 ## Scope
 

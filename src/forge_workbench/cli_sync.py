@@ -184,9 +184,10 @@ def run_attach(args, home):
         return 2
     result = attach(args.project, read_catalog(home), profiles=args.profile or None,
                     limit=args.limit, dry_run=args.dry_run)
+    from .manifest import project_state_dirname
     print(f'Profiles: {", ".join(result["plan"]["profiles"])}')
     print(f'Catalog references: {len(result["plan"]["resources"])}')
-    print('Preview only' if args.dry_run else 'Attached to private .ai-workbench/ directory')
+    print('Preview only' if args.dry_run else f'Attached to private {project_state_dirname(args.project)}/ directory')
     if args.dry_run:
         print(result['markdown'])
     return 0

@@ -9,6 +9,7 @@ import sys
 from .areas import catalog as area_catalog, markdown_plan, recommend, validate_catalog
 from .core import project_profile, read_catalog
 from .game_porting import assess_game_port, game_port_markdown, save_game_plan, validate_game_catalog
+from .manifest import migrate_project, project_state_dirname
 from .workbench import bootstrap, global_integration, inspect_project, registry, remove_managed, resume
 
 
@@ -31,10 +32,29 @@ def run_project_command(args, home):
         result = abandon_transaction(args.path) if args.abandon else recover_transaction(args.path)
         print(json.dumps(result, indent=2, ensure_ascii=False))
         return 0
+    if cmd == 'migrate':
+        result = migrate_project(args.path, dry_run=args.dry_run)
+        if args.json:
+            print(json.dumps(result, indent=2, ensure_ascii=False))
+        else:
+            status = result['status']
+            if status == 'already_migrated':
+                print(f'Already using {result["to"]}/ in {result["project"]}')
+            elif status == 'not_needed':
+                print(f'No legacy {result["from"]}/ directory found in {result["project"]}')
+            else:
+                prefix = 'Preview migration' if result['dry_run'] else 'Migrated'
+                print(f'{prefix}: {result["from"]}/ -> {result["to"]}/ in {result["project"]}')
+                for op in result['operations']:
+                    detail = f' ({op["detail"]})' if op.get('detail') else ''
+                    print(f'- {op["action"]}: {op["path"]}{detail}')
+                if result['conflicts']:
+                    print(f'Skipped conflicts ({len(result["conflicts"])}): {", ".join(result["conflicts"])}')
+        return 1 if result['conflicts'] else 0
     if cmd == 'resume':
         result = resume(args.path, agent=args.agent, dry_run=args.dry_run, max_tokens=args.max_tokens)
         print(result['markdown'])
-        print('Preview only.' if args.dry_run else 'Saved local .ai-workbench/CONTEXT.md')
+        print('Preview only.' if args.dry_run else f'Saved local {project_state_dirname(args.path)}/CONTEXT.md')
         return 0
     if cmd == 'map':
         from .project_map import map_project, project_map_markdown, save_project_map

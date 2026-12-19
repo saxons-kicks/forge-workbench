@@ -16,6 +16,7 @@ data/
 .workbench-state/
 
 # Private per-user resource catalog (outside the repository by default)
+.forge-workbench/
 .ai-workbench/
 .ai-workbench-hub/
 

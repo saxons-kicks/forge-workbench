@@ -48,7 +48,7 @@ class ValidationTests(unittest.TestCase):
             self.assertFalse(res['executed'])
             self.assertEqual(res['status'], 'not_run')
             self.assertFalse(marker.exists())
-            self.assertFalse((project / '.ai-workbench' / 'state.json').exists())
+            self.assertFalse((project / '.forge-workbench' / 'state.json').exists())
 
     def test_approved_pass_fail_timeout_and_secret_redaction(self):
         cleaned = redact_secrets('Authorization: Bearer secret12345678\nghp_1234567890abcdef12345\npassword=mysecretpass')
@@ -65,7 +65,7 @@ class ValidationTests(unittest.TestCase):
             self.assertNotIn('ghp_abcdef1234567890', ok['output'])
             self.assertIn('[REDACTED]', ok['output'])
 
-            state = json.loads((project / '.ai-workbench' / 'state.json').read_text(encoding='utf-8'))
+            state = json.loads((project / '.forge-workbench' / 'state.json').read_text(encoding='utf-8'))
             self.assertEqual(state['validation']['status'], 'passed')
 
             fail = run_validation(project, command=_python_command('import sys; sys.exit(2)'), approve=True)
@@ -81,11 +81,11 @@ class ValidationTests(unittest.TestCase):
             project = _repo(d)
             code = main(['validate', str(project), '--command', _python_command('print(123)')])
             self.assertEqual(code, 0)
-            self.assertFalse((project / '.ai-workbench' / 'state.json').exists())
+            self.assertFalse((project / '.forge-workbench' / 'state.json').exists())
 
             code = main(['validate', str(project), '--command', _python_command('print(123)'), '--approve'])
             self.assertEqual(code, 0)
-            state = json.loads((project / '.ai-workbench' / 'state.json').read_text(encoding='utf-8'))
+            state = json.loads((project / '.forge-workbench' / 'state.json').read_text(encoding='utf-8'))
             self.assertEqual(evaluate_evidence(project, state['validation'])['effective_status'], 'passed')
 
             (project / 'AGENTS.md').write_text('Changed\n', encoding='utf-8')

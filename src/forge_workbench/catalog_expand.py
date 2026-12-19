@@ -97,8 +97,13 @@ def internal_markdown_links(readme_text, *, limit=_MAX_SUBDOCS):
     """Relative ``.md`` paths linked from a repository README (1-level, bounded, traversal-safe)."""
     seen, paths = set(), []
     for raw in _INTERNAL_MD_LINK.findall(readme_text or ''):
-        cleaned = raw.lstrip('./').replace('\\', '/')
-        if not cleaned or cleaned.startswith('/') or '..' in cleaned.split('/'):
+        normalized = raw.replace('\\', '/')
+        if not normalized or normalized.startswith('/') or '..' in normalized.split('/'):
+            continue
+        cleaned = normalized
+        while cleaned.startswith('./'):
+            cleaned = cleaned[2:]
+        if not cleaned or cleaned.startswith('/'):
             continue
         low = cleaned.lower()
         if low in seen or low == 'readme.md' or low.endswith('contributing.md') or low.endswith('code_of_conduct.md'):

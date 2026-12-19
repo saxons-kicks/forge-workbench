@@ -39,11 +39,13 @@ def repository(directory, roadmap='- [ ] RM-301 First task\n- [ ] RM-302 Second 
 
 
 def state_of(project):
-    return json.loads((project / '.ai-workbench' / 'state.json').read_text(encoding='utf-8'))
+    from forge_workbench.manifest import project_state_dir
+    return json.loads((project_state_dir(project) / 'state.json').read_text(encoding='utf-8'))
 
 
 def save_state(project, state):
-    (project / '.ai-workbench' / 'state.json').write_text(json.dumps(state), encoding='utf-8')
+    from forge_workbench.manifest import project_state_dir
+    (project_state_dir(project) / 'state.json').write_text(json.dumps(state), encoding='utf-8')
 
 
 def run_cli(*argv):
@@ -482,7 +484,7 @@ class TaskDependencyAndStateCliTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             project = repository(temporary)
             resume(project)
-            out_file = project / '.ai-workbench' / 'handoff.toon'
+            out_file = project / '.forge-workbench' / 'handoff.toon'
             out_file.write_text('stale: true\n', encoding='utf-8')
 
             # Overwriting an existing file path must succeed for single-file formats

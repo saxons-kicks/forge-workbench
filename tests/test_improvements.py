@@ -335,7 +335,8 @@ class LocalReferencesAndMcpServerTests(unittest.TestCase):
             self.assertEqual(len(responses[2]['result']['tools']), len(TOOLS))
             search_payload = json.loads(responses[3]['result']['content'][0]['text'])
             self.assertEqual(search_payload['results'][0]['title'], 'MCP Target Repo')
-            # Resume preview MUST NOT write .ai-workbench/
+            # Resume preview MUST NOT write .forge-workbench/ or .ai-workbench/
+            self.assertFalse((project / '.forge-workbench').exists())
             self.assertFalse((project / '.ai-workbench').exists())
             map_payload = json.loads(responses[5]['result']['content'][0]['text'])
             self.assertEqual(map_payload['files_scanned'], 2)
@@ -361,10 +362,11 @@ class LocalReferencesAndMcpServerTests(unittest.TestCase):
 
 class CatalogScaleAndExpansionFixesTests(unittest.TestCase):
     def test_accept_references_batch_and_cache_invalidation(self):
-        from forge_workbench.references import accept_references, reference_catalog
+        from forge_workbench.references import _catalog_readonly, accept_references, reference_catalog
+        self.assertIs(_catalog_readonly(), _catalog_readonly())
         first = reference_catalog()
         second = reference_catalog()
-        self.assertIs(first, second)
+        self.assertIsNot(first, second)  # isolated copies so caller mutations never poison cache
 
         with tempfile.TemporaryDirectory() as tmp:
             cat_copy = Path(tmp) / 'catalog.json'
@@ -486,6 +488,129 @@ class CatalogScaleAndExpansionFixesTests(unittest.TestCase):
         gd = suggest_areas({'title': 'bevyengine/bevy', 'url': 'https://github.com/bevyengine/bevy',
                             'description': 'Data-driven game engine in Rust', 'topics': ['game-engine', 'gamedev']})
         self.assertEqual(gd[0]['area'], 'game-port')
+
+
+class ProjectStateMigrationTests(unittest.TestCase):
+    def test_legacy_ai_workbench_stays_compatible_and_migrates_cleanly(self):
+        from forge_workbench.cli import main as cli_main
+        from forge_workbench.manifest import (
+            BEGIN, END, LEGACY_BEGIN, LEGACY_END, migrate_project, project_state_dirname,
+        )
+        from forge_workbench.workbench import bootstrap, remove_managed, resume
+
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            project = root / 'legacy-app'
+            home = root / 'home'
+            project.mkdir()
+            (project / 'AGENTS.md').write_text('# Team rules\n', encoding='utf-8')
+            (project / '.gitignore').write_text('dist/\n', encoding='utf-8')
+            # Pre-create .ai-workbench/ to simulate a legacy project initialized by an older CLI
+            (project / '.ai-workbench').mkdir()
+            self.assertEqual(project_state_dirname(project), '.ai-workbench')
+
+            first = bootstrap(project, agent='claude', profiles=['devops'], home=home)
+            self.assertEqual(first['managed_files']['conflicting'], [])
+            self.assertTrue((project / 'AI-WORKBENCH.md').is_file())
+            self.assertFalse((project / 'FORGE-WORKBENCH.md').exists())
+            self.assertIn(LEGACY_BEGIN, (project / 'AGENTS.md').read_text(encoding='utf-8'))
+            self.assertIn('.ai-workbench/', (project / '.gitignore').read_text(encoding='utf-8'))
+            resume(project)
+            self.assertTrue((project / '.ai-workbench' / 'state.json').is_file())
+
+            # Dry-run migrate makes zero writes
+            preview = migrate_project(project, dry_run=True)
+            self.assertEqual(preview['status'], 'preview')
+            self.assertEqual(preview['conflicts'], [])
+            self.assertTrue((project / '.ai-workbench').is_dir())
+            self.assertFalse((project / '.forge-workbench').exists())
+
+            # Apply migrate via CLI
+            self.assertEqual(cli_main(['--home', str(home), 'migrate', str(project), '--json']), 0)
+            self.assertFalse((project / '.ai-workbench').exists())
+            self.assertTrue((project / '.forge-workbench' / 'state.json').is_file())
+            self.assertTrue((project / '.forge-workbench' / 'managed-files.json').is_file())
+            self.assertFalse((project / 'AI-WORKBENCH.md').exists())
+            self.assertTrue((project / 'FORGE-WORKBENCH.md').is_file())
+            self.assertIn('.forge-workbench/CONTEXT.md', (project / 'FORGE-WORKBENCH.md').read_text(encoding='utf-8'))
+            agents_text = (project / 'AGENTS.md').read_text(encoding='utf-8')
+            self.assertIn('# Team rules', agents_text)
+            self.assertIn(BEGIN, agents_text)
+            self.assertIn(END, agents_text)
+            self.assertNotIn(LEGACY_BEGIN, agents_text)
+            self.assertNotIn(LEGACY_END, agents_text)
+            self.assertIn('.forge-workbench/', (project / '.gitignore').read_text(encoding='utf-8'))
+
+            # Re-running migrate is idempotent
+            again_migrate = migrate_project(project)
+            self.assertEqual(again_migrate['status'], 'already_migrated')
+
+            # Subsequent init is a no-op with 0 conflicts and 0 rewrites
+            reinit = bootstrap(project, agent='claude', profiles=['devops'], home=home)
+            self.assertEqual(reinit['managed_files']['conflicting'], [])
+            self.assertEqual(reinit['managed_files']['changed'], [])
+            self.assertEqual(reinit['managed_files']['added'], [])
+
+            # Managed remove strips the upgraded FORGE-WORKBENCH block cleanly
+            removed = remove_managed(project)
+            self.assertEqual(removed['conflicting'], [])
+            self.assertEqual((project / 'AGENTS.md').read_text(encoding='utf-8'), '# Team rules\n')
+            self.assertFalse((project / 'FORGE-WORKBENCH.md').exists())
+            self.assertTrue((project / '.forge-workbench' / 'state.json').is_file())
+
+    def test_migrate_refuses_conflicts_both_dirs_and_pending_transactions(self):
+        from forge_workbench.manifest import migrate_project
+        from forge_workbench.workbench import bootstrap
+
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            home = root / 'home'
+            # Uninitialized project -> not_needed
+            empty = root / 'empty'
+            empty.mkdir()
+            self.assertEqual(migrate_project(empty)['status'], 'not_needed')
+
+            # Both directories exist -> fail closed
+            both = root / 'both'
+            both.mkdir()
+            (both / '.ai-workbench').mkdir()
+            (both / '.forge-workbench').mkdir()
+            with self.assertRaisesRegex(ValueError, 'Both .forge-workbench/ and .ai-workbench/ exist'):
+                migrate_project(both)
+
+            # Pending transaction -> fail closed
+            pending = root / 'pending'
+            pending.mkdir()
+            (pending / '.ai-workbench' / 'managed-files.transaction').mkdir(parents=True)
+            with self.assertRaisesRegex(ValueError, 'Pending managed-file transaction'):
+                migrate_project(pending)
+
+            # User-modified AI-WORKBENCH.md is preserved as conflict during migrate
+            modified = root / 'modified'
+            modified.mkdir()
+            (modified / '.ai-workbench').mkdir()
+            bootstrap(modified, agent='codex', profiles=['devops'], home=home)
+            (modified / 'AI-WORKBENCH.md').write_text('# Custom user guide\n', encoding='utf-8')
+            res = migrate_project(modified)
+            self.assertEqual(res['status'], 'migrated')
+            self.assertIn('AI-WORKBENCH.md', res['conflicts'])
+            self.assertEqual((modified / 'AI-WORKBENCH.md').read_text(encoding='utf-8'), '# Custom user guide\n')
+            self.assertTrue((modified / '.forge-workbench').is_dir())
+
+    def test_global_integration_disables_legacy_aiwh_block(self):
+        from forge_workbench.workbench import global_integration
+
+        with tempfile.TemporaryDirectory() as d:
+            home = Path(d)
+            target = home / '.codex' / 'AGENTS.md'
+            target.parent.mkdir()
+            target.write_text(
+                '# Personal\n\n\n<!-- AIWH:BEGIN -->\n<!-- AIWH:APPENDED -->\nold block\n<!-- AIWH:END -->\n',
+                encoding='utf-8',
+            )
+            disabled = global_integration('codex', user_home=home, dry_run=False, disable=True)
+            self.assertTrue(disabled['changed'])
+            self.assertEqual(target.read_text(encoding='utf-8'), '# Personal\n')
 
 
 if __name__ == '__main__':

@@ -61,13 +61,13 @@ class AreaTests(unittest.TestCase):
             self.assertFalse(project.exists())
             self.assertIn('frontend',before['areas'])
             bootstrap(project,create=True,agent='all',areas=['frontend','marketing'],home=Path(d)/'secret')
-            self.assertTrue((project/'.ai-workbench/CAPABILITY_PLAN.md').exists())
+            self.assertTrue((project/'.forge-workbench/CAPABILITY_PLAN.md').exists())
             self.assertTrue((project/'.agents/skills/wb-frontend-engineering/SKILL.md').is_file())
             self.assertTrue((project/'.claude/skills/wb-marketing-strategy/SKILL.md').is_file())
             self.assertEqual(choose_profiles(project),['core','frontend','marketing'])
             second=bootstrap(project,create=True,agent='all',areas=['frontend','marketing'],home=Path(d)/'secret')
             self.assertFalse([op for op in second['operations'] if op['action'] in ('copy','create','update')])
-            self.assertNotIn('key', (project/'.ai-workbench/CAPABILITY_PLAN.md').read_text().lower())
+            self.assertNotIn('key', (project/'.forge-workbench/CAPABILITY_PLAN.md').read_text().lower())
 
     def test_auto_areas_ignore_files_written_by_workbench(self):
         with tempfile.TemporaryDirectory() as d:

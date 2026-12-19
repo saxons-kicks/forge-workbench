@@ -71,23 +71,36 @@ def _validate_compatibility(key, evidence):
     _validate_source(key, 'compatibility source', source)
 
 
-_CATALOG_CACHE = {'sig': None, 'data': None}
+_CATALOG_CACHE = {'sig': None, 'text': None, 'data': None}
 
 
-def reference_catalog():
+def _load_catalog_cache():
     try:
         st = CATALOG_PATH.stat()
         sig = (str(CATALOG_PATH), st.st_mtime_ns, st.st_size)
     except OSError:
         sig = None
     if sig is not None and _CATALOG_CACHE['sig'] == sig and _CATALOG_CACHE['data'] is not None:
-        return _CATALOG_CACHE['data']
-    data = json_read(CATALOG_PATH)
+        return _CATALOG_CACHE['text'], _CATALOG_CACHE['data']
+    raw = CATALOG_PATH.read_text(encoding='utf-8-sig')
+    data = json.loads(raw)
     if not isinstance(data, dict) or data.get('schema_version') != 1:
         raise ValueError(f'Unsupported reference catalog version: {CATALOG_PATH}')
     _CATALOG_CACHE['sig'] = sig
+    _CATALOG_CACHE['text'] = raw
     _CATALOG_CACHE['data'] = data
+    return raw, data
+
+
+def _catalog_readonly():
+    """Fast stat-cached read-only catalog view for internal callers that never mutate it."""
+    _, data = _load_catalog_cache()
     return data
+
+
+def reference_catalog():
+    raw, _ = _load_catalog_cache()
+    return json.loads(raw)
 
 
 def validate_references(data=None):
@@ -596,6 +609,7 @@ def _write_catalog(path, data):
     validate_references(data)
     _write_json_atomic(path, data)
     _CATALOG_CACHE['sig'] = None
+    _CATALOG_CACHE['text'] = None
     _CATALOG_CACHE['data'] = None
 
 

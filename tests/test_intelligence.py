@@ -105,7 +105,7 @@ class IntelligenceTests(unittest.TestCase):
             catalog_file = save_catalog(catalog, home=root / 'hub')
             catalog_before = catalog_file.read_bytes()
             resume(project)
-            state = project / '.ai-workbench' / 'state.json'
+            state = project / '.forge-workbench' / 'state.json'
             resource_id = catalog[1]['id']
 
             def run(argv):
@@ -245,11 +245,11 @@ class IntelligenceTests(unittest.TestCase):
             self.assertIn('pkg/app.py', mapping['entrypoints'])
             self.assertTrue(any(e['from'] == 'pkg/app.py' and e['to'] == 'pkg/helper.py' for e in mapping['edges']))
             self.assertIn('## Entrypoints', project_map_markdown(mapping))
-            self.assertFalse((project / '.ai-workbench').exists())
+            self.assertFalse((project / '.forge-workbench').exists())
 
             self.assertEqual(main(['map', str(project), '--save', '--json']), 0)
-            self.assertTrue((project / '.ai-workbench' / 'PROJECT_MAP.json').is_file())
-            self.assertTrue((project / '.ai-workbench' / 'PROJECT_MAP.md').is_file())
+            self.assertTrue((project / '.forge-workbench' / 'PROJECT_MAP.json').is_file())
+            self.assertTrue((project / '.forge-workbench' / 'PROJECT_MAP.md').is_file())
 
             res = resume(project, dry_run=True)
             full_len = len(res['markdown'])
@@ -359,7 +359,7 @@ class GraphExportTests(unittest.TestCase):
             self.assertTrue(all(l['source'] in ids and l['target'] in ids for l in graph['links']))
             self.assertTrue(any(l['relation'] == 'imports' for l in graph['links']))
             out = Path(save_graph(root, mapping))
-            self.assertEqual(out, root.resolve() / '.ai-workbench' / 'graph.json')
+            self.assertEqual(out, root.resolve() / '.forge-workbench' / 'graph.json')
             self.assertEqual(json.loads(out.read_text(encoding='utf-8'))['nodes'], graph['nodes'])
             (root / 'graphify-out').mkdir()
             (root / 'graphify-out' / 'graph.json').write_text(json.dumps({

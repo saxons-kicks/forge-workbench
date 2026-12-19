@@ -168,7 +168,8 @@ def run_validation(project, command=None, *, timeout=120, approve=False):
         'output': redact_secrets(raw_output),
     }
 
-    folder = root / '.ai-workbench'
+    from .manifest import project_state_dir
+    folder = project_state_dir(root)
     ensure_private_folder(folder)
     state_path = folder / 'state.json'
     observation = inspect_project(root)

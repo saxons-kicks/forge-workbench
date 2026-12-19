@@ -26,8 +26,9 @@ def security_audit(project):
     def add(rule, path, detail):
         findings.append({'rule': rule, 'path': str(path), 'detail': detail})
 
+    from .manifest import STATE_DIRS, has_ignore_rule
     targets = [root / 'AGENTS.md', root / 'CLAUDE.md', root / '.mcp.json']
-    for folder in ('.ai-workbench', '.agents/skills', '.claude/skills', '.openclaude/skills'):
+    for folder in (*STATE_DIRS, '.agents/skills', '.claude/skills', '.openclaude/skills'):
         base = root / folder
         if base.is_symlink():
             add('symlink-risk', folder, 'Agent/Workbench directory is a symlink.')
@@ -76,18 +77,18 @@ def security_audit(project):
             lines = ', '.join(str(line) for line in sorted({hit['line'] for hit in secrets})[:5])
             add('secret-exposure', rel,
                 f'Potential credential or token literal detected ({kinds}) on line(s) {lines}.')
-        if not rel.startswith('.ai-workbench/'):
+        if not rel.startswith(tuple(f'{d}/' for d in STATE_DIRS)):
             for rule, raw_pat in RISK_PATTERNS.items():
                 if re.search(raw_pat, text, re.IGNORECASE):
                     add(f'risky-pattern:{rule}', rel, f'Matched {rule} pattern.')
 
-    wb_dir = root / '.ai-workbench'
     gitignore = root / '.gitignore'
-    if wb_dir.is_dir():
-        ignored = gitignore.is_file() and '.ai-workbench/' in gitignore.read_text(
-            encoding='utf-8', errors='replace').splitlines()
-        if not ignored:
-            add('unignored-private-state', '.gitignore', '.ai-workbench/ exists without a .gitignore entry.')
+    gitignore_text = gitignore.read_text(encoding='utf-8', errors='replace') if gitignore.is_file() else ''
+    for dirname in STATE_DIRS:
+        wb_dir = root / dirname
+        if wb_dir.is_dir():
+            if not has_ignore_rule(gitignore_text, dirname):
+                add('unignored-private-state', '.gitignore', f'{dirname}/ exists without a .gitignore entry.')
 
     return {'project': str(root), 'ok': not findings, 'files_checked': checked,
             'truncated': truncated, 'findings': findings}

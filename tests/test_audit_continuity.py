@@ -46,11 +46,11 @@ def plain_project(directory, todo='- [ ] RM-001 Do the thing\n'):
 
 
 def state_of(project):
-    return json.loads((project / '.ai-workbench' / 'state.json').read_text(encoding='utf-8'))
+    return json.loads((project / '.forge-workbench' / 'state.json').read_text(encoding='utf-8'))
 
 
 def save_state(project, state):
-    (project / '.ai-workbench' / 'state.json').write_text(json.dumps(state), encoding='utf-8')
+    (project / '.forge-workbench' / 'state.json').write_text(json.dumps(state), encoding='utf-8')
 
 
 class StateLockTests(unittest.TestCase):
@@ -86,7 +86,7 @@ class StateLockTests(unittest.TestCase):
             self.assertIn(f'already claimed by {winner}', errors[loser])
             task = next(t for t in state_of(project)['tasks'] if t['id'] == 'RM-001')
             self.assertEqual(task['claimed_by'], winner)
-            self.assertFalse((project / '.ai-workbench' / 'state.lock').exists())
+            self.assertFalse((project / '.forge-workbench' / 'state.lock').exists())
 
     def test_resume_keeps_a_claim_written_while_it_scanned(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -110,7 +110,7 @@ class StateLockTests(unittest.TestCase):
             resume(project)
             dead = subprocess.Popen([sys.executable, '-c', 'pass'], stdin=subprocess.DEVNULL)
             dead.wait()
-            lock = project / '.ai-workbench' / 'state.lock'
+            lock = project / '.forge-workbench' / 'state.lock'
             lock.write_text(json.dumps({'pid': dead.pid, 'created': time.time()}), encoding='utf-8')
             self.assertEqual(claim_task(project, 'RM-001', 'codex')['action'], 'claimed')
             self.assertFalse(lock.exists())
@@ -119,7 +119,7 @@ class StateLockTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             project = plain_project(temporary)
             resume(project)
-            lock = project / '.ai-workbench' / 'state.lock'
+            lock = project / '.forge-workbench' / 'state.lock'
             lock.write_text(json.dumps({'pid': os.getpid(), 'created': time.time() - 3600}), encoding='utf-8')
             self.assertEqual(record_decision(project, 'D-1', text='t', rationale='r')['action'], 'added')
             self.assertFalse(lock.exists())
@@ -158,25 +158,25 @@ class PrivateFolderTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             project = repository(temporary)
             resume(project)
-            ignore = project / '.ai-workbench' / '.gitignore'
+            ignore = project / '.forge-workbench' / '.gitignore'
             self.assertIn('*', ignore.read_text(encoding='utf-8').splitlines())
             self.assertFalse((project / '.gitignore').exists())
             status = git(project, 'status', '--porcelain', '-uall').stdout.decode()
-            self.assertNotIn('.ai-workbench', status)
+            self.assertNotIn('.forge-workbench', status)
 
     def test_existing_private_gitignore_is_preserved(self):
         with tempfile.TemporaryDirectory() as temporary:
             project = plain_project(temporary)
-            (project / '.ai-workbench').mkdir()
-            (project / '.ai-workbench' / '.gitignore').write_text('custom\n', encoding='utf-8')
+            (project / '.forge-workbench').mkdir()
+            (project / '.forge-workbench' / '.gitignore').write_text('custom\n', encoding='utf-8')
             resume(project)
-            self.assertEqual((project / '.ai-workbench' / '.gitignore').read_text(encoding='utf-8'), 'custom\n')
+            self.assertEqual((project / '.forge-workbench' / '.gitignore').read_text(encoding='utf-8'), 'custom\n')
 
     def test_dry_run_creates_nothing(self):
         with tempfile.TemporaryDirectory() as temporary:
             project = plain_project(temporary)
             resume(project, dry_run=True)
-            self.assertFalse((project / '.ai-workbench').exists())
+            self.assertFalse((project / '.forge-workbench').exists())
 
 
 class TaskIdTests(unittest.TestCase):
@@ -298,7 +298,7 @@ class StateEncodingAndExportTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             project = plain_project(temporary)
             resume(project)
-            path = project / '.ai-workbench' / 'state.json'
+            path = project / '.forge-workbench' / 'state.json'
             path.write_bytes(b'\xef\xbb\xbf' + path.read_bytes())
             self.assertEqual(claim_task(project, 'RM-001', 'codex')['action'], 'claimed')
             path.write_bytes(b'\xef\xbb\xbf' + path.read_bytes())
@@ -352,7 +352,7 @@ class ContextFileTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             project = plain_project(temporary)
             resume(project)
-            context = project / '.ai-workbench' / 'CONTEXT.md'
+            context = project / '.forge-workbench' / 'CONTEXT.md'
             self.assertTrue(context.read_text(encoding='utf-8').startswith('# Forge Workbench'))
             leftovers = [p.name for p in context.parent.iterdir() if p.name.startswith(('.context-', '.state-'))]
             self.assertEqual(leftovers, [])

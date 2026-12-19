@@ -37,7 +37,7 @@ class PackageVerificationTests(unittest.TestCase):
 
     def test_rejects_unsafe_and_private_archive_paths(self):
         for name in ('../catalog.json', 'C:/catalog.json', 'root\\catalog.json',
-                     'root/.ai-workbench/CONTEXT.md', 'root/.git/config'):
+                     'root/.forge-workbench/CONTEXT.md', 'root/.ai-workbench/CONTEXT.md', 'root/.git/config'):
             with self.subTest(name=name):
                 with self.assertRaises(ValueError):
                     self.verifier['check_member'](name)
@@ -190,7 +190,7 @@ class ManagedManifestTests(unittest.TestCase):
             project = root / 'project'
             project.mkdir()
             private = root / 'private'
-            manifest_path = project / '.ai-workbench' / 'managed-files.json'
+            manifest_path = project / '.forge-workbench' / 'managed-files.json'
 
             preview = bootstrap(project, agent='codex', profiles=['devops'],
                                 home=private, dry_run=True)
@@ -261,23 +261,23 @@ class ManagedManifestTests(unittest.TestCase):
             project.mkdir()
             private = root / 'private'
             bootstrap(project, agent='codex', profiles=['devops'], home=private)
-            old_guide = (project / 'AI-WORKBENCH.md').read_bytes()
+            old_guide = (project / 'FORGE-WORKBENCH.md').read_bytes()
 
             preview = bootstrap(project, agent='codex', profiles=['frontend'],
                                 home=private, dry_run=True)
 
-            self.assertIn('AI-WORKBENCH.md', preview['managed_files']['changed'])
-            self.assertEqual((project / 'AI-WORKBENCH.md').read_bytes(), old_guide)
+            self.assertIn('FORGE-WORKBENCH.md', preview['managed_files']['changed'])
+            self.assertEqual((project / 'FORGE-WORKBENCH.md').read_bytes(), old_guide)
             applied = bootstrap(project, agent='codex', profiles=['frontend'], home=private)
             self.assertEqual(applied['managed_files']['changed'], preview['managed_files']['changed'])
-            self.assertIn('frontend', (project / 'AI-WORKBENCH.md').read_text(encoding='utf-8'))
+            self.assertIn('frontend', (project / 'FORGE-WORKBENCH.md').read_text(encoding='utf-8'))
 
     def test_invalid_manifest_fails_closed_before_project_writes(self):
         with tempfile.TemporaryDirectory() as temporary:
             project = Path(temporary) / 'project'
             project.mkdir()
             private = Path(temporary) / 'private'
-            metadata = project / '.ai-workbench'
+            metadata = project / '.forge-workbench'
             metadata.mkdir()
             (metadata / 'managed-files.json').write_text(
                 '{"schema_version": 99, "files": {}}', encoding='utf-8')
@@ -285,7 +285,7 @@ class ManagedManifestTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Invalid managed-file manifest'):
                 bootstrap(project, agent='codex', profiles=['devops'], home=private)
 
-            self.assertFalse((project / 'AI-WORKBENCH.md').exists())
+            self.assertFalse((project / 'FORGE-WORKBENCH.md').exists())
 
     def test_unmanifested_generated_file_is_not_overwritten(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -293,16 +293,16 @@ class ManagedManifestTests(unittest.TestCase):
             project = root / 'project'
             project.mkdir()
             private = root / 'private'
-            guide = project / 'AI-WORKBENCH.md'
+            guide = project / 'FORGE-WORKBENCH.md'
             guide.write_text('user-owned guide', encoding='utf-8')
 
             result = bootstrap(project, agent='codex', profiles=['devops'],
                                home=private, dry_run=False)
 
             self.assertEqual(guide.read_text(encoding='utf-8'), 'user-owned guide')
-            self.assertIn('AI-WORKBENCH.md', result['managed_files']['conflicting'])
-            manifest = json.loads((project / '.ai-workbench/managed-files.json').read_text(encoding='utf-8'))
-            self.assertNotIn('AI-WORKBENCH.md', manifest['files'])
+            self.assertIn('FORGE-WORKBENCH.md', result['managed_files']['conflicting'])
+            manifest = json.loads((project / '.forge-workbench/managed-files.json').read_text(encoding='utf-8'))
+            self.assertNotIn('FORGE-WORKBENCH.md', manifest['files'])
 
     @_gitenv.requires_git
     def test_remove_preview_and_apply_preserve_shared_user_files(self):
@@ -324,22 +324,22 @@ class ManagedManifestTests(unittest.TestCase):
             self.assertEqual(preview['manifest'], 'update')
             self.assertIn('AGENTS.md', preview['updated'])
             self.assertNotIn('.gitignore', preview['updated'])
-            self.assertTrue((project / 'AI-WORKBENCH.md').is_file())
-            self.assertIn('AIWH:BEGIN', agents.read_text(encoding='utf-8'))
+            self.assertTrue((project / 'FORGE-WORKBENCH.md').is_file())
+            self.assertIn('FORGE-WORKBENCH:BEGIN', agents.read_text(encoding='utf-8'))
 
             applied = remove_managed(project)
 
             self.assertEqual(applied['removed'], preview['removed'])
             self.assertEqual(applied['updated'], preview['updated'])
             self.assertEqual(applied['conflicting'], preview['conflicting'])
-            self.assertFalse((project / 'AI-WORKBENCH.md').exists())
+            self.assertFalse((project / 'FORGE-WORKBENCH.md').exists())
             self.assertTrue((project / '.agents/skills/wb-project-bootstrap/SKILL.md').is_file() is False)
             self.assertIn('# User rules', agents.read_text(encoding='utf-8'))
-            self.assertNotIn('AIWH:BEGIN', agents.read_text(encoding='utf-8'))
+            self.assertNotIn('FORGE-WORKBENCH:BEGIN', agents.read_text(encoding='utf-8'))
             self.assertEqual(ignore.read_bytes(), original_ignore)
             _gitenv.init_repo(project, identity=False)
-            _gitenv.git(project, 'check-ignore', '-q', '.ai-workbench/managed-files.json')
-            manifest = json.loads((project / '.ai-workbench/managed-files.json').read_text(encoding='utf-8'))
+            _gitenv.git(project, 'check-ignore', '-q', '.forge-workbench/managed-files.json')
+            manifest = json.loads((project / '.forge-workbench/managed-files.json').read_text(encoding='utf-8'))
             self.assertEqual(manifest['files'], {})
 
     def test_remove_refuses_modified_files_and_keeps_them_in_manifest(self):
@@ -363,7 +363,7 @@ class ManagedManifestTests(unittest.TestCase):
             self.assertIn('.agents/skills/wb-project-bootstrap/SKILL.md', result['conflicting'])
             self.assertEqual(skill.read_text(encoding='utf-8'), 'user customization')
             self.assertEqual(untracked.read_text(encoding='utf-8'), 'leave me alone')
-            manifest = json.loads((project / '.ai-workbench/managed-files.json').read_text(encoding='utf-8'))
+            manifest = json.loads((project / '.forge-workbench/managed-files.json').read_text(encoding='utf-8'))
             self.assertEqual(list(manifest['files']), ['.agents/skills/wb-project-bootstrap/SKILL.md'])
 
     def test_remove_without_manifest_does_not_touch_project_files(self):
@@ -385,7 +385,7 @@ class ManagedManifestTests(unittest.TestCase):
             bootstrap(project, agent='codex', profiles=['devops'], home=private, create=True)
 
             self.assertEqual(main(['--home', str(private), 'managed', 'remove', str(project), '--dry-run']), 0)
-            self.assertTrue((project / 'AI-WORKBENCH.md').exists())
+            self.assertTrue((project / 'FORGE-WORKBENCH.md').exists())
 
 
 class ManagedTransactionTests(unittest.TestCase):
@@ -395,9 +395,9 @@ class ManagedTransactionTests(unittest.TestCase):
             project.mkdir()
             private = Path(temporary) / 'private'
             bootstrap(project, agent='codex', profiles=['devops'], home=private)
-            guide = project / 'AI-WORKBENCH.md'
+            guide = project / 'FORGE-WORKBENCH.md'
             original_guide = guide.read_bytes()
-            manifest_path = project / '.ai-workbench/managed-files.json'
+            manifest_path = project / '.forge-workbench/managed-files.json'
             original_manifest = manifest_path.read_bytes()
             original_write = ManagedFilePlan._transactional_write
             writes = 0
@@ -415,7 +415,7 @@ class ManagedTransactionTests(unittest.TestCase):
                 with self.assertRaisesRegex(OSError, 'injected partial write'):
                     bootstrap(project, agent='codex', profiles=['frontend'], home=private)
 
-            transaction_dir = project / '.ai-workbench/managed-files.transaction'
+            transaction_dir = project / '.forge-workbench/managed-files.transaction'
             self.assertTrue(transaction_dir.is_dir())
             with self.assertRaisesRegex(ValueError, 'rerun without --dry-run'):
                 bootstrap(project, agent='codex', profiles=['devops'], home=private, dry_run=True)
@@ -438,7 +438,7 @@ class ManagedTransactionTests(unittest.TestCase):
 
             self.assertEqual(guide.read_bytes(), original_guide)
             self.assertEqual(manifest_path.read_bytes(), original_manifest)
-            self.assertFalse((project / '.ai-workbench/managed-files.transaction').exists())
+            self.assertFalse((project / '.forge-workbench/managed-files.transaction').exists())
             self.assertFalse(recovered['managed_files']['added'])
             self.assertFalse(recovered['managed_files']['changed'])
 
@@ -448,7 +448,7 @@ class ManagedTransactionTests(unittest.TestCase):
             project.mkdir()
             private = Path(temporary) / 'private'
             bootstrap(project, agent='codex', profiles=['devops'], home=private)
-            guide = project / 'AI-WORKBENCH.md'
+            guide = project / 'FORGE-WORKBENCH.md'
             original_guide = guide.read_bytes()
             first_removed = project / '.agents/skills/wb-capability-curation/SKILL.md'
             original_remove = ManagedFilePlan._transactional_remove
@@ -474,8 +474,8 @@ class ManagedTransactionTests(unittest.TestCase):
             result = remove_managed(project)
 
             self.assertFalse(guide.exists())
-            self.assertFalse((project / '.ai-workbench/managed-files.transaction').exists())
-            self.assertIn('AI-WORKBENCH.md', result['removed'])
+            self.assertFalse((project / '.forge-workbench/managed-files.transaction').exists())
+            self.assertIn('FORGE-WORKBENCH.md', result['removed'])
 
 
 class BootstrapTests(unittest.TestCase):
@@ -526,7 +526,7 @@ class BootstrapTests(unittest.TestCase):
             self.assertTrue(result['operations'])
             applied = bootstrap(project, agent='all', create=True, home=private)
             self.assertEqual(result['managed_files'], applied['managed_files'])
-            self.assertTrue(any(path.endswith('.ai-workbench/RESOURCES.md')
+            self.assertTrue(any(path.endswith('.forge-workbench/RESOURCES.md')
                                 for path in result['managed_files']['added']))
 
     def test_preserves_custom_agents_and_can_run_twice(self):
@@ -546,15 +546,15 @@ class BootstrapTests(unittest.TestCase):
             claude_content = claude.read_bytes()
             self.assertTrue(claude_content.startswith(claude_original))
             self.assertEqual(claude_content.count(b'@AGENTS.md\r\n'), 1)
-            guide = (project / 'AI-WORKBENCH.md').read_text(encoding='utf-8')
+            guide = (project / 'FORGE-WORKBENCH.md').read_text(encoding='utf-8')
             self.assertIn('`forge-workbench resume .`', guide)
             self.assertNotIn('forge-workbench resume --project', guide)
             content = (project / 'AGENTS.md').read_text(encoding='utf-8')
             self.assertIn('Keep tests green.', content)
-            self.assertEqual(content.count('<!-- AIWH:BEGIN -->'), 1)
+            self.assertEqual(content.count('<!-- FORGE-WORKBENCH:BEGIN -->'), 1)
             again = bootstrap(project, agent='all', home=Path(d)/'private-catalog')
             self.assertFalse([op for op in again['operations'] if op['action'] in ('create','update','copy')])
-            self.assertIn('.ai-workbench/', (project / '.gitignore').read_text(encoding='utf-8'))
+            self.assertIn('.forge-workbench/', (project / '.gitignore').read_text(encoding='utf-8'))
             self.assertEqual((project / 'AGENTS.md').read_text(encoding='utf-8'), content)
             self.assertEqual(claude.read_bytes(), claude_content)
             remove_managed(project)
@@ -582,7 +582,7 @@ class BootstrapTests(unittest.TestCase):
             global_integration('codex',user_home=home,dry_run=False)
             content=global_file.read_text(encoding='utf-8')
             self.assertIn('Keep answers concise.',content)
-            self.assertEqual(content.count('<!-- AIWH:BEGIN -->'),1)
+            self.assertEqual(content.count('<!-- FORGE-WORKBENCH:BEGIN -->'),1)
             self.assertFalse(global_integration('codex',user_home=home,dry_run=False)['changed'])
             global_integration('codex',user_home=home,dry_run=False,disable=True)
             self.assertEqual(global_file.read_text(encoding='utf-8'),'# Personal preference\nKeep answers concise.\n')
@@ -612,7 +612,7 @@ class ContinuityTests(unittest.TestCase):
             (project / 'docs').mkdir()
             (project / 'docs/ROADMAP.md').write_text(
                 '- [ ] RM-007 Keep task identity\n', encoding='utf-8')
-            state_path = project / '.ai-workbench/state.json'
+            state_path = project / '.forge-workbench/state.json'
             legacy_state = resume(project)['data']
             task = {
                 'id': 'RM-007', 'title': 'Keep task identity',
@@ -649,7 +649,7 @@ class ContinuityTests(unittest.TestCase):
     def test_resume_migrates_schema_v1_into_bounded_history(self):
         with tempfile.TemporaryDirectory() as d:
             project = Path(d)
-            folder = project / '.ai-workbench'
+            folder = project / '.forge-workbench'
             folder.mkdir()
             state_path = folder / 'state.json'
             legacy_observation = {'project': str(project), 'branch': 'old-branch'}
@@ -685,7 +685,7 @@ class ContinuityTests(unittest.TestCase):
             _gitenv.git(project, 'commit', '-qm', 'Baseline')
 
             resume(project)
-            state_path = project / '.ai-workbench/state.json'
+            state_path = project / '.forge-workbench/state.json'
             state = json.loads(state_path.read_text(encoding='utf-8'))
             state['tasks'][0]['blockers'] = ['waiting for review']
             state['tasks'][0]['status'] = 'blocked'
@@ -748,7 +748,7 @@ class ContinuityTests(unittest.TestCase):
     def test_resume_refuses_future_state_schema_without_overwriting(self):
         with tempfile.TemporaryDirectory() as d:
             project = Path(d)
-            folder = project / '.ai-workbench'
+            folder = project / '.forge-workbench'
             folder.mkdir()
             state_path = folder / 'state.json'
             future_state = {'schema_version': 999, 'private': 'preserve me'}
@@ -768,7 +768,7 @@ class ContinuityTests(unittest.TestCase):
         for invalid_state in invalid_states:
             with self.subTest(invalid_state=invalid_state), tempfile.TemporaryDirectory() as d:
                 project = Path(d)
-                folder = project / '.ai-workbench'
+                folder = project / '.forge-workbench'
                 folder.mkdir()
                 state_path = folder / 'state.json'
                 context_path = folder / 'CONTEXT.md'
@@ -796,12 +796,12 @@ class ContinuityTests(unittest.TestCase):
             self.assertEqual(len(state['pending_documented']),1)
             self.assertEqual(state['working_tree_changes'],[])
             preview=resume(project,agent='claude',dry_run=True)
-            self.assertFalse((project/'.ai-workbench').exists())
+            self.assertFalse((project/'.forge-workbench').exists())
             self.assertIn('Implement feature A',preview['markdown'])
             written=resume(project,agent='claude')
             self.assertTrue(written['written'])
-            self.assertTrue((project/'.ai-workbench/CONTEXT.md').exists())
-            self.assertEqual(json.loads((project/'.ai-workbench/state.json').read_text())['observed']['branch'],state['branch'])
+            self.assertTrue((project/'.forge-workbench/CONTEXT.md').exists())
+            self.assertEqual(json.loads((project/'.forge-workbench/state.json').read_text())['observed']['branch'],state['branch'])
 
     def test_cli_init_and_resume(self):
         with tempfile.TemporaryDirectory() as d:

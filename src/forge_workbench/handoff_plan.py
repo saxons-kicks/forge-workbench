@@ -205,7 +205,8 @@ def plan_markdown(plan, *, max_tokens=None):
 
 
 def _state_path(project):
-    return Path(project).expanduser().resolve() / '.ai-workbench' / 'state.json'
+    from .manifest import project_state_dir
+    return project_state_dir(project) / 'state.json'
 
 
 def _write_lock(project, dry_run):
@@ -239,8 +240,9 @@ def check_drift(project, plan=None):
     else:
         _, state = _read_state(project)
         observed = state.get('observed') if state else None
+        from .manifest import project_state_dirname
         baseline = observed.get('head_commit') if isinstance(observed, dict) else None
-        origin = 'last handoff (.ai-workbench/state.json)'
+        origin = f'last handoff ({project_state_dirname(project)}/state.json)'
     snapshot = git_snapshot(project)
     current = snapshot['head']
     result = {'origin': origin, 'baseline': baseline, 'current': current,

@@ -235,7 +235,7 @@ def assess_game_port(project, *, binary=None, platform=None, track="auto", goal=
         "agent_context": {
             "source": "read-only game-port assessment",
             "instructions": [
-                "Read AGENTS.md and AI-WORKBENCH.md when present.",
+                "Read AGENTS.md and FORGE-WORKBENCH.md (or legacy AI-WORKBENCH.md) when present.",
                 "Treat platform declarations as claims until binary provenance is established.",
                 "Select only relevant project skills. Never assume an MCP or compiler is installed.",
                 "Record build ID, original hash, offsets, toolchain and reproducible tests.",
@@ -289,7 +289,8 @@ def save_game_plan(project, plan):
     root = Path(project).expanduser().resolve()
     if not root.is_dir():
         raise ValueError("Project directory not found: " + str(root))
-    private = root / ".ai-workbench"
+    from .manifest import project_state_dir
+    private = project_state_dir(root)
     private.mkdir(exist_ok=True)
     target = private / "GAME_PORT_PLAN.md"
     if target.is_symlink():

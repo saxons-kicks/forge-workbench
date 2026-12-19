@@ -108,7 +108,7 @@ def cleanroom_init(target, *, dry_run=False, rea_tools=None, mode='clean-room'):
         plan.write(root / relative, content)
     gitignore = root / '.gitignore'
     current = gitignore.read_text(encoding='utf-8') if gitignore.exists() else ''
-    wanted = ['.ai-workbench/', 'lab/target/', 'lab/rebuild/', 'clean/src/build/']
+    wanted = [f'{plan.state_dirname}/', 'lab/target/', 'lab/rebuild/', 'clean/src/build/']
     missing = [line for line in wanted if line not in current.splitlines()]
     if missing:
         plan.write(gitignore, current.rstrip() + ('\n\n' if current.strip() else '')

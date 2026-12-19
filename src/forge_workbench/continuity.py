@@ -272,7 +272,9 @@ def inspect_project(project):
                     'build.gradle', 'build.gradle.kts', 'gradlew', 'Makefile')
     test_evidence = sorted({name for name in common_tests if (project / name).exists()})
     test_evidence += [name for name in ('tests', 'test', '__tests__') if (project / name).is_dir()]
-    instructions = [name for name in ('AGENTS.md','CLAUDE.md','GEMINI.md','README.md','AI-WORKBENCH.md') if (project / name).is_file()]
+    instructions = [name for name in ('AGENTS.md', 'CLAUDE.md', 'GEMINI.md', 'README.md',
+                                      'FORGE-WORKBENCH.md', 'AI-WORKBENCH.md')
+                    if (project / name).is_file()]
     todo = []
     for path in (project / relative for relative in PENDING_DOCUMENTS):
         if len(todo) >= PENDING_SCAN_LIMIT:
@@ -994,10 +996,9 @@ def _release_state_lock(lock_path, token, attempts=100, delay=0.01):
 
 
 def ensure_private_folder(folder):
-    """Create ``.ai-workbench`` if needed, with a self-ignoring ``.gitignore`` (``*``).
+    """Create the private project state dir (``.forge-workbench`` or legacy ``.ai-workbench``) with ``.gitignore`` (``*``).
 
-    The user's root ``.gitignore`` is never touched, and an existing
-    ``.ai-workbench/.gitignore`` is kept as it is.
+    The user's root ``.gitignore`` is never touched, and an existing private ``.gitignore`` is kept as it is.
     """
     folder = Path(folder)
     if folder.is_symlink():
@@ -1039,11 +1040,12 @@ def _write_private_state(path, state):
 
 
 def resume(project, *, agent='codex', dry_run=False, max_tokens=None):
+    from .manifest import project_state_dir
     from .workbench import AGENTS
     if agent not in (*AGENTS, 'all'):
         raise ValueError(f'Unknown agent: {agent}')
     data = inspect_project(project)  # Git and file scans run outside the lock
-    folder = Path(project).expanduser().resolve() / '.ai-workbench'
+    folder = project_state_dir(project)
     state_path = folder / 'state.json'
     if dry_run:
         state = _continuity_state(data, state_path)

@@ -510,14 +510,15 @@
         "tos-check"
       ],
       "group": "Continuity and cost",
-      "reviewed": "2026-11-10",
-      "license": "MIT",
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
       "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
       "compatibility": {
         "claim": "The README mentions Linux; refers to Claude Code and MCP clients. Not tested by Workbench.",
         "source": "https://github.com/smixs/agent-second-brain/blob/7828ed62cf76aae87bee7f2660468ab88495cf3d/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "license_source": "https://github.com/smixs/agent-second-brain/blob/7828ed62cf76aae87bee7f2660468ab88495cf3d/LICENSE"
     },
     "huytieu-cog-second-brain": {
       "title": "COG-second-brain",
@@ -631,7 +632,13 @@
       ],
       "risk": [],
       "group": "Code understanding",
-      "description": "Master programming by recreating your favorite technologies from scratch."
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python, Node.js, Rust, Go, Docker. Not tested by Workbench.",
+        "source": "https://github.com/codecrafters-io/build-your-own-x/blob/94e4be4102452119008fe47199f3cb915abe0c50/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "vercel-labs-agent-desktop": {
       "title": "agent-desktop",
@@ -792,7 +799,13 @@
       "group": "Learning path",
       "description": "The complete hacking & penetration testing roadmap. From beginner to elite. 44,982 lines, 150+ Diagram across the roadmap: OPSEC, web security, Active Directory, binary exploitation, EDR evasion, and 0-day research. 300+ tools, 200+ MITRE techniques, C & Rust payloads, lab guides, books, courses, bl",
       "license": "MIT.",
-      "license_source": "https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap/blob/433fa2c1a0017db892510775dbceb061b6c6fdf4/LICENSE"
+      "license_source": "https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap/blob/433fa2c1a0017db892510775dbceb061b6c6fdf4/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python, Rust. Not tested by Workbench.",
+        "source": "https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap/blob/9edf4f96c1c0484a683976bc3d987cd1559fa339/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "morluto-rea": {
       "title": "rea",
@@ -887,7 +900,13 @@
       "group": "REA ecosystem",
       "description": "Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, English and Chinese.",
       "license": "MIT.",
-      "license_source": "https://github.com/reacher-z/Awesome-REA/blob/fec47cfc145242b5d30ef278c121df046f403cb1/LICENSE"
+      "license_source": "https://github.com/reacher-z/Awesome-REA/blob/fec47cfc145242b5d30ef278c121df046f403cb1/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/reacher-z/Awesome-REA/blob/902314acd9dab6769c73ff5e83d81f33d3129ae6/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "aishihzong-awesome-reverse-engineer-anything": {
       "title": "awesome-reverse-engineer-anything",
@@ -902,7 +921,13 @@
       "group": "REA ecosystem",
       "description": "Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which ones really used REA. Unofficial, bilingual, every case checked.",
       "license": "CC0-1.0.",
-      "license_source": "https://github.com/AIshihzong/awesome-reverse-engineer-anything/blob/e3ce461bbc7d802913f7f7ab8a25d531e8745384/LICENSE"
+      "license_source": "https://github.com/AIshihzong/awesome-reverse-engineer-anything/blob/e3ce461bbc7d802913f7f7ab8a25d531e8745384/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/AIshihzong/awesome-reverse-engineer-anything/blob/a2c4e712cd4bf0ff74eb46063e3bec314d717946/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "michaelshimeles-rec-rs": {
       "title": "rec-rs",
@@ -1493,7 +1518,13 @@
       "risk": [
         "financial-risk"
       ],
-      "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)"
+      "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python, Rust, Go. Not tested by Workbench.",
+        "source": "https://github.com/wilsonfreitas/awesome-quant/blob/c285428fce3da53b9a3b0c5ef3594310046a2b52/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "juliodelimas-gen-ai-para-produtividade-em-testes": {
       "title": "gen-ai-para-produtividade-em-testes",
@@ -2035,7 +2066,13 @@
       ],
       "risk": [],
       "group": "Browser",
-      "description": "📖 A curated list of Awesome Userscripts."
+      "description": "📖 A curated list of Awesome Userscripts.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux. Not tested by Workbench.",
+        "source": "https://github.com/awesome-scripts/awesome-userscripts/blob/dba8834aa3185a49cd75b2fbb14359ecd487fb49/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "hydralauncher-hydra": {
       "title": "Hydra Launcher",
@@ -2875,7 +2912,13 @@
       "group": "Lists",
       "description": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.",
       "license": "CC0-1.0.",
-      "license_source": "https://github.com/morluto/awesome-reverse-engineering/blob/785ac4d78a18dda0aa2722dc1ccdd457552938b6/LICENSE"
+      "license_source": "https://github.com/morluto/awesome-reverse-engineering/blob/785ac4d78a18dda0aa2722dc1ccdd457552938b6/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/morluto/awesome-reverse-engineering/blob/dddb526592d6b77bc5a2fb002e2ac19aa3cb06ee/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "sqwu-rea-gems": {
       "title": "rea-gems",
@@ -2888,7 +2931,13 @@
       ],
       "risk": [],
       "group": "Lists",
-      "description": "A curated, auto-updated gallery of excellent reverse-engineering cases built with REA (reverse engineer anything) - refreshed daily by GitHub Actions"
+      "description": "A curated, auto-updated gallery of excellent reverse-engineering cases built with REA (reverse engineer anything) - refreshed daily by GitHub Actions",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Docker. Not tested by Workbench.",
+        "source": "https://github.com/sqwu/rea-gems/blob/7c5ba25691dcec30f8c66767be391b688a82b962/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "alexgaoth-awesome-reverse-engineered": {
       "title": "awesome-reverse-engineered",
@@ -2903,7 +2952,13 @@
       "group": "Lists",
       "description": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.",
       "license": "MIT.",
-      "license_source": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/405dae10017aa3b8548cc0cf33082a79ed6e20d3/LICENSE"
+      "license_source": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/405dae10017aa3b8548cc0cf33082a79ed6e20d3/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS; mentions Python, Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/alexgaoth/awesome-reverse-engineered/blob/d14f5428f4b21ebf8c7702248325dabb02a2e22b/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "mytechnotalent-reverse-engineering": {
       "title": "mytechnotalent Reverse-Engineering tutorial",
@@ -2936,7 +2991,13 @@
       ],
       "risk": [],
       "group": "Lists",
-      "description": "List of awesome reverse engineering resources"
+      "description": "List of awesome reverse engineering resources",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/wtsxDev/reverse-engineering/blob/b25498551c6d7110685896078afeb27097aa1e24/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "tylerha97-awesome-reversing": {
       "title": "awesome-reversing",
@@ -2949,7 +3010,13 @@
       ],
       "risk": [],
       "group": "Lists",
-      "description": "A curated list of awesome reversing resources"
+      "description": "A curated list of awesome reversing resources",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/tylerha97/awesome-reversing/blob/0b7bb2b40797e996578d5175408efc7d6aac5dca/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "onethawt-reverseengineering-reading-list": {
       "title": "reverseengineering-reading-list",
@@ -2962,7 +3029,13 @@
       ],
       "risk": [],
       "group": "Lists",
-      "description": "A list of Reverse Engineering articles, books, and papers"
+      "description": "A list of Reverse Engineering articles, books, and papers",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker. Not tested by Workbench.",
+        "source": "https://github.com/onethawt/reverseengineering-reading-list/blob/a1ee767b5cf8504c398763b2b6304c20507ef1e3/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "guyinatuxedo-nightmare": {
       "title": "Nightmare",
@@ -3366,7 +3439,13 @@
       "group": "Find an open-source base",
       "description": "Awesome list of open-source startup alternatives to well-known SaaS products 🚀",
       "license": "MIT.",
-      "license_source": "https://github.com/RunaCapital/awesome-oss-alternatives/blob/e5a1bd6153c602404c6f25a97b178228b755aebb/LICENSE"
+      "license_source": "https://github.com/RunaCapital/awesome-oss-alternatives/blob/e5a1bd6153c602404c6f25a97b178228b755aebb/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js. Not tested by Workbench.",
+        "source": "https://github.com/RunaCapital/awesome-oss-alternatives/blob/e5a1bd6153c602404c6f25a97b178228b755aebb/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "ranxianglei-billion-context": {
       "title": "billion-context",
@@ -3429,7 +3508,13 @@
       "group": "Free LLM API lists",
       "description": "134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.",
       "license": "MIT.",
-      "license_source": "https://github.com/open-free-llm-api/awesome-freellm-apis/blob/12d68ae5ce03247c3f2328c883b864325c53d0dd/LICENSE"
+      "license_source": "https://github.com/open-free-llm-api/awesome-freellm-apis/blob/12d68ae5ce03247c3f2328c883b864325c53d0dd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/open-free-llm-api/awesome-freellm-apis/blob/d7e19ba089e354e2a8f12f404db83a218f32b12b/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "bitllm": {
       "title": "BitLLM (P2P inference)",
@@ -4882,9 +4967,14 @@
       ],
       "group": "Launchers/catalogs (verify content licensing)",
       "description": "PC static recompilation launcher to find, install, update and play PC recomps from one place.",
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
-      "license_source": "https://github.com/elripalda/RecompLauncher/blob/87a643135dd8b728278515a7f212109e6c9d1b91/LICENSE"
+      "license_source": "https://github.com/elripalda/RecompLauncher/blob/87a643135dd8b728278515a7f212109e6c9d1b91/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/elripalda/RecompLauncher/blob/e86e410f87e5988b767b09a7b169eb06fade25ee/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "openportsgames-android": {
       "title": "OpenPortsGames — Android ports",
@@ -7033,7 +7123,13 @@
       ],
       "risk": [],
       "group": "Motion and video generation",
-      "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文."
+      "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python, Rust. Not tested by Workbench.",
+        "source": "https://github.com/zhuyansen/awesome-claude-video-skills/blob/b7968b4f5e778c2e172c6d64677770285ca52db9/README.md",
+        "checked": "2026-12-19"
+      },
+      "reviewed": "2026-12-19"
     },
     "jamiepine-voicebox": {
       "title": "jamiepine/voicebox",
@@ -8413,8 +8509,13 @@
         "api-integration"
       ],
       "risk": [],
-      "reviewed": "2026-11-23",
-      "description": "Collection great groups, channels, bots and libraries for Telegram"
+      "reviewed": "2026-12-19",
+      "description": "Collection great groups, channels, bots and libraries for Telegram",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python, Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/ebertti/awesome-telegram/blob/e6ed584d659895e6b7afbfa90ecf4b3d5ee932d7/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "xiaoyouchr-ghost-downloader-3": {
       "title": "XiaoYouChR/Ghost-Downloader-3",
@@ -9543,10 +9644,15 @@
         "content-creation"
       ],
       "risk": [],
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-12-19",
       "description": "Handwriting animation library for the web supporting any font or text.",
       "license": "MIT.",
-      "license_source": "https://github.com/gkurt/tegaki/blob/bf18556996d9683326e8f2130bd50e7632e9f187/LICENSE"
+      "license_source": "https://github.com/gkurt/tegaki/blob/bf18556996d9683326e8f2130bd50e7632e9f187/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/gkurt/tegaki/blob/bf18556996d9683326e8f2130bd50e7632e9f187/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "gongnyang-reelforge": {
       "title": "gongnyang/reelforge",
@@ -10760,9 +10866,14 @@
       "risk": [],
       "group": "webOS TV development",
       "description": "Enact UI component library for webOS TV with 5-way remote and Magic Remote support.",
-      "reviewed": "2026-11-29",
+      "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/enactjs/sandstone/blob/master/LICENSE"
+      "license_source": "https://github.com/enactjs/sandstone/blob/master/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/enactjs/sandstone/blob/92005608abd5a14f0e48f3acaec72d02176d9efe/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "jellyfin-jellyfin-webos": {
       "title": "jellyfin-webos",
@@ -10905,7 +11016,14 @@
       "risk": [],
       "group": "webOS TV development",
       "description": "Curated list of webOS apps, launchers, homebrew repos, guides and resources. Verify each linked item.",
-      "reviewed": "2026-11-29"
+      "reviewed": "2026-12-19",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Rust. Not tested by Workbench.",
+        "source": "https://github.com/tolgakurtuluss/awesome-webos/blob/1b9f4a378c4d9fb802a353b8154b0d3442e518cb/README.md",
+        "checked": "2026-12-19"
+      },
+      "license": "CC0-1.0.",
+      "license_source": "https://github.com/tolgakurtuluss/awesome-webos/blob/1b9f4a378c4d9fb802a353b8154b0d3442e518cb/LICENSE"
     },
     "noriginmedia-norigin-spatial-navigation": {
       "title": "Norigin Spatial Navigation",
@@ -10998,9 +11116,14 @@
       "risk": [],
       "group": "webOS TV development",
       "description": "Multi-platform React Native toolkit that targets LG webOS TV among Tizen, Android TV and others: for porting apps.",
-      "reviewed": "2026-11-29",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
-      "license_source": "https://github.com/flexn-io/renative/blob/main/LICENSE"
+      "license_source": "https://github.com/flexn-io/renative/blob/main/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/flexn-io/renative/blob/a8a8efcb66b1d9d402dac2cf804234af9a703f76/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "webos-tools-webos-studio": {
       "title": "webos-tools/webos-studio",
@@ -11379,9 +11502,14 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-02",
+      "reviewed": "2026-12-19",
       "group": "Motion and video generation",
-      "description": "Curated prompts and 54 examples of code-rendered videos generated with Claude Opus."
+      "description": "Curated prompts and 54 examples of code-rendered videos generated with Claude Opus.",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python, Node.js. Not tested by Workbench.",
+        "source": "https://github.com/joeseesun/opus-video-prompts/blob/7977c807781d4ba7c235247b8899a72575a30d00/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "kaomei-stickman-video-director": {
       "title": "kaomei/stickman-video-director",
@@ -11622,11 +11750,16 @@
       "risk": [
         "experimental"
       ],
-      "reviewed": "2026-12-02",
+      "reviewed": "2026-12-19",
       "group": "Short-form clipping",
       "description": "Experimental AI framework for YouTube Shorts and TikTok automated video creation.",
       "license": "MIT.",
-      "license_source": "https://github.com/RayVentura/ShortGPT/blob/3df4e0f7a422bf7386565d498bf4521a2544c614/LICENSE"
+      "license_source": "https://github.com/RayVentura/ShortGPT/blob/3df4e0f7a422bf7386565d498bf4521a2544c614/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/RayVentura/ShortGPT/blob/3df4e0f7a422bf7386565d498bf4521a2544c614/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "remocn-remocn": {
       "title": "Remocn/remocn",
@@ -11660,11 +11793,16 @@
         "content-creation"
       ],
       "risk": [],
-      "reviewed": "2026-12-02",
+      "reviewed": "2026-12-19",
       "group": "Web 3D and graphics libraries",
       "description": "Lightweight JavaScript library for rendering graphics with a hand-drawn, sketchy appearance.",
       "license": "MIT.",
-      "license_source": "https://github.com/rough-stuff/rough/blob/56a2762171b1294d643501e8d14f120db6b27bd7/LICENSE"
+      "license_source": "https://github.com/rough-stuff/rough/blob/56a2762171b1294d643501e8d14f120db6b27bd7/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/rough-stuff/rough/blob/56a2762171b1294d643501e8d14f120db6b27bd7/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "saiedpod-bot-stickman-studio": {
       "title": "saiedpod-bot/Stickman-Studio",
@@ -12395,8 +12533,13 @@
         "operations"
       ],
       "risk": [],
-      "reviewed": "2026-12-05",
-      "description": "Curated list of free-software network services and web applications that can be hosted on your own servers."
+      "reviewed": "2026-12-19",
+      "description": "Curated list of free-software network services and web applications that can be hosted on your own servers.",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js, Rust, Docker. Not tested by Workbench.",
+        "source": "https://github.com/awesome-selfhosted/awesome-selfhosted/blob/01783bcdb429c039f57019b5c48bba50a56f0c74/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "donnemartin-system-design-primer": {
       "title": "donnemartin/system-design-primer",
@@ -12408,8 +12551,13 @@
         "cloud-infrastructure"
       ],
       "risk": [],
-      "reviewed": "2026-12-05",
-      "description": "Study guide and Anki flashcards for designing large-scale distributed systems and preparing for system design interviews."
+      "reviewed": "2026-12-19",
+      "description": "Study guide and Anki flashcards for designing large-scale distributed systems and preparing for system design interviews.",
+      "compatibility": {
+        "claim": "The README mentions Node.js. Not tested by Workbench.",
+        "source": "https://github.com/donnemartin/system-design-primer/blob/ae9bbd7b02d90b9866215de185217d33f39ab733/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ebookfoundation-free-programming-books": {
       "title": "EbookFoundation/free-programming-books",
@@ -12622,10 +12770,15 @@
         "frontend"
       ],
       "risk": [],
-      "reviewed": "2026-12-05",
+      "reviewed": "2026-12-19",
       "description": "Curated list of hands-on, project-based programming tutorials across multiple languages and stacks.",
       "license": "MIT.",
-      "license_source": "https://github.com/practical-tutorials/project-based-learning/blob/d40de8cd9f63920dae51a1331fa517003457af20/LICENSE.md"
+      "license_source": "https://github.com/practical-tutorials/project-based-learning/blob/d40de8cd9f63920dae51a1331fa517003457af20/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python, Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/practical-tutorials/project-based-learning/blob/76b54ca2269b9515d409403b625c4f42b258f6bd/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "public-apis-public-apis": {
       "title": "public-apis/public-apis",
@@ -12653,10 +12806,15 @@
         "frontend"
       ],
       "risk": [],
-      "reviewed": "2026-12-05",
+      "reviewed": "2026-12-19",
       "description": "Meta-directory of curated Awesome lists spanning programming languages, tools, platforms and engineering topics.",
       "license": "CC0-1.0.",
-      "license_source": "https://github.com/sindresorhus/awesome/blob/bc98e517ddca672f55f9857d714fc3ea3c3540b2/license"
+      "license_source": "https://github.com/sindresorhus/awesome/blob/bc98e517ddca672f55f9857d714fc3ea3c3540b2/license",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/sindresorhus/awesome/blob/bc98e517ddca672f55f9857d714fc3ea3c3540b2/readme.md",
+        "checked": "2026-12-19"
+      }
     },
     "trimstray-the-book-of-secret-knowledge": {
       "title": "trimstray/the-book-of-secret-knowledge",
@@ -12670,10 +12828,15 @@
       "risk": [
         "authorized-only"
       ],
-      "reviewed": "2026-12-05",
+      "reviewed": "2026-12-19",
       "description": "Curated collection of CLI/web tools, manuals, cheatsheets and references for sysadmins, DevOps and security researchers.",
       "license": "MIT.",
-      "license_source": "https://github.com/trimstray/the-book-of-secret-knowledge/blob/7d37069a361d3fd9f214480755f7969744e866fa/LICENSE.md"
+      "license_source": "https://github.com/trimstray/the-book-of-secret-knowledge/blob/7d37069a361d3fd9f214480755f7969744e866fa/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions macOS, Linux; mentions Python, Rust, Go. Not tested by Workbench.",
+        "source": "https://github.com/trimstray/the-book-of-secret-knowledge/blob/7d37069a361d3fd9f214480755f7969744e866fa/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "vinta-awesome-python": {
       "title": "vinta/awesome-python",
@@ -12685,8 +12848,13 @@
         "data-engineering"
       ],
       "risk": [],
-      "reviewed": "2026-12-05",
-      "description": "Curated list of Python frameworks, libraries, software and resources."
+      "reviewed": "2026-12-19",
+      "description": "Curated list of Python frameworks, libraries, software and resources.",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python, Rust. Not tested by Workbench.",
+        "source": "https://github.com/vinta/awesome-python/blob/e247548b58aa59a6a3bfad7abe0ae8e94d90edb7/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "thealgorithms-python": {
       "title": "TheAlgorithms/Python",
@@ -12748,14 +12916,19 @@
         "data-engineering"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by trimstray/the-book-of-secret-knowledge",
       "description": "🎓 Path to a free self-taught education in Computer Science!",
       "cited_by": [
         "trimstray-the-book-of-secret-knowledge"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/ossu/computer-science/blob/8f8272b1d378d31494240aa1d667aa6b045c6552/LICENSE"
+      "license_source": "https://github.com/ossu/computer-science/blob/8f8272b1d378d31494240aa1d667aa6b045c6552/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/ossu/computer-science/blob/17275e47f3279992637d35383e6ac103f153d56e/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "tensorflow-tensorflow": {
       "title": "tensorflow/tensorflow",
@@ -12790,14 +12963,19 @@
         "backend"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by build-your-own-x",
       "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
       "cited_by": [
         "codecrafters-io-build-your-own-x"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/trekhleb/javascript-algorithms/blob/85293e3e2b88f4d2ce330d956b139cf628aa1e82/LICENSE"
+      "license_source": "https://github.com/trekhleb/javascript-algorithms/blob/85293e3e2b88f4d2ce330d956b139cf628aa1e82/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/trekhleb/javascript-algorithms/blob/85293e3e2b88f4d2ce330d956b139cf628aa1e82/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ultraworkers-claw-code": {
       "title": "ultraworkers/claw-code",
@@ -13084,14 +13262,19 @@
       "risk": [
         "authorized-only"
       ],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by trimstray/the-book-of-secret-knowledge",
       "description": "A collection of various awesome lists for hackers, pentesters and security researchers",
       "cited_by": [
         "trimstray-the-book-of-secret-knowledge"
       ],
       "license": "CC0-1.0.",
-      "license_source": "https://github.com/Hack-with-Github/Awesome-Hacking/blob/440486fd08b0a0d9ad9a041a0bb234dcdf65dee2/LICENSE"
+      "license_source": "https://github.com/Hack-with-Github/Awesome-Hacking/blob/440486fd08b0a0d9ad9a041a0bb234dcdf65dee2/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions macOS, Linux; mentions Node.js, Docker. Not tested by Workbench.",
+        "source": "https://github.com/Hack-with-Github/Awesome-Hacking/blob/440486fd08b0a0d9ad9a041a0bb234dcdf65dee2/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "earendil-works-pi": {
       "title": "earendil-works/pi",
@@ -13495,12 +13678,17 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-claude-code-toolkit",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "cited_by": [
         "rohitg00-awesome-claude-code-toolkit"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "hoppscotch-hoppscotch": {
       "title": "hoppscotch/hoppscotch",
@@ -13776,14 +13964,19 @@
         "decompilation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-reverse-engineered",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "cited_by": [
         "alexgaoth-awesome-reverse-engineered"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/commaai/openpilot/blob/8201ea41792df2a56490f9e53ee2da394f2bbfc0/LICENSE"
+      "license_source": "https://github.com/commaai/openpilot/blob/8201ea41792df2a56490f9e53ee2da394f2bbfc0/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/commaai/openpilot/blob/7b463c9ba4eef682ba179e5ac24da4110d65d573/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "makeplane-plane": {
       "title": "makeplane/plane",
@@ -13897,12 +14090,17 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-claude-code-toolkit",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliatio",
       "cited_by": [
         "rohitg00-awesome-claude-code-toolkit"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/hesreallyhim/awesome-claude-code/blob/6fcbc05cfeb72c6b3294af36110e42755ab53629/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "appwrite-appwrite": {
       "title": "appwrite/appwrite",
@@ -14006,7 +14204,7 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-claude-code, awesome-claude-code-toolkit",
       "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "cited_by": [
@@ -14014,7 +14212,12 @@
         "rohitg00-awesome-claude-code-toolkit"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/LICENSE"
+      "license_source": "https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/sickn33/agentic-awesome-skills/blob/8d8669e867541f05c3f4de63ccd7d3a15f497452/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "microsoft-qlib": {
       "title": "microsoft/qlib",
@@ -14079,13 +14282,18 @@
         "backend"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
       "cited_by": [
         "awesome-selfhosted-awesome-selfhosted",
         "runacapital-awesome-oss-alternatives"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/metabase/metabase/blob/63cdb4677441e18d3595c239c8badd26601f6409/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "pandas-dev-pandas": {
       "title": "pandas-dev/pandas",
@@ -14536,7 +14744,7 @@
         "frontend"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
       "cited_by": [
@@ -14544,7 +14752,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/appsmithorg/appsmith/blob/7b15245dca04a683ca0e4058ebe4129d4bcf6676/LICENSE"
+      "license_source": "https://github.com/appsmithorg/appsmith/blob/7b15245dca04a683ca0e4058ebe4129d4bcf6676/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/appsmithorg/appsmith/blob/5fdc56bc217f365d8b58a42e1e61f20e83fd9731/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "yeachan-heo-oh-my-claudecode": {
       "title": "Yeachan-Heo/oh-my-claudecode",
@@ -14698,7 +14911,7 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "cited_by": [
@@ -14706,7 +14919,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "AGPL-3.0.",
-      "license_source": "https://github.com/nextcloud/server/blob/fdcacad308361a3343712b5d09e22b9befbc794f/COPYING"
+      "license_source": "https://github.com/nextcloud/server/blob/fdcacad308361a3343712b5d09e22b9befbc794f/COPYING",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/nextcloud/server/blob/ca0aba6ef92e61469a83c8ca8111105ccec8ce8e/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "medusajs-medusa": {
       "title": "medusajs/medusa",
@@ -15069,7 +15287,7 @@
         "ecommerce"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "cited_by": [
@@ -15077,7 +15295,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/bagisto/bagisto/blob/8c1cc5e77085e087d057478054510ba12bfc9a73/LICENSE"
+      "license_source": "https://github.com/bagisto/bagisto/blob/8c1cc5e77085e087d057478054510ba12bfc9a73/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/bagisto/bagisto/blob/ed750b027188ffe736631a3964adef07be18935b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "othmanadi-planning-with-files": {
       "title": "OthmanAdi/planning-with-files",
@@ -15166,7 +15389,7 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-claude-code-toolkit, claude-code-best-practice",
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "cited_by": [
@@ -15174,7 +15397,12 @@
         "shanraisshan-claude-code-best-practice"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/LICENSE"
+      "license_source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS; mentions Python, Node.js, Rust, Go, Docker. Not tested by Workbench.",
+        "source": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/d58092ecba03def44ffe690bd7deeecef6f01a07/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "zulip-zulip": {
       "title": "zulip/zulip",
@@ -15310,7 +15538,7 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-reverse-engineered, awesome-selfhosted/awesome-selfhosted",
       "description": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, S",
       "cited_by": [
@@ -15318,7 +15546,12 @@
         "awesome-selfhosted-awesome-selfhosted"
       ],
       "license": "GPL-3.0.",
-      "license_source": "https://github.com/arendst/Tasmota/blob/6e24d2e6b48c512ec05c89fb59c1129f9ad44750/LICENSE.txt"
+      "license_source": "https://github.com/arendst/Tasmota/blob/6e24d2e6b48c512ec05c89fb59c1129f9ad44750/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/arendst/Tasmota/blob/66aa14f8dd279272ac22eb429b57496aaee590bd/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ssloy-tinyrenderer": {
       "title": "ssloy/tinyrenderer",
@@ -15421,7 +15654,7 @@
         "ecommerce"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "Saleor Core: the high performance, composable, headless commerce API.",
       "cited_by": [
@@ -15429,7 +15662,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "BSD-3-Clause.",
-      "license_source": "https://github.com/saleor/saleor/blob/f2f4d44476e0237916c37ff3cffcda2e8b87af8e/LICENSE"
+      "license_source": "https://github.com/saleor/saleor/blob/f2f4d44476e0237916c37ff3cffcda2e8b87af8e/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/saleor/saleor/blob/32422bc0e03eb6f099eaa327feba817a6a549190/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "akfamily-akshare": {
       "title": "akfamily/akshare",
@@ -15522,7 +15760,7 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy.",
       "cited_by": [
@@ -15530,7 +15768,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "GPL-3.0.",
-      "license_source": "https://github.com/matomo-org/matomo/blob/86c92380c5185ebcdf7de39481883a5385f20547/LICENSE"
+      "license_source": "https://github.com/matomo-org/matomo/blob/86c92380c5185ebcdf7de39481883a5385f20547/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/matomo-org/matomo/blob/5fad0eb8f3f6b0b77b55754fbffe4fb05b5f8511/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "xbmc-xbmc": {
       "title": "xbmc/xbmc",
@@ -15621,12 +15864,17 @@
         "mobile-app"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-userscripts",
       "description": "沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension",
       "cited_by": [
         "awesome-scripts-awesome-userscripts"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/immersive-translate/immersive-translate/blob/df16091103cf902fcca63b0364b16a7b9f795c08/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "confident-ai-deepeval": {
       "title": "confident-ai/deepeval",
@@ -16298,7 +16546,7 @@
         "data-engineering"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python",
       "description": "A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql",
       "cited_by": [
@@ -16306,7 +16554,12 @@
         "vinta-awesome-python"
       ],
       "license": "CC0-1.0.",
-      "license_source": "https://github.com/dhamaniasad/awesome-postgres/blob/cf91cac12b21903949f054107a6c7b559765764d/LICENSE"
+      "license_source": "https://github.com/dhamaniasad/awesome-postgres/blob/cf91cac12b21903949f054107a6c7b559765764d/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS; mentions Go, Docker. Not tested by Workbench.",
+        "source": "https://github.com/dhamaniasad/awesome-postgres/blob/cf91cac12b21903949f054107a6c7b559765764d/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "manticoresoftware-manticoresearch": {
       "title": "manticoresoftware/manticoresearch",
@@ -16875,7 +17128,7 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-reverse-engineering (morluto), Awesome-REA",
       "description": "GUI application to analyze game files",
       "cited_by": [
@@ -16883,7 +17136,12 @@
         "reacher-z-awesome-rea"
       ],
       "license": "GPL-3.0.",
-      "license_source": "https://github.com/AssetRipper/AssetRipper/blob/f60b38cc3726ae8dd7097c5ad2744b6e4f35f893/LICENSE.md"
+      "license_source": "https://github.com/AssetRipper/AssetRipper/blob/f60b38cc3726ae8dd7097c5ad2744b6e4f35f893/LICENSE.md",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/AssetRipper/AssetRipper/blob/0169aa3d76c6cdf047e78619dd0dad54f8996b1f/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "valentderah-totk-pc-recomp": {
       "title": "valentderah/totk-pc-recomp",
@@ -17020,7 +17278,7 @@
         "ecommerce"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "Headless open-source eCommerce platform on top of PHP/Symfony/API Platform",
       "cited_by": [
@@ -17028,7 +17286,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/Sylius/Sylius/blob/f4bcbd02da497d2ab7d50476ef149b32ad0a6745/LICENSE"
+      "license_source": "https://github.com/Sylius/Sylius/blob/f4bcbd02da497d2ab7d50476ef149b32ad0a6745/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Docker. Not tested by Workbench.",
+        "source": "https://github.com/Sylius/Sylius/blob/78d961deb6053046e9859a35ff8a84595a3ae169/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "automazeio-ccpm": {
       "title": "automazeio/ccpm",
@@ -17187,7 +17450,7 @@
         "backend"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-reverse-engineered, awesome-selfhosted/awesome-selfhosted",
       "description": "smart charging ☀️🚘",
       "cited_by": [
@@ -17195,7 +17458,12 @@
         "awesome-selfhosted-awesome-selfhosted"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/evcc-io/evcc/blob/19074210df2700935b5f10dfda786e2ea400ae99/LICENSE"
+      "license_source": "https://github.com/evcc-io/evcc/blob/19074210df2700935b5f10dfda786e2ea400ae99/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/evcc-io/evcc/blob/85dc012fd1875e23a58540ee443b02f97c44c5e4/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "col-e-recaf": {
       "title": "Col-E/Recaf",
@@ -17448,7 +17716,7 @@
         "marketing"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-claude-code, awesome-claude-code-toolkit",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your",
       "cited_by": [
@@ -17456,7 +17724,12 @@
         "rohitg00-awesome-claude-code-toolkit"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/LICENSE"
+      "license_source": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "evermind-ai-raven": {
       "title": "EverMind-AI/Raven",
@@ -17520,13 +17793,18 @@
         "data-analytics"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "Easy web analytics. No tracking of personal data.",
       "cited_by": [
         "awesome-selfhosted-awesome-selfhosted",
         "runacapital-awesome-oss-alternatives"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Go, Docker; shows installation through Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "qilingframework-qiling": {
       "title": "qilingframework/qiling",
@@ -18234,7 +18512,7 @@
         "recompilation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-reverse-engineer-anything, Awesome-REA",
       "description": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.",
       "cited_by": [
@@ -18242,7 +18520,12 @@
         "reacher-z-awesome-rea"
       ],
       "license": "CC0-1.0.",
-      "license_source": "https://github.com/SubmitGame/awesome-decomp-games/blob/19eb496c8bf862227b4b033d021385f3f10804f0/LICENSE"
+      "license_source": "https://github.com/SubmitGame/awesome-decomp-games/blob/19eb496c8bf862227b4b033d021385f3f10804f0/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/SubmitGame/awesome-decomp-games/blob/b093b62e0e3ed0fbd40492f332a91a668b455d9a/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "microsoft-generative-ai-for-beginners-dotnet": {
       "title": "microsoft/Generative-AI-for-beginners-dotnet",
@@ -18673,7 +18956,7 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "Open Source Newsletter Tool.",
       "cited_by": [
@@ -18681,7 +18964,12 @@
         "runacapital-awesome-oss-alternatives"
       ],
       "license": "AGPL-3.0.",
-      "license_source": "https://github.com/pentacent/keila/blob/8ead5015753e42dbc40b71d23c76b150f5c68891/LICENSE.md"
+      "license_source": "https://github.com/pentacent/keila/blob/8ead5015753e42dbc40b71d23c76b150f5c68891/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/pentacent/keila/blob/ceedf2a629fd0fdef1ba67b65e80ac06125403c0/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "jtydhr88-screenwriting-skills": {
       "title": "jtydhr88/screenwriting-skills",
@@ -18882,14 +19170,19 @@
         "mobile-app"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-userscripts",
       "description": "A vite plugin server and build your.user.js for userscript engine like Tampermonkey, Violentmonkey, Greasemonkey, ScriptCat",
       "cited_by": [
         "awesome-scripts-awesome-userscripts"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/lisonge/vite-plugin-monkey/blob/e6e15675708f03ca878d0eb46346e2521ad69050/LICENCE"
+      "license_source": "https://github.com/lisonge/vite-plugin-monkey/blob/e6e15675708f03ca878d0eb46346e2521ad69050/LICENCE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/lisonge/vite-plugin-monkey/blob/e6e15675708f03ca878d0eb46346e2521ad69050/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "jtsylve-lime": {
       "title": "jtsylve/LiME",
@@ -19214,7 +19507,7 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills",
       "description": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative.",
       "cited_by": [
@@ -19222,7 +19515,12 @@
         "zhuyansen-awesome-claude-video-skills"
       ],
       "license": "AGPL-3.0.",
-      "license_source": "https://github.com/pireel/pireel/blob/51fb48795c671411a9210b1c5b26038550270e54/LICENSE"
+      "license_source": "https://github.com/pireel/pireel/blob/51fb48795c671411a9210b1c5b26038550270e54/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/pireel/pireel/blob/f5a06e00da77573c52b324864a3742f5ca706aa5/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "jpersson77-lgtvcompanion": {
       "title": "JPersson77/LGTVCompanion",
@@ -19855,7 +20153,7 @@
         "reverse-engineering"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-reverse-engineer-anything, Awesome-REA",
       "description": "A curated collection of REA and AI-assisted reverse engineering cases, projects, and ideas. Updated every four hours.",
       "cited_by": [
@@ -19863,7 +20161,12 @@
         "reacher-z-awesome-rea"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/songshikang0111/awesome-REA-cases/blob/284c168ad14fdc4b517ae25c526ba24fe410d339/LICENSE"
+      "license_source": "https://github.com/songshikang0111/awesome-REA-cases/blob/284c168ad14fdc4b517ae25c526ba24fe410d339/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Rust. Not tested by Workbench.",
+        "source": "https://github.com/songshikang0111/awesome-REA-cases/blob/da57ad9555213983a77b177f6ba5dca0ef225ebe/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "coffeefuelbump-csv-data-summarizer-claude-skill": {
       "title": "coffeefuelbump/csv-data-summarizer-claude-skill",
@@ -19898,13 +20201,18 @@
         "content-creation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-claude-code, zhuyansen/awesome-claude-video-skills",
       "description": "Claude Design skill: animated before → after UX redesign, explained step by step through a blueprint drawing. By @moguzbulbul.",
       "cited_by": [
         "jqueryscript-awesome-claude-code",
         "zhuyansen-awesome-claude-video-skills"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/moguzbulbul/blueprint-animation/blob/29aa30b83db4632daf586420c52a251e7dac2d92/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "yibie-awesome-rea": {
       "title": "yibie/awesome-rea",
@@ -19917,13 +20225,18 @@
         "reverse-engineering"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-reverse-engineer-anything, Awesome-REA",
       "description": "A curated list of AI-assisted reverse engineering: decompilation, recompilation and native ports, with how each project verifies correctness",
       "cited_by": [
         "aishihzong-awesome-reverse-engineer-anything",
         "reacher-z-awesome-rea"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Rust. Not tested by Workbench.",
+        "source": "https://github.com/yibie/awesome-rea/blob/04b050ec61ca85f7fd7d268a2998f5396ebe635b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "alextnetto-res": {
       "title": "alextnetto/res",
@@ -20010,13 +20323,18 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-19",
       "group": "Cited by joeseesun/opus-video-prompts, zhuyansen/awesome-claude-video-skills",
       "description": "A curated collection of Claude Opus 5.5 videos and animations: demos, original posts, prompts and workflows. English / 中文.",
       "cited_by": [
         "joeseesun-opus-video-prompts",
         "zhuyansen-awesome-claude-video-skills"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/opusvideo/awesome-claude-video/blob/3c655694c85efcef393be51395520ed0731e6efa/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "aenvo-muselink": {
       "title": "Aenvo/MuseLink",
@@ -20049,10 +20367,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "description": "Community catalog of agent skills for the Muse personal assistant.",
       "license": "MIT.",
-      "license_source": "https://github.com/aicodedecode/awesome-muse-skills/blob/0101241a67839a482b38435fa5eb420551de5859/LICENSE"
+      "license_source": "https://github.com/aicodedecode/awesome-muse-skills/blob/0101241a67839a482b38435fa5eb420551de5859/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/aicodedecode/awesome-muse-skills/blob/20fe7398860b6f6c4eecabe104e29ae61ebda327/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "betaversionhq-beta-version-toon-studio": {
       "title": "BetaVersionHQ/beta-version-toon-studio",
@@ -20384,8 +20707,13 @@
       "risk": [
         "financial-risk"
       ],
-      "reviewed": "2026-12-08",
-      "description": "Curated list of libraries, strategies, books and tutorials for systematic trading."
+      "reviewed": "2026-12-19",
+      "description": "Curated list of libraries, strategies, books and tutorials for systematic trading.",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python, Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/paperswithbacktest/awesome-systematic-trading/blob/1178398502452e4d22d91c49a9c771857a84a840/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "rikorose-deepfilternet": {
       "title": "Rikorose/DeepFilterNet",
@@ -20552,10 +20880,15 @@
         "content-creation"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "description": "Automatic video editing that cuts silence and dead space.",
       "license": "Unlicense.",
-      "license_source": "https://github.com/WyattBlue/auto-editor/blob/b60a952bcaec36701732057e80083236816121e3/LICENSE"
+      "license_source": "https://github.com/WyattBlue/auto-editor/blob/b60a952bcaec36701732057e80083236816121e3/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/WyattBlue/auto-editor/blob/0844058681b6459e37e1960682f7d141f248de9e/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "usagi-org-ai-goofish-monitor": {
       "title": "Usagi-org/ai-goofish-monitor",
@@ -20971,14 +21304,19 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by VoltAgent/awesome-claude-code-subagents",
       "description": "A collection of 130+ specialized Codex subagents covering a wide range of development use cases.",
       "cited_by": [
         "voltagent-awesome-claude-code-subagents"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/VoltAgent/awesome-codex-subagents/blob/9abe3279a0aa4ee518381af800ca1062398f5433/LICENSE"
+      "license_source": "https://github.com/VoltAgent/awesome-codex-subagents/blob/9abe3279a0aa4ee518381af800ca1062398f5433/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS; mentions Python, Node.js, Rust, Go, Docker. Not tested by Workbench.",
+        "source": "https://github.com/VoltAgent/awesome-codex-subagents/blob/5594ced824f284093e1f5ee0557d81d9ae2b861b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "e2b-dev-awesome-ai-agents": {
       "title": "e2b-dev/awesome-ai-agents",
@@ -20989,12 +21327,17 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by awesome-claude-code-toolkit",
       "description": "A list of AI autonomous agents",
       "cited_by": [
         "rohitg00-awesome-claude-code-toolkit"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python, Docker. Not tested by Workbench.",
+        "source": "https://github.com/e2b-dev/awesome-ai-agents/blob/9b6849024f885cc1fc4efbf6033ff19f512c386a/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "iofficeai-aionui": {
       "title": "iOfficeAI/AionUi",
@@ -21153,7 +21496,7 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by hesreallyhim/awesome-claude-code, awesome-claude-code",
       "description": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
       "cited_by": [
@@ -21161,7 +21504,12 @@
         "jqueryscript-awesome-claude-code"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/shareAI-lab/learn-claude-code/blob/448c75bb596917ad196cc1fb7558f459c5c50fdd/LICENSE"
+      "license_source": "https://github.com/shareAI-lab/learn-claude-code/blob/448c75bb596917ad196cc1fb7558f459c5c50fdd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python, Node.js; shows installation through pip, npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/shareAI-lab/learn-claude-code/blob/448c75bb596917ad196cc1fb7558f459c5c50fdd/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "rasbt-reasoning-from-scratch": {
       "title": "rasbt/reasoning-from-scratch",
@@ -21172,14 +21520,19 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by build-your-own-x",
       "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
       "cited_by": [
         "codecrafters-io-build-your-own-x"
       ],
       "license": "Apache-2.0.",
-      "license_source": "https://github.com/rasbt/reasoning-from-scratch/blob/4a43236459670b92989a5771a9ca31c506ab0c9c/LICENSE"
+      "license_source": "https://github.com/rasbt/reasoning-from-scratch/blob/4a43236459670b92989a5771a9ca31c506ab0c9c/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/rasbt/reasoning-from-scratch/blob/4a43236459670b92989a5771a9ca31c506ab0c9c/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "zebbern-claude-code-guide": {
       "title": "zebbern/claude-code-guide",
@@ -21190,7 +21543,7 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by hesreallyhim/awesome-claude-code, awesome-claude-code (+1)",
       "description": "Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!",
       "cited_by": [
@@ -21199,7 +21552,12 @@
         "sickn33-agentic-awesome-skills"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/zebbern/claude-code-guide/blob/45fa078aff0dd83580d3f09c902c080df8f6a313/LICENSE"
+      "license_source": "https://github.com/zebbern/claude-code-guide/blob/45fa078aff0dd83580d3f09c902c080df8f6a313/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js; shows installation through npm/npx, Homebrew. Not tested by Workbench.",
+        "source": "https://github.com/zebbern/claude-code-guide/blob/d7051a2225bd51520695096d7caac51a4e373817/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ykdojo-claude-code-tips": {
       "title": "ykdojo/claude-code-tips",
@@ -21210,13 +21568,18 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by ComposioHQ/awesome-claude-skills, awesome-claude-code",
       "description": "45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for",
       "cited_by": [
         "composiohq-awesome-claude-skills",
         "jqueryscript-awesome-claude-code"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux. Not tested by Workbench.",
+        "source": "https://github.com/ykdojo/claude-code-tips/blob/577ac89252195d61283b334c4b9d292b52c82203/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "danielmiessler-seclists": {
       "title": "danielmiessler/SecLists",
@@ -21253,14 +21616,19 @@
         "security"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by Hack-with-Github/Awesome-Hacking",
       "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
       "cited_by": [
         "hack-with-github-awesome-hacking"
       ],
       "license": "CC-BY-SA-4.0.",
-      "license_source": "https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/LICENSE.md"
+      "license_source": "https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Python, Docker; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/OWASP/CheatSheetSeries/blob/b719b7ef2f74624981d6d9108683b4c810a70217/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "analysis-tools-dev-static-analysis": {
       "title": "analysis-tools-dev/static-analysis",
@@ -21272,7 +21640,7 @@
         "qa-testing"
       ],
       "risk": [],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by Hack-with-Github/Awesome-Hacking, trimstray/the-book-of-secret-knowledge (+1)",
       "description": "⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.",
       "cited_by": [
@@ -21281,7 +21649,12 @@
         "vinta-awesome-python"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/analysis-tools-dev/static-analysis/blob/e3d50ece11ce17fc0a2600f13084a1b466d54a56/LICENSE"
+      "license_source": "https://github.com/analysis-tools-dev/static-analysis/blob/e3d50ece11ce17fc0a2600f13084a1b466d54a56/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/analysis-tools-dev/static-analysis/blob/9ef9c448a18f3d55da306863d3014b244e64f4c7/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "bittersecurity-decepticon": {
       "title": "BitterSecurity/Decepticon",
@@ -21477,14 +21850,19 @@
         "financial-risk",
         "experimental"
       ],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by paperswithbacktest/awesome-systematic-trading",
       "description": "An AI Hedge Fund Team",
       "cited_by": [
         "paperswithbacktest-awesome-systematic-trading"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/LICENSE"
+      "license_source": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "stefan-jansen-machine-learning-for-trading": {
       "title": "stefan-jansen/machine-learning-for-trading",
@@ -21497,7 +21875,7 @@
       "risk": [
         "financial-risk"
       ],
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-19",
       "group": "Cited by paperswithbacktest/awesome-systematic-trading, awesome-quant",
       "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
       "cited_by": [
@@ -21505,7 +21883,12 @@
         "wilsonfreitas-awesome-quant"
       ],
       "license": "MIT.",
-      "license_source": "https://github.com/stefan-jansen/machine-learning-for-trading/blob/845641f6f94629dbff477a8e4746c75eda75e390/LICENSE"
+      "license_source": "https://github.com/stefan-jansen/machine-learning-for-trading/blob/845641f6f94629dbff477a8e4746c75eda75e390/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/stefan-jansen/machine-learning-for-trading/blob/626115d92de2ae25eaa1d31ea3d7483f4b731190/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "airbnb-lottie-web": {
       "title": "airbnb/lottie-web",
@@ -21518,10 +21901,15 @@
         "content-creation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Render After Effects animations natively on Web, Android, iOS and React Native.",
-      "license_source": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/LICENSE.md"
+      "license_source": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Windows; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "amir1376-ab-download-manager": {
       "title": "amir1376/ab-download-manager",
@@ -21532,10 +21920,15 @@
         "desktop"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Cross-platform Kotlin desktop download manager designed to accelerate downloads.",
-      "license_source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/LICENSE"
+      "license_source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "aykutucesai-motionforge": {
       "title": "aykutucesai/motionforge",
@@ -21547,10 +21940,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Open-source AI motion design toolkit built for coding agents.",
-      "license_source": "https://github.com/aykutucesai/motionforge/blob/a7e53dfdb64feadc0813c5f982595f51ae99bef5/LICENSE"
+      "license_source": "https://github.com/aykutucesai/motionforge/blob/a7e53dfdb64feadc0813c5f982595f51ae99bef5/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js. Not tested by Workbench.",
+        "source": "https://github.com/aykutucesai/motionforge/blob/a7e53dfdb64feadc0813c5f982595f51ae99bef5/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "berlified-video-skills": {
       "title": "berlified/video-skills",
@@ -21562,10 +21960,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Collection of Claude skills for producing vertical 9:16 explainer videos in distinct visual styles.",
-      "license_source": "https://github.com/berlified/video-skills/blob/1502681c1ca77847012208ac321247a35c2e8204/LICENSE"
+      "license_source": "https://github.com/berlified/video-skills/blob/1502681c1ca77847012208ac321247a35c2e8204/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/berlified/video-skills/blob/1502681c1ca77847012208ac321247a35c2e8204/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "bevyengine-bevy": {
       "title": "bevyengine/bevy",
@@ -21577,10 +21980,15 @@
         "game-modding"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT (dual-licensed MIT OR Apache-2.0).",
       "description": "Data-driven ECS game engine built in Rust.",
-      "license_source": "https://github.com/bevyengine/bevy/blob/a4caf9f0a0975d18427011840ffe9dd5792e4459/LICENSE-MIT"
+      "license_source": "https://github.com/bevyengine/bevy/blob/a4caf9f0a0975d18427011840ffe9dd5792e4459/LICENSE-MIT",
+      "compatibility": {
+        "claim": "The README mentions Rust. Not tested by Workbench.",
+        "source": "https://github.com/bevyengine/bevy/blob/4795b43d22ad89c5af0b67c45b267bb58a12f96f/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "calinou-awesome-gamedev": {
       "title": "Calinou/awesome-gamedev",
@@ -21592,10 +22000,15 @@
         "game-modding"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "CC-BY-SA-4.0.",
       "description": "Curated list of free-software and free-culture resources for game development.",
-      "license_source": "https://github.com/Calinou/awesome-gamedev/blob/9918eea4f16a122e86df4e1176b1346ea8a22aac/LICENSE.md"
+      "license_source": "https://github.com/Calinou/awesome-gamedev/blob/9918eea4f16a122e86df4e1176b1346ea8a22aac/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Python, Rust. Not tested by Workbench.",
+        "source": "https://github.com/Calinou/awesome-gamedev/blob/9918eea4f16a122e86df4e1176b1346ea8a22aac/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "chr15m-jsfxr": {
       "title": "chr15m/jsfxr",
@@ -21608,10 +22021,15 @@
         "game-modding"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "Unlicense.",
       "description": "JavaScript retro 8-bit sound effects generator library.",
-      "license_source": "https://github.com/chr15m/jsfxr/blob/b7b6aa27d62f8f356db267276bf54b451555c49d/UNLICENSE"
+      "license_source": "https://github.com/chr15m/jsfxr/blob/b7b6aa27d62f8f356db267276bf54b451555c49d/UNLICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/chr15m/jsfxr/blob/b7b6aa27d62f8f356db267276bf54b451555c49d/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "coding-solo-godot-mcp": {
       "title": "Coding-Solo/godot-mcp",
@@ -21623,10 +22041,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "MCP server for interfacing with the Godot editor, running projects and capturing debug output.",
-      "license_source": "https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/LICENSE"
+      "license_source": "https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "coqui-ai-tts": {
       "title": "coqui-ai/TTS",
@@ -21640,10 +22063,15 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MPL-2.0.",
       "description": "Deep-learning text-to-speech toolkit supporting multi-speaker synthesis and voice cloning.",
-      "license_source": "https://github.com/coqui-ai/TTS/blob/dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e/LICENSE.txt"
+      "license_source": "https://github.com/coqui-ai/TTS/blob/dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python, Docker; shows installation through pip, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/coqui-ai/TTS/blob/dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "davidhdev-canvas-ui": {
       "title": "DavidHDev/canvas-ui",
@@ -21657,8 +22085,13 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-15",
-      "description": "Library of creative canvas UI components combining HTML with WebGL effects for React, Vue, Svelte and vanilla JS."
+      "reviewed": "2026-12-19",
+      "description": "Library of creative canvas UI components combining HTML with WebGL effects for React, Vue, Svelte and vanilla JS.",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/DavidHDev/canvas-ui/blob/004b8332a4cc63b49a0d56c62a5f34e1245c75ee/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "deepnight-ldtk": {
       "title": "deepnight/ldtk",
@@ -21670,10 +22103,15 @@
         "desktop"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Lightweight 2D game level editor with structured tilemaps and entity layers.",
-      "license_source": "https://github.com/deepnight/ldtk/blob/2b7b5512f2f88fa281cb6492debbb26ead7838d4/LICENSE"
+      "license_source": "https://github.com/deepnight/ldtk/blob/2b7b5512f2f88fa281cb6492debbb26ead7838d4/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Node.js; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/deepnight/ldtk/blob/2b7b5512f2f88fa281cb6492debbb26ead7838d4/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "devanshutak25-3d-resources": {
       "title": "devanshutak25/3d-resources",
@@ -21701,10 +22139,15 @@
         "frontend"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Agent skill for recreating 3D and animated explainer video styles using Three.js and Canvas code.",
-      "license_source": "https://github.com/doorlessai/explainer-video/blob/94d8889b0caa869d4d901c31a4327c115c728095/LICENSE"
+      "license_source": "https://github.com/doorlessai/explainer-video/blob/94d8889b0caa869d4d901c31a4327c115c728095/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/doorlessai/explainer-video/blob/47369c4ae24036b039a5edf14ee260b03a516355/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "doorlessai-stickman-video-director": {
       "title": "doorlessai/stickman-video-director",
@@ -21731,10 +22174,15 @@
         "ux-design"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Animated UI component collection built with React, Tailwind CSS, shadcn/ui and Motion.",
-      "license_source": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/LICENSE"
+      "license_source": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/educlopez/smoothui/blob/c3f0c815a544cec5a99938a8e4d9931883ec9fe6/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "el4cteo-blender-skills": {
       "title": "EL4CTEO/blender-skills",
@@ -21747,10 +22195,15 @@
         "game-modding"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Agent skills for Blender modeling, UVs, PBR texturing, baking, rigging, animation, export and QA.",
-      "license_source": "https://github.com/EL4CTEO/blender-skills/blob/ab56338e2c785a959d99fbaf31424e3dbae301fd/LICENSE"
+      "license_source": "https://github.com/EL4CTEO/blender-skills/blob/ab56338e2c785a959d99fbaf31424e3dbae301fd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/EL4CTEO/blender-skills/blob/164b01d081a3a45920402b527c0dddb4b02a3b14/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ellisonleao-magictools": {
       "title": "ellisonleao/magictools",
@@ -21762,10 +22215,15 @@
         "game-modding"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Curated list of game development engines, frameworks, art tools and resources.",
-      "license_source": "https://github.com/ellisonleao/magictools/blob/9f5f0b4fd6553a2c89d892050b942fb5f65782a0/LICENSE"
+      "license_source": "https://github.com/ellisonleao/magictools/blob/9f5f0b4fd6553a2c89d892050b942fb5f65782a0/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS; mentions Python, Node.js. Not tested by Workbench.",
+        "source": "https://github.com/ellisonleao/magictools/blob/9f5f0b4fd6553a2c89d892050b942fb5f65782a0/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "github-mona-sans": {
       "title": "github/mona-sans",
@@ -21777,10 +22235,15 @@
         "frontend"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "OFL-1.1.",
       "description": "Open-source variable sans-serif typeface published by GitHub.",
-      "license_source": "https://github.com/github/mona-sans/blob/4bc6ba8b354c36b4fb66d32cd67b4c1f2beb0a06/LICENSE"
+      "license_source": "https://github.com/github/mona-sans/blob/4bc6ba8b354c36b4fb66d32cd67b4c1f2beb0a06/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/github/mona-sans/blob/4bc6ba8b354c36b4fb66d32cd67b4c1f2beb0a06/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "givemotion-givemotion": {
       "title": "givemotion/givemotion",
@@ -21793,10 +22256,15 @@
         "frontend"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Code-to-video engine for AI agents that authors HTML/CSS scenes, previews frames and renders MP4.",
-      "license_source": "https://github.com/givemotion/givemotion/blob/5d7080a6b2c2481bccdf261f182a59bff424e1b9/LICENSE"
+      "license_source": "https://github.com/givemotion/givemotion/blob/5d7080a6b2c2481bccdf261f182a59bff424e1b9/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/givemotion/givemotion/blob/d7847c8b1e27486c06dbb05d97bb3646f4c12eb9/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "haziqahmedqasmi-peakcut": {
       "title": "haziqahmedqasmi/PeakCut",
@@ -21809,10 +22277,15 @@
         "backend"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Self-hosted AI clipper turning long videos and streams into captioned 9:16 short-form clips.",
-      "license_source": "https://github.com/haziqahmedqasmi/PeakCut/blob/79221a9b7fdb6d2a9c7d4f1072d4bb29af4d91cd/LICENSE"
+      "license_source": "https://github.com/haziqahmedqasmi/PeakCut/blob/79221a9b7fdb6d2a9c7d4f1072d4bb29af4d91cd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Python, Docker; shows installation through pip, Homebrew, Docker. Not tested by Workbench.",
+        "source": "https://github.com/haziqahmedqasmi/PeakCut/blob/e1813d8f3bacd238dabcbabd6851e52ec6ed4c59/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "intelfy-co-rbx-headless": {
       "title": "Intelfy-Co/rbx-headless",
@@ -21827,10 +22300,15 @@
       "risk": [
         "experimental"
       ],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Rust headless Roblox Luau test runner with simulated clients, fault injection and a local MCP server.",
-      "license_source": "https://github.com/Intelfy-Co/rbx-headless/blob/dfb54f194115f3f410757e0ebe6c55f076b860e9/LICENSE"
+      "license_source": "https://github.com/Intelfy-Co/rbx-headless/blob/dfb54f194115f3f410757e0ebe6c55f076b860e9/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS; mentions Python, Rust; shows installation through cargo, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/Intelfy-Co/rbx-headless/blob/64ac5943d66aaf969f8bf10c459adcd879457da1/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "jonobr1-two-js": {
       "title": "jonobr1/two.js",
@@ -21842,10 +22320,15 @@
         "content-creation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Renderer-agnostic 2D drawing API for the web supporting SVG, Canvas 2D and WebGL.",
-      "license_source": "https://github.com/jonobr1/two.js/blob/47dc4f43974fc439a5f74bb800362a17bd5779e4/LICENSE"
+      "license_source": "https://github.com/jonobr1/two.js/blob/47dc4f43974fc439a5f74bb800362a17bd5779e4/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/jonobr1/two.js/blob/47dc4f43974fc439a5f74bb800362a17bd5779e4/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "justshivv-opentune": {
       "title": "justshivv/Opentune",
@@ -21858,10 +22341,15 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Open-source Android music player with synced lyrics, background playback and customizable themes (GPL-3.0).",
-      "license_source": "https://github.com/justshivv/Opentune/blob/af9ea0b06671903f01df0b51da3c4b432fc756fd/LICENSE"
+      "license_source": "https://github.com/justshivv/Opentune/blob/af9ea0b06671903f01df0b51da3c4b432fc756fd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/justshivv/Opentune/blob/af9ea0b06671903f01df0b51da3c4b432fc756fd/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "lottiefiles-motion-design-skill": {
       "title": "LottieFiles/motion-design-skill",
@@ -21889,10 +22377,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Pipeline turning flat images into 60fps 2.5D parallax reels with layered RGBA compositing and camera presets.",
-      "license_source": "https://github.com/maobao-ai/banana3-25d-parallax/blob/a78e63015e6cb18a83f02917c18af2d3cd704623/LICENSE"
+      "license_source": "https://github.com/maobao-ai/banana3-25d-parallax/blob/a78e63015e6cb18a83f02917c18af2d3cd704623/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/maobao-ai/banana3-25d-parallax/blob/a78e63015e6cb18a83f02917c18af2d3cd704623/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "mapeditor-tiled": {
       "title": "mapeditor/tiled",
@@ -21906,8 +22399,13 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-15",
-      "description": "Flexible open-source 2D tile map and level editor built with Qt."
+      "reviewed": "2026-12-19",
+      "description": "Flexible open-source 2D tile map and level editor built with Qt.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/mapeditor/tiled/blob/e165dd459355c40c0448ce7e0bcc0160ea4b4383/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "mattdesl-gifenc": {
       "title": "mattdesl/gifenc",
@@ -21919,10 +22417,15 @@
         "frontend"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Fast JavaScript GIF encoder for browser and Node.js pipelines.",
-      "license_source": "https://github.com/mattdesl/gifenc/blob/27db5b982dba701ca440b55ea36fad3999040973/LICENSE.md"
+      "license_source": "https://github.com/mattdesl/gifenc/blob/27db5b982dba701ca440b55ea36fad3999040973/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/mattdesl/gifenc/blob/27db5b982dba701ca440b55ea36fad3999040973/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "michaelheina-threejs-cinematic-skill-for-agents": {
       "title": "michaelheina/threejs-cinematic-skill-for-agents",
@@ -21935,10 +22438,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Agent skill for building real-time cinematic Three.js scenes and trailers from reference images.",
-      "license_source": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents/blob/97cabb3a2703d4793ac7ae94aba950fd8318267a/LICENSE"
+      "license_source": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents/blob/97cabb3a2703d4793ac7ae94aba950fd8318267a/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Rust; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents/blob/97cabb3a2703d4793ac7ae94aba950fd8318267a/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "microsoft-trellis-2": {
       "title": "microsoft/TRELLIS.2",
@@ -21950,10 +22458,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Native and compact structured-latent 3D generation model and code from Microsoft.",
-      "license_source": "https://github.com/microsoft/TRELLIS.2/blob/75fbf0183001ed9876c8dbb35de6b68552ee08bd/LICENSE"
+      "license_source": "https://github.com/microsoft/TRELLIS.2/blob/75fbf0183001ed9876c8dbb35de6b68552ee08bd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python, Node.js. Not tested by Workbench.",
+        "source": "https://github.com/microsoft/TRELLIS.2/blob/75fbf0183001ed9876c8dbb35de6b68552ee08bd/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "nateherkai-scroll-craft": {
       "title": "nateherkai/scroll-craft",
@@ -21966,10 +22479,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Agent skill and Claude Code plugin for building scroll-driven interactive websites.",
-      "license_source": "https://github.com/nateherkai/scroll-craft/blob/75d81f74e83692add18cd7a8a8e078b8a887a579/LICENSE"
+      "license_source": "https://github.com/nateherkai/scroll-craft/blob/75d81f74e83692add18cd7a8a8e078b8a887a579/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/nateherkai/scroll-craft/blob/75d81f74e83692add18cd7a8a8e078b8a887a579/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "phaserjs-phaser": {
       "title": "phaserjs/phaser",
@@ -21981,10 +22499,15 @@
         "frontend"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "HTML5 2D game framework for desktop and mobile browsers using Canvas and WebGL.",
-      "license_source": "https://github.com/phaserjs/phaser/blob/f23171b8caf432b53c2600fe4bfdb40a608ea08e/LICENSE.md"
+      "license_source": "https://github.com/phaserjs/phaser/blob/f23171b8caf432b53c2600fe4bfdb40a608ea08e/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/phaserjs/phaser/blob/f23171b8caf432b53c2600fe4bfdb40a608ea08e/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "pixijs-pixijs": {
       "title": "pixijs/pixijs",
@@ -21996,10 +22519,15 @@
         "game-port"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "High-performance 2D WebGL and HTML5 rendering engine for interactive graphics and games.",
-      "license_source": "https://github.com/pixijs/pixijs/blob/279e1bbe570ed75f24371425715f4ec175f4f69f/LICENSE"
+      "license_source": "https://github.com/pixijs/pixijs/blob/279e1bbe570ed75f24371425715f4ec175f4f69f/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/pixijs/pixijs/blob/faa85b9db4656c4cfcca7ad21a2d0049b18ff85b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "pmndrs-react-three-fiber": {
       "title": "pmndrs/react-three-fiber",
@@ -22011,10 +22539,15 @@
         "content-creation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "React renderer for Three.js enabling declarative 3D scenes and animations.",
-      "license_source": "https://github.com/pmndrs/react-three-fiber/blob/d23a8b4b6415ba8df3516a37d379c076c5343e28/LICENSE"
+      "license_source": "https://github.com/pmndrs/react-three-fiber/blob/d23a8b4b6415ba8df3516a37d379c076c5343e28/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/pmndrs/react-three-fiber/blob/d23a8b4b6415ba8df3516a37d379c076c5343e28/readme.md",
+        "checked": "2026-12-19"
+      }
     },
     "rektdeckard-departure-mono": {
       "title": "rektdeckard/departure-mono",
@@ -22026,10 +22559,15 @@
         "frontend"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Monospaced pixel font designed with a retro lo-fi technical aesthetic.",
-      "license_source": "https://github.com/rektdeckard/departure-mono/blob/75152a3f1e6dacdd248a6c397c97dbf27e33eea0/LICENSE"
+      "license_source": "https://github.com/rektdeckard/departure-mono/blob/75152a3f1e6dacdd248a6c397c97dbf27e33eea0/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions macOS; shows installation through Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/rektdeckard/departure-mono/blob/75152a3f1e6dacdd248a6c397c97dbf27e33eea0/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "resemble-ai-chatterbox": {
       "title": "resemble-ai/chatterbox",
@@ -22041,10 +22579,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Open-source neural text-to-speech synthesis model and inference code by Resemble AI.",
-      "license_source": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/LICENSE"
+      "license_source": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ritonchain-awesome-claude-trading": {
       "title": "RitOnchain/awesome-claude-trading",
@@ -22058,8 +22601,13 @@
       "risk": [
         "financial-risk"
       ],
-      "reviewed": "2026-12-15",
-      "description": "Curated list of Claude-based algorithmic trading resources and workflows."
+      "reviewed": "2026-12-19",
+      "description": "Curated list of Claude-based algorithmic trading resources and workflows.",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/RitOnchain/awesome-claude-trading/blob/4c1ddb2f9cc33f467e179cd5efd3461968863919/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "rvanwijnen-spectral-js": {
       "title": "rvanwijnen/spectral.js",
@@ -22071,10 +22619,15 @@
         "ux-design"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "JavaScript pigment-like color mixing library based on Kubelka-Munk theory.",
-      "license_source": "https://github.com/rvanwijnen/spectral.js/blob/bb2b05c9d1e65ae824d47e3b1cc17ea32c8ee68f/LICENSE"
+      "license_source": "https://github.com/rvanwijnen/spectral.js/blob/bb2b05c9d1e65ae824d47e3b1cc17ea32c8ee68f/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/rvanwijnen/spectral.js/blob/bb2b05c9d1e65ae824d47e3b1cc17ea32c8ee68f/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "scenario-labs-skills": {
       "title": "scenario-labs/skills",
@@ -22087,10 +22640,15 @@
         "game-modding"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Agent skills and Scenario MCP integration for generating images, video, audio and 3D assets.",
-      "license_source": "https://github.com/scenario-labs/skills/blob/ba5474f9524b504f77834029e88bc6eac863325d/LICENSE"
+      "license_source": "https://github.com/scenario-labs/skills/blob/ba5474f9524b504f77834029e88bc6eac863325d/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/scenario-labs/skills/blob/ba5474f9524b504f77834029e88bc6eac863325d/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "shawtim-gemini-app2api": {
       "title": "ShawTim/gemini-app2api",
@@ -22105,10 +22663,15 @@
         "tos-check",
         "experimental"
       ],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Native Gemini HTTP/2 gateway exposing OpenAI-compatible endpoints for coding agents.",
-      "license_source": "https://github.com/ShawTim/gemini-app2api/blob/2c1157bf14029042859e1c0265b4d4e5711204bd/LICENSE"
+      "license_source": "https://github.com/ShawTim/gemini-app2api/blob/2c1157bf14029042859e1c0265b4d4e5711204bd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Docker; shows installation through npm/npx, Docker. Not tested by Workbench.",
+        "source": "https://github.com/ShawTim/gemini-app2api/blob/44f783750ac3f9b333f802e12b454c3b9b5e118c/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "stability-ai-stable-audio-tools": {
       "title": "Stability-AI/stable-audio-tools",
@@ -22122,10 +22685,15 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Training and inference toolkit for conditional generative audio models (verify separate model-weight license).",
-      "license_source": "https://github.com/Stability-AI/stable-audio-tools/blob/3241adba4fc2a85cf5b29d9eb68d42f40a28e820/LICENSE"
+      "license_source": "https://github.com/Stability-AI/stable-audio-tools/blob/3241adba4fc2a85cf5b29d9eb68d42f40a28e820/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/Stability-AI/stable-audio-tools/blob/3241adba4fc2a85cf5b29d9eb68d42f40a28e820/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "subframe7536-maple-font": {
       "title": "subframe7536/maple-font",
@@ -22137,10 +22705,15 @@
         "desktop"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "OFL-1.1.",
       "description": "Open-source monospace coding font with ligatures and Nerd Font icons.",
-      "license_source": "https://github.com/subframe7536/maple-font/blob/ca6ddbae9fddddb5ab906352ee35752ac8e9f420/OFL.txt"
+      "license_source": "https://github.com/subframe7536/maple-font/blob/ca6ddbae9fddddb5ab906352ee35752ac8e9f420/OFL.txt",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/subframe7536/maple-font/blob/2e51fee297b0912db6fd63d0b06d2666f1df36d9/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "swivid-f5-tts": {
       "title": "SWivid/F5-TTS",
@@ -22152,10 +22725,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Official implementation of F5-TTS flow-matching speech synthesis.",
-      "license_source": "https://github.com/SWivid/F5-TTS/blob/aed054c8d7f5f2ad1d9e87901b45bb8b1edbe3ba/LICENSE"
+      "license_source": "https://github.com/SWivid/F5-TTS/blob/aed054c8d7f5f2ad1d9e87901b45bb8b1edbe3ba/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python, Docker; shows installation through pip, Docker. Not tested by Workbench.",
+        "source": "https://github.com/SWivid/F5-TTS/blob/51d0a029e9d36bdc5a06433a5a0f9cf64e734870/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ui-layouts-uilayouts": {
       "title": "ui-layouts/uilayouts",
@@ -22167,10 +22745,15 @@
         "ux-design"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "React UI component library with interactive layouts, motion effects and reusable blocks.",
-      "license_source": "https://github.com/ui-layouts/uilayouts/blob/9fc82686b4252048201f9276728634daa8f9a8a0/LICENSE"
+      "license_source": "https://github.com/ui-layouts/uilayouts/blob/9fc82686b4252048201f9276728634daa8f9a8a0/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/ui-layouts/uilayouts/blob/ed70718b5d54e3a2a888fc8fd904198de6c67501/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "wyzowl-sfx-kit": {
       "title": "wyzowl/sfx-kit",
@@ -22200,10 +22783,15 @@
       "risk": [
         "experimental"
       ],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Code-first, agent-first 3D video animation framework and studio built on Three.js and WebGPU with MCP support.",
-      "license_source": "https://github.com/YASSERRMD/Cadra/blob/0f24bf2e6554cd22ebc89d42cd816521b3c813bc/LICENSE"
+      "license_source": "https://github.com/YASSERRMD/Cadra/blob/0f24bf2e6554cd22ebc89d42cd816521b3c813bc/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/YASSERRMD/Cadra/blob/0f24bf2e6554cd22ebc89d42cd816521b3c813bc/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "yuan-manx-ai-game-devtools": {
       "title": "Yuan-ManX/ai-game-devtools",
@@ -22216,10 +22804,15 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Curated hub of AI-powered game development tools covering agents, textures, shaders, 3D, audio and world models.",
-      "license_source": "https://github.com/Yuan-ManX/ai-game-devtools/blob/87a3c6c8a222643339d609a2dabf143c64edffaa/LICENSE"
+      "license_source": "https://github.com/Yuan-ManX/ai-game-devtools/blob/87a3c6c8a222643339d609a2dabf143c64edffaa/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/Yuan-ManX/ai-game-devtools/blob/f38b665055db23e484180e3c0489403411af31eb/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "zhenbai123-gpt-code-video-skills": {
       "title": "zhenbai123/GPT-code-video-skills",
@@ -22233,10 +22826,15 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Collection of code-driven AI video skills, prompt reverse-analysis guides and local rendering scripts.",
-      "license_source": "https://github.com/zhenbai123/GPT-code-video-skills/blob/ef323efe68a14e215307f067cc45782fcab9a279/LICENSE"
+      "license_source": "https://github.com/zhenbai123/GPT-code-video-skills/blob/ef323efe68a14e215307f067cc45782fcab9a279/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/zhenbai123/GPT-code-video-skills/blob/ef323efe68a14e215307f067cc45782fcab9a279/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "mandaboa-com": {
       "title": "Manda Boa",
@@ -22281,7 +22879,12 @@
       "reviewed": "2026-12-19",
       "license": "CC-BY-3.0-BR (Bíblia Livre Portuguese Bible translation).",
       "description": "Open-license Portuguese Bible translation (BLIVRE) from original Hebrew and Greek texts, distributed under CC BY 3.0 Brasil.",
-      "license_source": "https://github.com/blivre/BibliaLivre/blob/a315a15e9f4d01883b62206fe441d57762f126b3/LICENCA.md"
+      "license_source": "https://github.com/blivre/BibliaLivre/blob/a315a15e9f4d01883b62206fe441d57762f126b3/LICENCA.md",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/blivre/BibliaLivre/blob/a315a15e9f4d01883b62206fe441d57762f126b3/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "damarals-biblias": {
       "title": "damarals/biblias",
@@ -22298,7 +22901,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT for repository code and scripts; bundled third-party Bible translations carry their own copyright terms (BLIVRE is CC-BY-3.0-BR).",
       "description": "Collection of 18 Portuguese Bible translations normalized into Zefania XML, SQLite, and canonical JSON datasets.",
-      "license_source": "https://github.com/damarals/biblias/blob/7b1f423dcee621b3687e50ecdfaccde1ec325994/LICENSE"
+      "license_source": "https://github.com/damarals/biblias/blob/7b1f423dcee621b3687e50ecdfaccde1ec325994/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/damarals/biblias/blob/3ac0ec1c181ef1e1f12ac95cc5b5075a705fc30e/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "gitbrent-pptxgenjs": {
       "title": "gitbrent/PptxGenJS",
@@ -22313,7 +22921,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Client-side and Node.js JavaScript library for generating PowerPoint (.pptx) presentations with slides, images, shapes, and speaker notes.",
-      "license_source": "https://github.com/gitbrent/PptxGenJS/blob/3c9ec1b687c174952166f6a34b5e87ebf69fa469/LICENSE"
+      "license_source": "https://github.com/gitbrent/PptxGenJS/blob/3c9ec1b687c174952166f6a34b5e87ebf69fa469/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/gitbrent/PptxGenJS/blob/3c9ec1b687c174952166f6a34b5e87ebf69fa469/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "dexie-dexie-js": {
       "title": "dexie/Dexie.js",
@@ -22328,7 +22941,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Minimalistic, reactive IndexedDB wrapper for offline-first web applications and PWAs.",
-      "license_source": "https://github.com/dexie/Dexie.js/blob/c293506814563ee55b5b2f5075370f271c7af87e/LICENSE"
+      "license_source": "https://github.com/dexie/Dexie.js/blob/c293506814563ee55b5b2f5075370f271c7af87e/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/dexie/Dexie.js/blob/c293506814563ee55b5b2f5075370f271c7af87e/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "parallax-jspdf": {
       "title": "parallax/jsPDF",
@@ -22343,7 +22961,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Client-side JavaScript library for generating PDF documents directly in the browser or Node.js.",
-      "license_source": "https://github.com/parallax/jsPDF/blob/20d32998267745aa5336e299baa65d4f95916fb5/LICENSE"
+      "license_source": "https://github.com/parallax/jsPDF/blob/20d32998267745aa5336e299baa65d4f95916fb5/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/parallax/jsPDF/blob/20d32998267745aa5336e299baa65d4f45916fb5/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "stuk-jszip": {
       "title": "Stuk/jszip",
@@ -22373,7 +22996,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Zero-config Progressive Web App (PWA) plugin for Vite generating offline Workbox service workers and web manifests.",
-      "license_source": "https://github.com/vite-pwa/vite-plugin-pwa/blob/e23e1a52d70d94274b5456ed85ac2e122c750377/LICENSE"
+      "license_source": "https://github.com/vite-pwa/vite-plugin-pwa/blob/e23e1a52d70d94274b5456ed85ac2e122c750377/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/vite-pwa/vite-plugin-pwa/blob/e23e1a52d70d94274b5456ed85ac2e122c750377/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "churchapps-freeshow": {
       "title": "ChurchApps/FreeShow",
@@ -22390,7 +23018,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Free and open-source cross-platform presentation and stage-display software for churches with mobile remote control.",
-      "license_source": "https://github.com/ChurchApps/FreeShow/blob/9107f605f925970dae4e52cb71cf4c1b4ffb4765/LICENSE"
+      "license_source": "https://github.com/ChurchApps/FreeShow/blob/9107f605f925970dae4e52cb71cf4c1b4ffb4765/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python, Node.js; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/ChurchApps/FreeShow/blob/9107f605f925970dae4e52cb71cf4c1b4ffb4765/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "quelea-projection-quelea": {
       "title": "quelea-projection/Quelea",
@@ -22407,7 +23040,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Open-source church projection software supporting Zefania XML Bibles, schedules, stage layouts, and mobile lyrics views.",
-      "license_source": "https://github.com/quelea-projection/Quelea/blob/2ccd3994103136b5d680996b37d8994d8fdfcc35/LICENSE"
+      "license_source": "https://github.com/quelea-projection/Quelea/blob/2ccd3994103136b5d680996b37d8994d8fdfcc35/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/quelea-projection/Quelea/blob/2ccd3994103136b5d680996b37d8994d8fdfcc35/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "open-mission-open-sermon": {
       "title": "open-mission/open-sermon",
@@ -22423,7 +23061,12 @@
         "experimental"
       ],
       "reviewed": "2026-12-19",
-      "description": "Open-source offline-first block-based sermon preparation and Bible study workspace PWA for pastors and church leaders."
+      "description": "Open-source offline-first block-based sermon preparation and Bible study workspace PWA for pastors and church leaders.",
+      "compatibility": {
+        "claim": "The README mentions Node.js, Docker; shows installation through npm/npx, Docker. Not tested by Workbench.",
+        "source": "https://github.com/open-mission/open-sermon/blob/4906d83286b71cac9a41fd01d61ca25046147b0d/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "imranr98-obtainium": {
       "title": "ImranR98/Obtainium",
@@ -22437,7 +23080,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Android app updater that tracks and installs releases directly from official GitHub, GitLab, F-Droid, and web sources.",
-      "license_source": "https://github.com/ImranR98/Obtainium/blob/9f0bb2c82a4d91361f5c2f709a3f730cd9d39629/LICENSE.txt"
+      "license_source": "https://github.com/ImranR98/Obtainium/blob/9f0bb2c82a4d91361f5c2f709a3f730cd9d39629/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/ImranR98/Obtainium/blob/9f0bb2c82a4d91361f5c2f709a3f730cd9d39629/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "rikkaapps-shizuku": {
       "title": "RikkaApps/Shizuku",
@@ -22470,7 +23118,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Open-source Android utility to disable, suspend, or hide rarely used apps via Shizuku or Device Owner to reduce background RAM and battery drain.",
-      "license_source": "https://github.com/aistra0528/Hail/blob/f53e7bb255c2f51fbd8e5e46591907d89453c5db/LICENSE"
+      "license_source": "https://github.com/aistra0528/Hail/blob/f53e7bb255c2f51fbd8e5e46591907d89453c5db/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/aistra0528/Hail/blob/f53e7bb255c2f51fbd8e5e46591907d89453c5db/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "samolego-canta": {
       "title": "samolego/Canta",
@@ -22486,7 +23139,12 @@
       "reviewed": "2026-12-19",
       "license": "LGPL-3.0.",
       "description": "On-device rootless Android debloater using Shizuku and the Universal Android Debloater safety classifications.",
-      "license_source": "https://github.com/samolego/Canta/blob/bbebcda963ac0eb416ef37c89038612317f5c12f/LICENSE"
+      "license_source": "https://github.com/samolego/Canta/blob/bbebcda963ac0eb416ef37c89038612317f5c12f/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/samolego/Canta/blob/bbebcda963ac0eb416ef37c89038612317f5c12f/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ente-io-ente": {
       "title": "ente/ente",
@@ -22502,7 +23160,12 @@
       "reviewed": "2026-12-19",
       "license": "AGPL-3.0.",
       "description": "End-to-end encrypted open-source platform including Ente Auth (cross-platform 2FA/TOTP authenticator) and Ente Photos.",
-      "license_source": "https://github.com/ente/ente/blob/074c770cd049f955bb3b9ca4558981268da155ac/LICENSE"
+      "license_source": "https://github.com/ente/ente/blob/074c770cd049f955bb3b9ca4558981268da155ac/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/ente/ente/blob/074c770cd049f955bb3b9ca4558981268da155ac/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "beemdevelopment-aegis": {
       "title": "beemdevelopment/Aegis",
@@ -22517,7 +23180,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Free, secure, and open-source Android 2FA authenticator with encrypted local vault backups and broad import/export support.",
-      "license_source": "https://github.com/beemdevelopment/Aegis/blob/d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8/LICENSE"
+      "license_source": "https://github.com/beemdevelopment/Aegis/blob/d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/beemdevelopment/Aegis/blob/d5b5246efee1fa2c0cf2466e3df87a4f8b33a2f8/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "researchxxl-syncthing-android": {
       "title": "researchxxl/syncthing-android",
@@ -22533,7 +23201,12 @@
       "reviewed": "2026-12-19",
       "license": "MPL-2.0.",
       "description": "Actively maintained Syncthing-Fork wrapper for Android enabling continuous peer-to-peer local folder synchronization.",
-      "license_source": "https://github.com/researchxxl/syncthing-android/blob/4ef0b4cc9fc8ce35dfca3177898544f60900668b/LICENSE"
+      "license_source": "https://github.com/researchxxl/syncthing-android/blob/4ef0b4cc9fc8ce35dfca3177898544f60900668b/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/researchxxl/syncthing-android/blob/4ef0b4cc9fc8ce35dfca3177898544f60900668b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "termux-termux-app": {
       "title": "termux/termux-app",
@@ -22549,7 +23222,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0 (with component notices in LICENSE.md).",
       "description": "Android terminal emulator and Linux environment app supporting OpenSSH, rsync, Python, and Git without root.",
-      "license_source": "https://github.com/termux/termux-app/blob/e2b18af452cd4a67e349e85a2de74b226613717b/LICENSE.md"
+      "license_source": "https://github.com/termux/termux-app/blob/e2b18af452cd4a67e349e85a2de74b226613717b/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/termux/termux-app/blob/e2b18af452cd4a67e349e85a2de74b226613717b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "junkfood02-seal": {
       "title": "JunkFood02/Seal",
@@ -22566,7 +23244,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Material You Android video and audio downloader powered by yt-dlp.",
-      "license_source": "https://github.com/JunkFood02/Seal/blob/5a4f5fb920e668424b4ffffa321d36f269c2e019/LICENSE"
+      "license_source": "https://github.com/JunkFood02/Seal/blob/5a4f5fb920e668424b4ffffa321d36f269c2e019/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/JunkFood02/Seal/blob/5a4f5fb920e668424b4ffffa321d36f269c2e019/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "mrrfv-open-android-backup": {
       "title": "mrrfv/open-android-backup",
@@ -22581,7 +23264,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Cross-platform rootless Android backup tool using ADB and a companion app with encrypted 7-Zip archives instead of deprecated adb backup.",
-      "license_source": "https://github.com/mrrfv/open-android-backup/blob/55eb8b3c3bf4936bfd38f9f13c5eb41e0bd0eaf8/LICENSE"
+      "license_source": "https://github.com/mrrfv/open-android-backup/blob/55eb8b3c3bf4936bfd38f9f13c5eb41e0bd0eaf8/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/mrrfv/open-android-backup/blob/55eb8b3c3bf4936bfd38f9f13c5eb41e0bd0eaf8/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "jpstotz-better-adb-sync": {
       "title": "jpstotz/better-adb-sync",
@@ -22596,7 +23284,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Python 3 rsync-like bidirectional file synchronization utility over ADB with exclude patterns.",
-      "license_source": "https://github.com/jpstotz/better-adb-sync/blob/e09619169906820707f49a11504ac5ce2abed564/LICENSE"
+      "license_source": "https://github.com/jpstotz/better-adb-sync/blob/e09619169906820707f49a11504ac5ce2abed564/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/jpstotz/better-adb-sync/blob/e09619169906820707f49a11504ac5ce2abed564/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "uad-ng": {
       "title": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
@@ -22628,7 +23321,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Local streaming text-to-song music generation model combining a 2B looped LM, DiT and audio decoder for MLX, PyTorch/vLLM and C++.",
-      "license_source": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/7b525551f3419b2e106d848f5ed413a2f0b0c84a/LICENSE"
+      "license_source": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/7b525551f3419b2e106d848f5ed413a2f0b0c84a/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/7b525551f3419b2e106d848f5ed413a2f0b0c84a/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ace-music-ace-step": {
       "title": "ACE-Music/ACE-Step",
@@ -22643,7 +23341,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Open-source foundation model and inference code for music generation.",
-      "license_source": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/LICENSE"
+      "license_source": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "angelolmcorrea-claude-arruma-pc": {
       "title": "angelolmcorrea/claude-arruma-pc",
@@ -22659,7 +23362,12 @@
         "experimental"
       ],
       "reviewed": "2026-12-19",
-      "description": "Claude-assisted PC maintenance and troubleshooting workflow repository."
+      "description": "Claude-assisted PC maintenance and troubleshooting workflow repository.",
+      "compatibility": {
+        "claim": "The README mentions Windows. Not tested by Workbench.",
+        "source": "https://github.com/angelolmcorrea/claude-arruma-pc/blob/aca2b3a65222aa254e20ec3cff1a729aa66a9c09/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "anjok07-ultimatevocalremovergui": {
       "title": "Anjok07/ultimatevocalremovergui",
@@ -22674,7 +23382,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "Desktop GUI for neural vocal and instrumental audio source separation (Ultimate Vocal Remover)."
+      "description": "Desktop GUI for neural vocal and instrumental audio source separation (Ultimate Vocal Remover).",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/Anjok07/ultimatevocalremovergui/blob/d086c9dc388dc563a7555ce1f46a1dbefa44c3d7/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "aquasecurity-trivy": {
       "title": "aquasecurity/trivy",
@@ -22690,7 +23403,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Comprehensive scanner for vulnerabilities, misconfigurations, secrets and SBOMs across containers, Kubernetes, repos and clouds.",
-      "license_source": "https://github.com/aquasecurity/trivy/blob/d44b6ba48c7fcb34d97fb7e79295697a1aab8678/LICENSE"
+      "license_source": "https://github.com/aquasecurity/trivy/blob/d44b6ba48c7fcb34d97fb7e79295697a1aab8678/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python, Docker; shows installation through Homebrew, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/aquasecurity/trivy/blob/d44b6ba48c7fcb34d97fb7e79295697a1aab8678/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ardour-ardour": {
       "title": "Ardour/ardour",
@@ -22722,7 +23440,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Web-focused reverse engineering workflow and tooling inspired by Reverse Engineer Anything.",
-      "license_source": "https://github.com/Atharvsinh-codez/REA-Web/blob/c34aeaa319d54a38890b4b67e3852bce2b35d211/LICENSE"
+      "license_source": "https://github.com/Atharvsinh-codez/REA-Web/blob/c34aeaa319d54a38890b4b67e3852bce2b35d211/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/Atharvsinh-codez/REA-Web/blob/c34aeaa319d54a38890b4b67e3852bce2b35d211/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "depthanything-depth-anything-v2": {
       "title": "DepthAnything/Depth-Anything-V2",
@@ -22737,7 +23460,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Monocular depth estimation foundation model and inference toolkit (NeurIPS 2024).",
-      "license_source": "https://github.com/DepthAnything/Depth-Anything-V2/blob/a561b849ebae10a6f5ef49e26c83cbbcd36c71bf/LICENSE"
+      "license_source": "https://github.com/DepthAnything/Depth-Anything-V2/blob/a561b849ebae10a6f5ef49e26c83cbbcd36c71bf/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/DepthAnything/Depth-Anything-V2/blob/a561b849ebae10a6f5ef49e26c83cbbcd36c71bf/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ds-kimi-keytremor": {
       "title": "ds-kimi/keytremor",
@@ -22754,7 +23482,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Security research demonstrating MacBook accelerometer/gyroscope keystroke side-channel inference alongside defenses.",
-      "license_source": "https://github.com/ds-kimi/keytremor/blob/3b2b4e441e1378511ba2fba82f2fbcf9f2514f8f/LICENSE"
+      "license_source": "https://github.com/ds-kimi/keytremor/blob/3b2b4e441e1378511ba2fba82f2fbcf9f2514f8f/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions macOS; mentions Python; shows installation through Homebrew. Not tested by Workbench.",
+        "source": "https://github.com/ds-kimi/keytremor/blob/3b2b4e441e1378511ba2fba82f2fbcf9f2514f8f/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "erkamyaman-safe-anything": {
       "title": "erkamyaman/safe-anything",
@@ -22770,7 +23503,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Rust security reviewer for code and AI agents with 110 rules, lockfile scanning, MCP server, Claude Code plugin and GitHub Action.",
-      "license_source": "https://github.com/erkamyaman/safe-anything/blob/f0d237eb53bda3cbe7e7185de31d4c7e1097d7f6/LICENSE"
+      "license_source": "https://github.com/erkamyaman/safe-anything/blob/f0d237eb53bda3cbe7e7185de31d4c7e1097d7f6/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Rust, Docker; shows installation through cargo, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/erkamyaman/safe-anything/blob/f0d237eb53bda3cbe7e7185de31d4c7e1097d7f6/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "erkamyaman-unslop-anything": {
       "title": "erkamyaman/unslop-anything",
@@ -22787,7 +23525,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Agent skill for auditing and fixing generic AI-generated UI and UX across web and mobile apps.",
-      "license_source": "https://github.com/erkamyaman/unslop-anything/blob/04f98ea61f9be4430e910d834f782e9925e3a34b/LICENSE"
+      "license_source": "https://github.com/erkamyaman/unslop-anything/blob/04f98ea61f9be4430e910d834f782e9925e3a34b/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Node.js, Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/erkamyaman/unslop-anything/blob/04f98ea61f9be4430e910d834f782e9925e3a34b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "facebookincubator-origami-oss": {
       "title": "facebookincubator/origami-oss",
@@ -22802,7 +23545,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Open-source repository for Meta Origami Studio interactive interface prototyping on macOS.",
-      "license_source": "https://github.com/facebookincubator/origami-oss/blob/f211ebba454bdd5dd35f3d55a9438d14d4bfcaee/LICENSE"
+      "license_source": "https://github.com/facebookincubator/origami-oss/blob/f211ebba454bdd5dd35f3d55a9438d14d4bfcaee/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions macOS. Not tested by Workbench.",
+        "source": "https://github.com/facebookincubator/origami-oss/blob/f211ebba454bdd5dd35f3d55a9438d14d4bfcaee/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "facebookresearch-co-tracker": {
       "title": "facebookresearch/co-tracker",
@@ -22817,7 +23565,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "Dense point-tracking model for following arbitrary pixels across video sequences."
+      "description": "Dense point-tracking model for following arbitrary pixels across video sequences.",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/facebookresearch/co-tracker/blob/82e02e8029753ad4ef13cf06be7f4fc5facdda4d/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "facebookresearch-dinov3": {
       "title": "facebookresearch/dinov3",
@@ -22832,7 +23585,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "Reference PyTorch implementation and self-supervised vision foundation models for DINOv3."
+      "description": "Reference PyTorch implementation and self-supervised vision foundation models for DINOv3.",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/facebookresearch/dinov3/blob/6876159a11b4df116f30f667f8c9888617df0751/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "facebookresearch-map-anything": {
       "title": "facebookresearch/map-anything",
@@ -22847,7 +23605,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Universal feed-forward metric 3D reconstruction model from images.",
-      "license_source": "https://github.com/facebookresearch/map-anything/blob/b9e220cd778b8559e8a868a553bc6890e684ae94/LICENSE"
+      "license_source": "https://github.com/facebookresearch/map-anything/blob/b9e220cd778b8559e8a868a553bc6890e684ae94/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/facebookresearch/map-anything/blob/b9e220cd778b8559e8a868a553bc6890e684ae94/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "facebookresearch-sam-3d-objects": {
       "title": "facebookresearch/sam-3d-objects",
@@ -22862,7 +23625,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "3D object reconstruction and segmentation research codebase (SAM 3D Objects)."
+      "description": "3D object reconstruction and segmentation research codebase (SAM 3D Objects).",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/facebookresearch/sam-3d-objects/blob/f91db411c50efee93d8db7aeb323885650f6f722/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "facebookresearch-sam3": {
       "title": "facebookresearch/sam3",
@@ -22877,7 +23645,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "Inference, finetuning code and notebooks for Meta Segment Anything Model 3 (SAM 3)."
+      "description": "Inference, finetuning code and notebooks for Meta Segment Anything Model 3 (SAM 3).",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/facebookresearch/sam3/blob/8a0d491a3db545df8ef4a72893a01dbb5de8a33d/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "facebookresearch-vggt": {
       "title": "facebookresearch/vggt",
@@ -22892,7 +23665,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "Visual Geometry Grounded Transformer (CVPR 2025 Best Paper) for 3D scene reconstruction."
+      "description": "Visual Geometry Grounded Transformer (CVPR 2025 Best Paper) for 3D scene reconstruction.",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/facebookresearch/vggt/blob/a288dd0f14786c93483e45524328726ab7b1b4ce/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "farbodtavakkoli-otel": {
       "title": "farbodtavakkoli/OTel",
@@ -22907,7 +23685,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Open Telco (OTel) AI ecosystem of telecom models, datasets, benchmarks and reproducible training/inference recipes.",
-      "license_source": "https://github.com/farbodtavakkoli/OTel/blob/c403f5de83373fad73acb09835ae7f57460a26bd/LICENSE"
+      "license_source": "https://github.com/farbodtavakkoli/OTel/blob/c403f5de83373fad73acb09835ae7f57460a26bd/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/farbodtavakkoli/OTel/blob/c403f5de83373fad73acb09835ae7f57460a26bd/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "flohoeller-affectui": {
       "title": "flohoeller/affectui",
@@ -22954,7 +23737,12 @@
         "experimental"
       ],
       "reviewed": "2026-12-19",
-      "description": "Integrated motion graphics and 3D toolkit wiring open-source video, CAD, voice and audio tools for coding agents."
+      "description": "Integrated motion graphics and 3D toolkit wiring open-source video, CAD, voice and audio tools for coding agents.",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/gmidave/ai-motion-studio/blob/749a2ed51f5e18c78816aa4c536bf24c218c3e25/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "google-ai-edge-mediapipe": {
       "title": "google-ai-edge/mediapipe",
@@ -22970,7 +23758,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Cross-platform ML pipeline framework for live and streaming audio, vision and perception tasks.",
-      "license_source": "https://github.com/google-ai-edge/mediapipe/blob/e9957c0b93ea2f98182e7d885eef74f4cd03fd91/LICENSE"
+      "license_source": "https://github.com/google-ai-edge/mediapipe/blob/e9957c0b93ea2f98182e7d885eef74f4cd03fd91/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/google-ai-edge/mediapipe/blob/e9957c0b93ea2f98182e7d885eef74f4cd03fd91/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "google-osv-scanner": {
       "title": "google/osv-scanner",
@@ -22985,7 +23778,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Go vulnerability scanner backed by the Open Source Vulnerabilities (OSV.dev) database.",
-      "license_source": "https://github.com/google/osv-scanner/blob/ba1da187727297dcc4646fdc46fb7bdcfb5015f0/LICENSE"
+      "license_source": "https://github.com/google/osv-scanner/blob/ba1da187727297dcc4646fdc46fb7bdcfb5015f0/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python, Node.js, Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/google/osv-scanner/blob/ba1da187727297dcc4646fdc46fb7bdcfb5015f0/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "gradiated-grad": {
       "title": "Gradiated/grad",
@@ -23000,7 +23798,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Open-source post-training stack for LoRA fine-tuning, evaluating and shipping task-specific models.",
-      "license_source": "https://github.com/Gradiated/grad/blob/6a8962e79ede0ac01ac5413c62c4349293d5dc6d/LICENSE"
+      "license_source": "https://github.com/Gradiated/grad/blob/6a8962e79ede0ac01ac5413c62c4349293d5dc6d/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions macOS, Linux; mentions Python, Node.js, Rust, Docker; shows installation through pip, npm/npx, cargo. Not tested by Workbench.",
+        "source": "https://github.com/Gradiated/grad/blob/6a8962e79ede0ac01ac5413c62c4349293d5dc6d/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "grapedjuice-ytm-rs": {
       "title": "grapedjuice/ytm-rs",
@@ -23016,7 +23819,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Native Rust YouTube Music desktop client for Windows, macOS and Linux with synced lyrics and themes (GPL-3.0).",
-      "license_source": "https://github.com/grapedjuice/ytm-rs/blob/49dff0a5815880b1a75886c9f8a9006b6d2dd73a/LICENSE"
+      "license_source": "https://github.com/grapedjuice/ytm-rs/blob/49dff0a5815880b1a75886c9f8a9006b6d2dd73a/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/grapedjuice/ytm-rs/blob/49dff0a5815880b1a75886c9f8a9006b6d2dd73a/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "hydrogen-music-hydrogen": {
       "title": "hydrogen-music/hydrogen",
@@ -23033,7 +23841,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-2.0.",
       "description": "Cross-platform drum machine and pattern-based sequencer for Linux, macOS and Windows (GPL-2.0).",
-      "license_source": "https://github.com/hydrogen-music/hydrogen/blob/3c7f44560c6157280afddf630fe74757c9616890/COPYING"
+      "license_source": "https://github.com/hydrogen-music/hydrogen/blob/3c7f44560c6157280afddf630fe74757c9616890/COPYING",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/hydrogen-music/hydrogen/blob/3c7f44560c6157280afddf630fe74757c9616890/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "jnmetacode-ai-shortfilm-prompts": {
       "title": "jnMetaCode/ai-shortfilm-prompts",
@@ -23063,7 +23876,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "Cross-platform C++ framework for audio applications and VST3/AU/LV2/AAX plug-ins (verify AGPL/commercial licensing)."
+      "description": "Cross-platform C++ framework for audio applications and VST3/AU/LV2/AAX plug-ins (verify AGPL/commercial licensing).",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/juce-framework/JUCE/blob/2c30378c68f3a28774cb91b27bd2321992767d96/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "kashikhan1122-rgb-muse-ai-universal-video-director": {
       "title": "kashikhan1122-rgb/muse-ai-universal-video-director",
@@ -23095,7 +23913,12 @@
       "reviewed": "2026-12-19",
       "license": "BSD-3-Clause.",
       "description": "Interactive Web Audio waveform rendering and playback library for JavaScript and TypeScript.",
-      "license_source": "https://github.com/katspaugh/wavesurfer.js/blob/cd6b5aacb8257adaf735b8e89068f8651f888a13/LICENSE"
+      "license_source": "https://github.com/katspaugh/wavesurfer.js/blob/cd6b5aacb8257adaf735b8e89068f8651f888a13/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/katspaugh/wavesurfer.js/blob/cd6b5aacb8257adaf735b8e89068f8651f888a13/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "lmms-lmms": {
       "title": "LMMS/lmms",
@@ -23112,7 +23935,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-2.0.",
       "description": "Cross-platform open-source digital audio workstation for beats, synths and MIDI production (GPL-2.0).",
-      "license_source": "https://github.com/LMMS/lmms/blob/fd73d5d585d4513d1f94ce37a3137e330d2e30e2/LICENSE.txt"
+      "license_source": "https://github.com/LMMS/lmms/blob/fd73d5d585d4513d1f94ce37a3137e330d2e30e2/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/LMMS/lmms/blob/fd73d5d585d4513d1f94ce37a3137e330d2e30e2/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "lymvista-deskdive": {
       "title": "lymvista/DeskDive",
@@ -23130,7 +23958,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Lightweight Rust computer-use desktop agent with low-latency capture, local/cloud models and stdio MCP.",
-      "license_source": "https://github.com/lymvista/DeskDive/blob/7f4f1fe33e49dc732ff5497c41c45519905a0acc/LICENSE-MIT"
+      "license_source": "https://github.com/lymvista/DeskDive/blob/7f4f1fe33e49dc732ff5497c41c45519905a0acc/LICENSE-MIT",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Rust; shows installation through cargo, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/lymvista/DeskDive/blob/7f4f1fe33e49dc732ff5497c41c45519905a0acc/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "m87-labs-moondream": {
       "title": "m87-labs/moondream",
@@ -23145,7 +23978,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Compact open-source vision-language model designed for fast local multimodal inference.",
-      "license_source": "https://github.com/m87-labs/moondream/blob/6eccfceaf1aaff804a67cd157193a6f744fa2bdc/LICENSE"
+      "license_source": "https://github.com/m87-labs/moondream/blob/6eccfceaf1aaff804a67cd157193a6f744fa2bdc/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/m87-labs/moondream/blob/6eccfceaf1aaff804a67cd157193a6f744fa2bdc/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "milkytracker-milkytracker": {
       "title": "milkytracker/MilkyTracker",
@@ -23175,7 +24013,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Deep-learning Document Text Recognition (docTR) library for OCR, layout analysis and table recognition.",
-      "license_source": "https://github.com/mindee/doctr/blob/676549ce555166d88e49ce90a96f8cf18e1d957f/LICENSE"
+      "license_source": "https://github.com/mindee/doctr/blob/676549ce555166d88e49ce90a96f8cf18e1d957f/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python, Docker; shows installation through pip, Docker. Not tested by Workbench.",
+        "source": "https://github.com/mindee/doctr/blob/676549ce555166d88e49ce90a96f8cf18e1d957f/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "mixxxdj-mixxx": {
       "title": "mixxxdj/mixxx",
@@ -23190,7 +24033,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "Open-source cross-platform DJ mixing software with MIDI/HID controller support."
+      "description": "Open-source cross-platform DJ mixing software with MIDI/HID controller support.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux. Not tested by Workbench.",
+        "source": "https://github.com/mixxxdj/mixxx/blob/e5dd8ca453afad66f20d9df64ecebad2e90ba265/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "mtg-essentia": {
       "title": "MTG/essentia",
@@ -23206,7 +24054,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "C++ and Python library for audio and music analysis, DSP, MIR feature extraction and synthesis (AGPL-3.0)."
+      "description": "C++ and Python library for audio and music analysis, DSP, MIR feature extraction and synthesis (AGPL-3.0).",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through pip, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/MTG/essentia/blob/df27f949d7827a43b4afc216fd5c788454b0f8a4/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "mtytel-vital": {
       "title": "mtytel/vital",
@@ -23223,7 +24076,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Open-source spectral-warping wavetable synthesizer (GPL-3.0).",
-      "license_source": "https://github.com/mtytel/vital/blob/636ca0ef517a4db087a6a08a6a8a5e704e21f836/LICENSE"
+      "license_source": "https://github.com/mtytel/vital/blob/636ca0ef517a4db087a6a08a6a8a5e704e21f836/LICENSE",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/mtytel/vital/blob/636ca0ef517a4db087a6a08a6a8a5e704e21f836/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "musescore-musescore": {
       "title": "musescore/MuseScore",
@@ -23238,7 +24096,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "Open-source cross-platform sheet music notation and MusicXML composition software."
+      "description": "Open-source cross-platform sheet music notation and MusicXML composition software.",
+      "compatibility": {
+        "claim": "The README mentions macOS; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/musescore/MuseScore/blob/2de5a45a9277a1352bf3312845ebd47d57f8c07b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "nomadkaraoke-python-audio-separator": {
       "title": "nomadkaraoke/python-audio-separator",
@@ -23254,7 +24117,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "CLI and Python package for vocal/instrumental stem separation using pre-trained UVR models.",
-      "license_source": "https://github.com/nomadkaraoke/python-audio-separator/blob/3d0d109de0cf0905af37df89f2ad4414ad94ff9a/LICENSE"
+      "license_source": "https://github.com/nomadkaraoke/python-audio-separator/blob/3d0d109de0cf0905af37df89f2ad4414ad94ff9a/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through pip, Homebrew, Docker. Not tested by Workbench.",
+        "source": "https://github.com/nomadkaraoke/python-audio-separator/blob/3d0d109de0cf0905af37df89f2ad4414ad94ff9a/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ossf-scorecard": {
       "title": "ossf/scorecard",
@@ -23269,7 +24137,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "OpenSSF Scorecard automated security health checks and metrics for open-source repositories.",
-      "license_source": "https://github.com/ossf/scorecard/blob/315fcf486ec33d15721263037cf7d5394251e386/LICENSE"
+      "license_source": "https://github.com/ossf/scorecard/blob/315fcf486ec33d15721263037cf7d5394251e386/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Go, Docker; shows installation through Homebrew, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/ossf/scorecard/blob/315fcf486ec33d15721263037cf7d5394251e386/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "qwenlm-qwen3-vl": {
       "title": "QwenLM/Qwen3-VL",
@@ -23284,7 +24157,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Multimodal vision-language model family and inference tooling from Alibaba Qwen.",
-      "license_source": "https://github.com/QwenLM/Qwen3-VL/blob/96588727e44c78b25ba03ea03b8e12f7e64fd0da/LICENSE"
+      "license_source": "https://github.com/QwenLM/Qwen3-VL/blob/96588727e44c78b25ba03ea03b8e12f7e64fd0da/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/QwenLM/Qwen3-VL/blob/96588727e44c78b25ba03ea03b8e12f7e64fd0da/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "roboflow-supervision": {
       "title": "roboflow/supervision",
@@ -23300,7 +24178,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Reusable Python computer vision toolkit for object detection, segmentation, tracking, annotation and evaluation.",
-      "license_source": "https://github.com/roboflow/supervision/blob/293d92235042a1c2a844c25df5969bc7c2d36df7/LICENSE.md"
+      "license_source": "https://github.com/roboflow/supervision/blob/293d92235042a1c2a844c25df5969bc7c2d36df7/LICENSE.md",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/roboflow/supervision/blob/293d92235042a1c2a844c25df5969bc7c2d36df7/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "sonic-pi-net-sonic-pi": {
       "title": "sonic-pi-net/sonic-pi",
@@ -23315,7 +24198,12 @@
         "licensing-check"
       ],
       "reviewed": "2026-12-19",
-      "description": "Code-based live music synthesis and live-coding performance environment."
+      "description": "Code-based live music synthesis and live-coding performance environment.",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/sonic-pi-net/sonic-pi/blob/7f479a73a98903887ee76e54e208d809a628daca/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "surge-synthesizer-surge": {
       "title": "surge-synthesizer/surge",
@@ -23332,7 +24220,12 @@
       "reviewed": "2026-12-19",
       "license": "GPL-3.0.",
       "description": "Open-source hybrid virtual synthesizer available as VST3, AU and standalone (GPL-3.0).",
-      "license_source": "https://github.com/surge-synthesizer/surge/blob/93d4e2b14cdb7c1cef254d29bf61af690d17d1ca/LICENSE"
+      "license_source": "https://github.com/surge-synthesizer/surge/blob/93d4e2b14cdb7c1cef254d29bf61af690d17d1ca/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/surge-synthesizer/surge/blob/93d4e2b14cdb7c1cef254d29bf61af690d17d1ca/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ultralytics-ultralytics": {
       "title": "ultralytics/ultralytics",
@@ -23350,7 +24243,12 @@
       "reviewed": "2026-12-19",
       "license": "AGPL-3.0.",
       "description": "Ultralytics YOLO computer vision framework for detection, segmentation, pose estimation and tracking (AGPL-3.0).",
-      "license_source": "https://github.com/ultralytics/ultralytics/blob/fb789f2e537f592f3b768619e4a21cb1aebdffbf/LICENSE"
+      "license_source": "https://github.com/ultralytics/ultralytics/blob/fb789f2e537f592f3b768619e4a21cb1aebdffbf/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python, Docker; shows installation through pip, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/ultralytics/ultralytics/blob/36fb0fdcd180bc5707e5ffddde17b072a16078e9/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "vanwayplus-open-solved-jepa": {
       "title": "vanwayplus/open_solved_jepa",
@@ -23366,7 +24264,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Open implementation and experiments for Joint Embedding Predictive Architecture (JEPA).",
-      "license_source": "https://github.com/vanwayplus/open_solved_jepa/blob/83d3af6bd679f65f5573591074dbd1e550533523/LICENSE"
+      "license_source": "https://github.com/vanwayplus/open_solved_jepa/blob/83d3af6bd679f65f5573591074dbd1e550533523/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/vanwayplus/open_solved_jepa/blob/83d3af6bd679f65f5573591074dbd1e550533523/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "vcvrack-rack": {
       "title": "VCVRack/Rack",
@@ -23398,7 +24301,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Open-source voice and screen desktop agent for macOS with MCP and multi-model support.",
-      "license_source": "https://github.com/walidboulanouar/freefall/blob/67d375713405aab12cea4bc5eadab121d822af71/LICENSE"
+      "license_source": "https://github.com/walidboulanouar/freefall/blob/67d375713405aab12cea4bc5eadab121d822af71/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through pip, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/walidboulanouar/freefall/blob/67d375713405aab12cea4bc5eadab121d822af71/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "wan-video-wan2-2": {
       "title": "Wan-Video/Wan2.2",
@@ -23413,7 +24321,12 @@
       "reviewed": "2026-12-19",
       "license": "Apache-2.0.",
       "description": "Open large-scale generative video foundation models and inference code (Wan 2.2).",
-      "license_source": "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt"
+      "license_source": "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "z3xox-tenkaichi3decomp": {
       "title": "z3xox/Tenkaichi3Decomp",
@@ -23430,7 +24343,12 @@
       "reviewed": "2026-12-19",
       "license": "AGPL-3.0.",
       "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3 built on the BT3-Decompiled project (AGPL-3.0).",
-      "license_source": "https://github.com/z3xox/Tenkaichi3Decomp/blob/48d66c1f66fdcaf71428a06c9fa9eb036e994e2b/LICENSE"
+      "license_source": "https://github.com/z3xox/Tenkaichi3Decomp/blob/48d66c1f66fdcaf71428a06c9fa9eb036e994e2b/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/z3xox/Tenkaichi3Decomp/blob/48d66c1f66fdcaf71428a06c9fa9eb036e994e2b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "z91772524-ai-pojia-next": {
       "title": "z91772524-ai/pojia-next",
@@ -23448,7 +24366,12 @@
       "reviewed": "2026-12-19",
       "license": "MIT.",
       "description": "Utility for backing up and replacing built-in prompts across AI coding clients.",
-      "license_source": "https://github.com/z91772524-ai/pojia-next/blob/2e915bbfec4aa9400383d855da89db1b77c113da/LICENSE"
+      "license_source": "https://github.com/z91772524-ai/pojia-next/blob/2e915bbfec4aa9400383d855da89db1b77c113da/LICENSE",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/z91772524-ai/pojia-next/blob/2e915bbfec4aa9400383d855da89db1b77c113da/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "significant-gravitas-autogpt": {
       "title": "Significant-Gravitas/AutoGPT",
@@ -23467,7 +24390,12 @@
       "cited_by": [
         "e2b-dev-awesome-ai-agents",
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Docker; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/Significant-Gravitas/AutoGPT/blob/4fe1e32e4814e7f5f0984c1188d273627c16398c/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "automatic1111-stable-diffusion-webui": {
       "title": "AUTOMATIC1111/stable-diffusion-webui",
@@ -23488,7 +24416,12 @@
       "license_source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/82a973c04367123ae98bd9abdf80d9eda9b910e2/LICENSE.txt",
       "cited_by": [
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/82a973c04367123ae98bd9abdf80d9eda9b910e2/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "langgenius-dify": {
       "title": "langgenius/dify",
@@ -23507,7 +24440,12 @@
       "description": "Open-source platform for building agentic workflows and RAG pipelines with multi-model support.",
       "cited_by": [
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Node.js, Docker; shows installation through Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/langgenius/dify/blob/df4eda7b29674c93a295c1fd7a285f85e925d9c8/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "langflow-ai-langflow": {
       "title": "langflow-ai/langflow",
@@ -23526,7 +24464,12 @@
       "license_source": "https://github.com/langflow-ai/langflow/blob/28adacade959d86f06041b86154a5cdefc86b3f1/LICENSE",
       "cited_by": [
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS; mentions Python, Docker; shows installation through pip, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/langflow-ai/langflow/blob/28adacade959d86f06041b86154a5cdefc86b3f1/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "deepseek-ai-deepseek-v3": {
       "title": "deepseek-ai/DeepSeek-V3",
@@ -23544,7 +24487,12 @@
       "description": "DeepSeek-V3 MoE language model architecture, inference scripts and documentation.",
       "cited_by": [
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Python, Node.js; shows installation through pip, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/deepseek-ai/DeepSeek-V3/blob/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "openhands-openhands": {
       "title": "OpenHands/OpenHands",
@@ -23563,7 +24511,12 @@
       "cited_by": [
         "e2b-dev-awesome-ai-agents",
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Docker; shows installation through npm/npx, Docker. Not tested by Workbench.",
+        "source": "https://github.com/OpenHands/OpenHands/blob/ef8cc0d4707a153ca2a7eb3a642c6682bac441ae/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ocornut-imgui": {
       "title": "ocornut/imgui",
@@ -23603,7 +24556,12 @@
       "cited_by": [
         "e2b-dev-awesome-ai-agents",
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js, Docker; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/FoundationAgents/MetaGPT/blob/11cdf466d042aece04fc6cfd13b28e1a70341b1f/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "openinterpreter-openinterpreter": {
       "title": "openinterpreter/openinterpreter",
@@ -23625,7 +24583,12 @@
       "license_source": "https://github.com/openinterpreter/openinterpreter/blob/60fe0c1209337e5b38000907ee2ea8139923c303/LICENSE",
       "cited_by": [
         "e2b-dev-awesome-ai-agents"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Rust. Not tested by Workbench.",
+        "source": "https://github.com/openinterpreter/openinterpreter/blob/60fe0c1209337e5b38000907ee2ea8139923c303/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "crewaiinc-crewai": {
       "title": "crewAIInc/crewAI",
@@ -23644,7 +24607,12 @@
       "cited_by": [
         "e2b-dev-awesome-ai-agents",
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/crewAIInc/crewAI/blob/a991e3cbfbcd22595192217a051bca421835755b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "openbmb-chatdev": {
       "title": "OpenBMB/ChatDev",
@@ -23663,7 +24631,12 @@
       "cited_by": [
         "e2b-dev-awesome-ai-agents",
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Docker; shows installation through npm/npx, Docker. Not tested by Workbench.",
+        "source": "https://github.com/OpenBMB/ChatDev/blob/464a681ba7bda869db97a50c5fa707c9a0fb57a0/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "hasura-graphql-engine": {
       "title": "hasura/graphql-engine",
@@ -23683,7 +24656,12 @@
       "license_source": "https://github.com/hasura/graphql-engine/blob/8d734758a6a2348d4975704b0350fb3403c37fc5/LICENSE",
       "cited_by": [
         "dhamaniasad-awesome-postgres"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/hasura/graphql-engine/blob/8d734758a6a2348d4975704b0350fb3403c37fc5/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "gitleaks-gitleaks": {
       "title": "gitleaks/gitleaks",
@@ -23702,7 +24680,12 @@
       "license_source": "https://github.com/gitleaks/gitleaks/blob/5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c/LICENSE",
       "cited_by": [
         "analysis-tools-dev-static-analysis"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions macOS; mentions Go, Docker; shows installation through Homebrew, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/gitleaks/gitleaks/blob/5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "getredash-redash": {
       "title": "getredash/redash",
@@ -23721,7 +24704,12 @@
       "license_source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/LICENSE",
       "cited_by": [
         "dhamaniasad-awesome-postgres"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "postgrest-postgrest": {
       "title": "PostgREST/postgrest",
@@ -23740,7 +24728,12 @@
       "license_source": "https://github.com/PostgREST/postgrest/blob/ea5de768009d0abea00517949899068378be4fdb/LICENSE",
       "cited_by": [
         "dhamaniasad-awesome-postgres"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Docker. Not tested by Workbench.",
+        "source": "https://github.com/PostgREST/postgrest/blob/ea5de768009d0abea00517949899068378be4fdb/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "eslint-eslint": {
       "title": "eslint/eslint",
@@ -23759,7 +24752,12 @@
       "license_source": "https://github.com/eslint/eslint/blob/021cc85cddc0045a41cd49a02d2505f0ce57d504/LICENSE",
       "cited_by": [
         "analysis-tools-dev-static-analysis"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/eslint/eslint/blob/021cc85cddc0045a41cd49a02d2505f0ce57d504/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "libgdx-libgdx": {
       "title": "libgdx/libgdx",
@@ -23779,7 +24777,12 @@
       "license_source": "https://github.com/libgdx/libgdx/blob/3879c4e3d59ce0bb483fa0d4c1e751c6748daf73/LICENSE",
       "cited_by": [
         "ellisonleao-magictools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux. Not tested by Workbench.",
+        "source": "https://github.com/libgdx/libgdx/blob/3879c4e3d59ce0bb483fa0d4c1e751c6748daf73/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "oxc-project-oxc": {
       "title": "oxc-project/oxc",
@@ -23798,7 +24801,12 @@
       "license_source": "https://github.com/oxc-project/oxc/blob/e437148987efa1f15794b738a684502210c53e8e/LICENSE",
       "cited_by": [
         "analysis-tools-dev-static-analysis"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions macOS, Linux; mentions Node.js, Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/oxc-project/oxc/blob/e437148987efa1f15794b738a684502210c53e8e/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "teableio-teable": {
       "title": "teableio/teable",
@@ -23818,7 +24826,12 @@
       "description": "Postgres-backed open-source no-code spreadsheet database and AI workflow platform (AGPL-3.0).",
       "cited_by": [
         "dhamaniasad-awesome-postgres"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/teableio/teable/blob/b51c9ef9fcd6a5a179ff3d1dd3f51ff29ac0b4cb/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "swe-agent-swe-agent": {
       "title": "SWE-agent/SWE-agent",
@@ -23840,7 +24853,12 @@
       "cited_by": [
         "e2b-dev-awesome-ai-agents",
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "kitao-pyxel": {
       "title": "kitao/pyxel",
@@ -23857,7 +24875,12 @@
       "description": "Retro 2D game engine for Python with built-in sprite, tilemap and sound editors.",
       "cited_by": [
         "ellisonleao-magictools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/kitao/pyxel/blob/f1cc9a06d5bcc268976ae0391185e4dfcf943927/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "openra-openra": {
       "title": "OpenRA/OpenRA",
@@ -23878,7 +24901,12 @@
       "license_source": "https://github.com/OpenRA/OpenRA/blob/dd91713297f7219728a4ba9c9618a85de1091c43/COPYING",
       "cited_by": [
         "ellisonleao-magictools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows. Not tested by Workbench.",
+        "source": "https://github.com/OpenRA/OpenRA/blob/dd91713297f7219728a4ba9c9618a85de1091c43/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "bkaradzic-bgfx": {
       "title": "bkaradzic/bgfx",
@@ -23898,7 +24926,12 @@
       "cited_by": [
         "calinou-awesome-gamedev",
         "ellisonleao-magictools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Rust. Not tested by Workbench.",
+        "source": "https://github.com/bkaradzic/bgfx/blob/480b30456b652d39d5bff0e2cdba07755f3bb910/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "typescript-eslint-typescript-eslint": {
       "title": "typescript-eslint/typescript-eslint",
@@ -23935,7 +24968,12 @@
       "description": "Curated list of creative coding, generative art, shader, data visualization and interaction design resources.",
       "cited_by": [
         "devanshutak25-3d-resources"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions macOS, Linux; mentions Python, Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/terkelg/awesome-creative-coding/blob/9643124b4a883e20dfb1b79df69505418728dbeb/readme.md",
+        "checked": "2026-12-19"
+      }
     },
     "jackc-pgx": {
       "title": "jackc/pgx",
@@ -23954,7 +24992,12 @@
       "license_source": "https://github.com/jackc/pgx/blob/e2af963a22aee973e9c4c407c2037c0fb78b65b3/LICENSE",
       "cited_by": [
         "dhamaniasad-awesome-postgres"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions macOS, Linux; mentions Node.js, Go; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/jackc/pgx/blob/e2af963a22aee973e9c4c407c2037c0fb78b65b3/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "voltagent-voltagent": {
       "title": "VoltAgent/voltagent",
@@ -23990,7 +25033,12 @@
       "license_source": "https://github.com/MrNeRF/awesome-3D-gaussian-splatting/blob/86f926568c6c4e102acfef4ef3fd4003cacfa800/LICENSE",
       "cited_by": [
         "devanshutak25-3d-resources"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/MrNeRF/awesome-3D-gaussian-splatting/blob/86f926568c6c4e102acfef4ef3fd4003cacfa800/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "agmmnn-awesome-blender": {
       "title": "agmmnn/awesome-blender",
@@ -24009,7 +25057,12 @@
       "license_source": "https://github.com/agmmnn/awesome-blender/blob/2887cc6fb8489d3abc48526c32e7f6bd9cdde3c8/LICENSE",
       "cited_by": [
         "devanshutak25-3d-resources"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Node.js, Rust. Not tested by Workbench.",
+        "source": "https://github.com/agmmnn/awesome-blender/blob/2887cc6fb8489d3abc48526c32e7f6bd9cdde3c8/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "rodzill4-material-maker": {
       "title": "RodZill4/material-maker",
@@ -24030,7 +25083,12 @@
       "cited_by": [
         "calinou-awesome-gamedev",
         "ellisonleao-magictools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS; mentions Node.js; shows installation through Homebrew. Not tested by Workbench.",
+        "source": "https://github.com/RodZill4/material-maker/blob/8ab66fa760e241a125cfcacf54a204778d349f51/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ivanmurzak-unity-mcp": {
       "title": "IvanMurzak/Unity-MCP",
@@ -24051,7 +25109,12 @@
       "cited_by": [
         "ellisonleao-magictools",
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Docker; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/IvanMurzak/Unity-MCP/blob/24b9bbd810c822295f64349f0c29024b8bb4edf5/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "hugo-dz-spritefusion-pixel-snapper": {
       "title": "Hugo-Dz/spritefusion-pixel-snapper",
@@ -24071,7 +25134,12 @@
       "cited_by": [
         "ellisonleao-magictools",
         "yuan-manx-ai-game-devtools"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Rust; shows installation through cargo, Homebrew. Not tested by Workbench.",
+        "source": "https://github.com/Hugo-Dz/spritefusion-pixel-snapper/blob/02f9315d73d3219274d17767b36d9a231a6b1f4b/README.md",
+        "checked": "2026-12-19"
+      }
     },
     "ikpil-dotrecast": {
       "title": "ikpil/DotRecast",
@@ -24112,7 +25180,12 @@
       "license_source": "https://github.com/Fyyre/UPGDSED/blob/9d1ae83dca1fbffc87549c921fcf1eccb2bd21d1/LICENSE.md",
       "cited_by": [
         "onethawt-reverseengineering-reading-list"
-      ]
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows. Not tested by Workbench.",
+        "source": "https://github.com/Fyyre/UPGDSED/blob/9d1ae83dca1fbffc87549c921fcf1eccb2bd21d1/README.md",
+        "checked": "2026-12-19"
+      }
     }
   }
 }

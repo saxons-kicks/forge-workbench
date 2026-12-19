@@ -127,7 +127,7 @@ class GamePortingTests(unittest.TestCase):
     def test_private_handoff_requires_explicit_save(self):
         rom = self.binary(bytes.fromhex("80371240") + b"\x00" * 64)
         report = assess_game_port(self.root, binary=rom, track="static-recomp")
-        target = self.root / ".ai-workbench" / "GAME_PORT_PLAN.md"
+        target = self.root / ".forge-workbench" / "GAME_PORT_PLAN.md"
         self.assertFalse(target.exists())
         written = save_game_plan(self.root, report)
         self.assertEqual(written.resolve(), target.resolve())

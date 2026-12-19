@@ -43,7 +43,7 @@ class ToonEncoderTests(unittest.TestCase):
             self.assertTrue(toon['handoff.toon'].startswith('schema: aiwh-handoff/1\n'))
             self.assertLess(len(toon['handoff.toon']), len(js))
             self.assertEqual(json.loads(js)['schema'], 'aiwh-handoff/1')
-            self.assertFalse((project / '.ai-workbench').exists())
+            self.assertFalse((project / '.forge-workbench').exists())
 
 
 if __name__ == '__main__':

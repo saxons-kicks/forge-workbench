@@ -207,13 +207,13 @@ class RobustnessTests(unittest.TestCase):
                 attach(root, items, profiles=['devops'])
                 for name in ('AGENTS.md', '.gitignore'):
                     data = (root / name).read_bytes()
-                    self.assertIn(b'AIWH:BEGIN' if name == 'AGENTS.md' else b'.ai-workbench/', data)
+                    self.assertIn(b'FORGE-WORKBENCH:BEGIN' if name == 'AGENTS.md' else b'.forge-workbench/', data)
                     rest = data.replace(b'\r\n', b'\n') if eol == b'\r\n' else data
                     self.assertEqual(data.count(b'\r\n') * 2 if eol == b'\r\n' else data.count(b'\r'),
                                      data.count(b'\n') * 2 if eol == b'\r\n' else 0, name)
                     self.assertTrue(rest.endswith(b'\n'))
                 attach(root, items, profiles=['devops'])
-                self.assertEqual((root / 'AGENTS.md').read_bytes().count(b'AIWH:BEGIN'), 1)
+                self.assertEqual((root / 'AGENTS.md').read_bytes().count(b'FORGE-WORKBENCH:BEGIN'), 1)
         with tempfile.TemporaryDirectory() as temporary:
             attach(temporary, items, profiles=['devops'])
             self.assertNotIn(b'\r', (Path(temporary) / 'AGENTS.md').read_bytes())
@@ -417,7 +417,7 @@ class SkillToolTests(unittest.TestCase):
             self.assertIn('pipe-to-shell', [r['pattern'] for r in record['risk_markers']])
             self.assertEqual({r['skill'] for r in result['rejected']}, {'wb-repo-intake', 'broken'})
             self.assertEqual(preview['imported'][0]['sha256'], record['sha256'])
-            provenance = json.loads((project / '.ai-workbench' / 'imported-skills.json').read_text(encoding='utf-8'))
+            provenance = json.loads((project / '.forge-workbench' / 'imported-skills.json').read_text(encoding='utf-8'))
             self.assertIn('my-skill', provenance['skills'])
             remove_managed(project)
             self.assertFalse(installed.joinpath('SKILL.md').exists())
@@ -526,7 +526,7 @@ class PendingLimitTests(unittest.TestCase):
                 self.assertFalse((project / 'CLAUDE.md').exists())
                 self.assertIn('CLAUDE.md', result['removed'])
                 self.assertFalse((project / '.claude' / 'skills').exists())
-                self.assertTrue((project / '.ai-workbench' / 'managed-files.json').is_file())
+                self.assertTrue((project / '.forge-workbench' / 'managed-files.json').is_file())
 
     def test_init_exclude_skill(self):
         with tempfile.TemporaryDirectory() as temporary:
