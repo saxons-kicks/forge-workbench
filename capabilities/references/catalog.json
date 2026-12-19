@@ -22641,6 +22641,1505 @@
       "license": "GPL-3.0.",
       "description": "Cross-platform GUI and community-curated safety database for rootless Android package debloating over ADB.",
       "license_source": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/61fda8ba7b07aff0fb1351e705455ae3961fb868/LICENSE"
+    },
+    "ace-music-ace-music-v1-flash": {
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Local streaming text-to-song music generation model combining a 2B looped LM, DiT and audio decoder for MLX, PyTorch/vLLM and C++.",
+      "license_source": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/7b525551f3419b2e106d848f5ed413a2f0b0c84a/LICENSE"
+    },
+    "ace-music-ace-step": {
+      "title": "ACE-Music/ACE-Step",
+      "url": "https://github.com/ACE-Music/ACE-Step",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Open-source foundation model and inference code for music generation.",
+      "license_source": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/LICENSE"
+    },
+    "angelolmcorrea-claude-arruma-pc": {
+      "title": "angelolmcorrea/claude-arruma-pc",
+      "url": "https://github.com/angelolmcorrea/claude-arruma-pc",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check",
+        "experimental"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Claude-assisted PC maintenance and troubleshooting workflow repository."
+    },
+    "anjok07-ultimatevocalremovergui": {
+      "title": "Anjok07/ultimatevocalremovergui",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Desktop GUI for neural vocal and instrumental audio source separation (Ultimate Vocal Remover)."
+    },
+    "aquasecurity-trivy": {
+      "title": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "category": "review-security",
+      "kind": "tool",
+      "areas": [
+        "security",
+        "devops",
+        "cloud-infrastructure"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Comprehensive scanner for vulnerabilities, misconfigurations, secrets and SBOMs across containers, Kubernetes, repos and clouds.",
+      "license_source": "https://github.com/aquasecurity/trivy/blob/d44b6ba48c7fcb34d97fb7e79295697a1aab8678/LICENSE"
+    },
+    "ardour-ardour": {
+      "title": "Ardour/ardour",
+      "url": "https://github.com/Ardour/ardour",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Open-source digital audio workstation (DAW) for recording, editing and mixing with JACK, LV2 and VST support."
+    },
+    "atharvsinh-codez-rea-web": {
+      "title": "Atharvsinh-codez/REA-Web",
+      "url": "https://github.com/Atharvsinh-codez/REA-Web",
+      "category": "web-api",
+      "kind": "repository",
+      "areas": [
+        "reverse-engineering",
+        "frontend"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Web-focused reverse engineering workflow and tooling inspired by Reverse Engineer Anything.",
+      "license_source": "https://github.com/Atharvsinh-codez/REA-Web/blob/c34aeaa319d54a38890b4b67e3852bce2b35d211/LICENSE"
+    },
+    "depthanything-depth-anything-v2": {
+      "title": "DepthAnything/Depth-Anything-V2",
+      "url": "https://github.com/DepthAnything/Depth-Anything-V2",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Monocular depth estimation foundation model and inference toolkit (NeurIPS 2024).",
+      "license_source": "https://github.com/DepthAnything/Depth-Anything-V2/blob/a561b849ebae10a6f5ef49e26c83cbbcd36c71bf/LICENSE"
+    },
+    "ds-kimi-keytremor": {
+      "title": "ds-kimi/keytremor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "category": "red-team",
+      "kind": "repository",
+      "areas": [
+        "security",
+        "desktop"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Security research demonstrating MacBook accelerometer/gyroscope keystroke side-channel inference alongside defenses.",
+      "license_source": "https://github.com/ds-kimi/keytremor/blob/3b2b4e441e1378511ba2fba82f2fbcf9f2514f8f/LICENSE"
+    },
+    "erkamyaman-safe-anything": {
+      "title": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "category": "review-security",
+      "kind": "tool",
+      "areas": [
+        "security",
+        "ai-automation",
+        "qa-testing"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Rust security reviewer for code and AI agents with 110 rules, lockfile scanning, MCP server, Claude Code plugin and GitHub Action.",
+      "license_source": "https://github.com/erkamyaman/safe-anything/blob/f0d237eb53bda3cbe7e7185de31d4c7e1097d7f6/LICENSE"
+    },
+    "erkamyaman-unslop-anything": {
+      "title": "erkamyaman/unslop-anything",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "frontend",
+        "ux-design",
+        "mobile-app"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Agent skill for auditing and fixing generic AI-generated UI and UX across web and mobile apps.",
+      "license_source": "https://github.com/erkamyaman/unslop-anything/blob/04f98ea61f9be4430e910d834f782e9925e3a34b/LICENSE"
+    },
+    "facebookincubator-origami-oss": {
+      "title": "facebookincubator/origami-oss",
+      "url": "https://github.com/facebookincubator/origami-oss",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "ux-design",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Open-source repository for Meta Origami Studio interactive interface prototyping on macOS.",
+      "license_source": "https://github.com/facebookincubator/origami-oss/blob/f211ebba454bdd5dd35f3d55a9438d14d4bfcaee/LICENSE"
+    },
+    "facebookresearch-co-tracker": {
+      "title": "facebookresearch/co-tracker",
+      "url": "https://github.com/facebookresearch/co-tracker",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Dense point-tracking model for following arbitrary pixels across video sequences."
+    },
+    "facebookresearch-dinov3": {
+      "title": "facebookresearch/dinov3",
+      "url": "https://github.com/facebookresearch/dinov3",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "data-analytics"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Reference PyTorch implementation and self-supervised vision foundation models for DINOv3."
+    },
+    "facebookresearch-map-anything": {
+      "title": "facebookresearch/map-anything",
+      "url": "https://github.com/facebookresearch/map-anything",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Universal feed-forward metric 3D reconstruction model from images.",
+      "license_source": "https://github.com/facebookresearch/map-anything/blob/b9e220cd778b8559e8a868a553bc6890e684ae94/LICENSE"
+    },
+    "facebookresearch-sam-3d-objects": {
+      "title": "facebookresearch/sam-3d-objects",
+      "url": "https://github.com/facebookresearch/sam-3d-objects",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "3D object reconstruction and segmentation research codebase (SAM 3D Objects)."
+    },
+    "facebookresearch-sam3": {
+      "title": "facebookresearch/sam3",
+      "url": "https://github.com/facebookresearch/sam3",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Inference, finetuning code and notebooks for Meta Segment Anything Model 3 (SAM 3)."
+    },
+    "facebookresearch-vggt": {
+      "title": "facebookresearch/vggt",
+      "url": "https://github.com/facebookresearch/vggt",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Visual Geometry Grounded Transformer (CVPR 2025 Best Paper) for 3D scene reconstruction."
+    },
+    "farbodtavakkoli-otel": {
+      "title": "farbodtavakkoli/OTel",
+      "url": "https://github.com/farbodtavakkoli/OTel",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "data-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Open Telco (OTel) AI ecosystem of telecom models, datasets, benchmarks and reproducible training/inference recipes.",
+      "license_source": "https://github.com/farbodtavakkoli/OTel/blob/c403f5de83373fad73acb09835ae7f57460a26bd/LICENSE"
+    },
+    "flohoeller-affectui": {
+      "title": "flohoeller/affectui",
+      "url": "https://github.com/flohoeller/affectui",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "ux-design",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "React and shadcn/MCP component collection for rendering AI agent trees, tool calls, traces, handoffs and approvals.",
+      "license_source": "https://github.com/flohoeller/affectui/blob/1fef27176b74ae2e7791e5a1a4db83c777201dff/LICENSE"
+    },
+    "github-codeql": {
+      "title": "github/codeql",
+      "url": "https://github.com/github/codeql",
+      "category": "review-security",
+      "kind": "repository",
+      "areas": [
+        "security",
+        "qa-testing"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Semantic code analysis libraries and security queries powering GitHub CodeQL code scanning.",
+      "license_source": "https://github.com/github/codeql/blob/ccd3eda728b17545911a130c6803d9b93aaed12a/LICENSE"
+    },
+    "gmidave-ai-motion-studio": {
+      "title": "gmidave/ai-motion-studio",
+      "url": "https://github.com/gmidave/ai-motion-studio",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check",
+        "experimental"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Integrated motion graphics and 3D toolkit wiring open-source video, CAD, voice and audio tools for coding agents."
+    },
+    "google-ai-edge-mediapipe": {
+      "title": "google-ai-edge/mediapipe",
+      "url": "https://github.com/google-ai-edge/mediapipe",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "mobile-app",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Cross-platform ML pipeline framework for live and streaming audio, vision and perception tasks.",
+      "license_source": "https://github.com/google-ai-edge/mediapipe/blob/e9957c0b93ea2f98182e7d885eef74f4cd03fd91/LICENSE"
+    },
+    "google-osv-scanner": {
+      "title": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "category": "review-security",
+      "kind": "tool",
+      "areas": [
+        "security",
+        "devops"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Go vulnerability scanner backed by the Open Source Vulnerabilities (OSV.dev) database.",
+      "license_source": "https://github.com/google/osv-scanner/blob/ba1da187727297dcc4646fdc46fb7bdcfb5015f0/LICENSE"
+    },
+    "gradiated-grad": {
+      "title": "Gradiated/grad",
+      "url": "https://github.com/Gradiated/grad",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "data-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Open-source post-training stack for LoRA fine-tuning, evaluating and shipping task-specific models.",
+      "license_source": "https://github.com/Gradiated/grad/blob/6a8962e79ede0ac01ac5413c62c4349293d5dc6d/LICENSE"
+    },
+    "grapedjuice-ytm-rs": {
+      "title": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "category": "desktop-tools",
+      "kind": "tool",
+      "areas": [
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Native Rust YouTube Music desktop client for Windows, macOS and Linux with synced lyrics and themes (GPL-3.0).",
+      "license_source": "https://github.com/grapedjuice/ytm-rs/blob/49dff0a5815880b1a75886c9f8a9006b6d2dd73a/LICENSE"
+    },
+    "hydrogen-music-hydrogen": {
+      "title": "hydrogen-music/hydrogen",
+      "url": "https://github.com/hydrogen-music/hydrogen",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-2.0.",
+      "description": "Cross-platform drum machine and pattern-based sequencer for Linux, macOS and Windows (GPL-2.0).",
+      "license_source": "https://github.com/hydrogen-music/hydrogen/blob/3c7f44560c6157280afddf630fe74757c9616890/COPYING"
+    },
+    "jnmetacode-ai-shortfilm-prompts": {
+      "title": "jnMetaCode/ai-shortfilm-prompts",
+      "url": "https://github.com/jnMetaCode/ai-shortfilm-prompts",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Claude Code skill with 21 genre templates for structuring cinematic video generation prompts across Sora, Kling, Veo and Seedance.",
+      "license_source": "https://github.com/jnMetaCode/ai-shortfilm-prompts/blob/cd7f330ee6da537aa40efbfbd7c3986e41363143/LICENSE"
+    },
+    "juce-framework-juce": {
+      "title": "juce-framework/JUCE",
+      "url": "https://github.com/juce-framework/JUCE",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Cross-platform C++ framework for audio applications and VST3/AU/LV2/AAX plug-ins (verify AGPL/commercial licensing)."
+    },
+    "kashikhan1122-rgb-muse-ai-universal-video-director": {
+      "title": "kashikhan1122-rgb/muse-ai-universal-video-director",
+      "url": "https://github.com/kashikhan1122-rgb/muse-ai-universal-video-director",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Universal video production agent skill for Muse AI supporting one-prompt multi-format video workflows.",
+      "license_source": "https://github.com/kashikhan1122-rgb/muse-ai-universal-video-director/blob/5a5c6df631b4a05473477dc3edffca3bc5ede134/LICENSE"
+    },
+    "katspaugh-wavesurfer-js": {
+      "title": "katspaugh/wavesurfer.js",
+      "url": "https://github.com/katspaugh/wavesurfer.js",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "BSD-3-Clause.",
+      "description": "Interactive Web Audio waveform rendering and playback library for JavaScript and TypeScript.",
+      "license_source": "https://github.com/katspaugh/wavesurfer.js/blob/cd6b5aacb8257adaf735b8e89068f8651f888a13/LICENSE"
+    },
+    "lmms-lmms": {
+      "title": "LMMS/lmms",
+      "url": "https://github.com/LMMS/lmms",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-2.0.",
+      "description": "Cross-platform open-source digital audio workstation for beats, synths and MIDI production (GPL-2.0).",
+      "license_source": "https://github.com/LMMS/lmms/blob/fd73d5d585d4513d1f94ce37a3137e330d2e30e2/LICENSE.txt"
+    },
+    "lymvista-deskdive": {
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [
+        "authorized-only",
+        "experimental"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Lightweight Rust computer-use desktop agent with low-latency capture, local/cloud models and stdio MCP.",
+      "license_source": "https://github.com/lymvista/DeskDive/blob/7f4f1fe33e49dc732ff5497c41c45519905a0acc/LICENSE-MIT"
+    },
+    "m87-labs-moondream": {
+      "title": "m87-labs/moondream",
+      "url": "https://github.com/m87-labs/moondream",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Compact open-source vision-language model designed for fast local multimodal inference.",
+      "license_source": "https://github.com/m87-labs/moondream/blob/6eccfceaf1aaff804a67cd157193a6f744fa2bdc/LICENSE"
+    },
+    "milkytracker-milkytracker": {
+      "title": "milkytracker/MilkyTracker",
+      "url": "https://github.com/milkytracker/MilkyTracker",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Multiplatform Fasttracker II compatible chiptune and module music tracker."
+    },
+    "mindee-doctr": {
+      "title": "mindee/doctr",
+      "url": "https://github.com/mindee/doctr",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "data-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Deep-learning Document Text Recognition (docTR) library for OCR, layout analysis and table recognition.",
+      "license_source": "https://github.com/mindee/doctr/blob/676549ce555166d88e49ce90a96f8cf18e1d957f/LICENSE"
+    },
+    "mixxxdj-mixxx": {
+      "title": "mixxxdj/mixxx",
+      "url": "https://github.com/mixxxdj/mixxx",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Open-source cross-platform DJ mixing software with MIDI/HID controller support."
+    },
+    "mtg-essentia": {
+      "title": "MTG/essentia",
+      "url": "https://github.com/MTG/essentia",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "data-analytics",
+        "backend"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "C++ and Python library for audio and music analysis, DSP, MIR feature extraction and synthesis (AGPL-3.0)."
+    },
+    "mtytel-vital": {
+      "title": "mtytel/vital",
+      "url": "https://github.com/mtytel/vital",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Open-source spectral-warping wavetable synthesizer (GPL-3.0).",
+      "license_source": "https://github.com/mtytel/vital/blob/636ca0ef517a4db087a6a08a6a8a5e704e21f836/LICENSE"
+    },
+    "musescore-musescore": {
+      "title": "musescore/MuseScore",
+      "url": "https://github.com/musescore/MuseScore",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Open-source cross-platform sheet music notation and MusicXML composition software."
+    },
+    "nomadkaraoke-python-audio-separator": {
+      "title": "nomadkaraoke/python-audio-separator",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "backend",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "CLI and Python package for vocal/instrumental stem separation using pre-trained UVR models.",
+      "license_source": "https://github.com/nomadkaraoke/python-audio-separator/blob/3d0d109de0cf0905af37df89f2ad4414ad94ff9a/LICENSE"
+    },
+    "ossf-scorecard": {
+      "title": "ossf/scorecard",
+      "url": "https://github.com/ossf/scorecard",
+      "category": "review-security",
+      "kind": "tool",
+      "areas": [
+        "security",
+        "devops"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "OpenSSF Scorecard automated security health checks and metrics for open-source repositories.",
+      "license_source": "https://github.com/ossf/scorecard/blob/315fcf486ec33d15721263037cf7d5394251e386/LICENSE"
+    },
+    "qwenlm-qwen3-vl": {
+      "title": "QwenLM/Qwen3-VL",
+      "url": "https://github.com/QwenLM/Qwen3-VL",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Multimodal vision-language model family and inference tooling from Alibaba Qwen.",
+      "license_source": "https://github.com/QwenLM/Qwen3-VL/blob/96588727e44c78b25ba03ea03b8e12f7e64fd0da/LICENSE"
+    },
+    "roboflow-supervision": {
+      "title": "roboflow/supervision",
+      "url": "https://github.com/roboflow/supervision",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "data-analytics",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Reusable Python computer vision toolkit for object detection, segmentation, tracking, annotation and evaluation.",
+      "license_source": "https://github.com/roboflow/supervision/blob/293d92235042a1c2a844c25df5969bc7c2d36df7/LICENSE.md"
+    },
+    "sonic-pi-net-sonic-pi": {
+      "title": "sonic-pi-net/sonic-pi",
+      "url": "https://github.com/sonic-pi-net/sonic-pi",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Code-based live music synthesis and live-coding performance environment."
+    },
+    "surge-synthesizer-surge": {
+      "title": "surge-synthesizer/surge",
+      "url": "https://github.com/surge-synthesizer/surge",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "GPL-3.0.",
+      "description": "Open-source hybrid virtual synthesizer available as VST3, AU and standalone (GPL-3.0).",
+      "license_source": "https://github.com/surge-synthesizer/surge/blob/93d4e2b14cdb7c1cef254d29bf61af690d17d1ca/LICENSE"
+    },
+    "ultralytics-ultralytics": {
+      "title": "ultralytics/ultralytics",
+      "url": "https://github.com/ultralytics/ultralytics",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "data-analytics",
+        "backend"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "AGPL-3.0.",
+      "description": "Ultralytics YOLO computer vision framework for detection, segmentation, pose estimation and tracking (AGPL-3.0).",
+      "license_source": "https://github.com/ultralytics/ultralytics/blob/fb789f2e537f592f3b768619e4a21cb1aebdffbf/LICENSE"
+    },
+    "vanwayplus-open-solved-jepa": {
+      "title": "vanwayplus/open_solved_jepa",
+      "url": "https://github.com/vanwayplus/open_solved_jepa",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Open implementation and experiments for Joint Embedding Predictive Architecture (JEPA).",
+      "license_source": "https://github.com/vanwayplus/open_solved_jepa/blob/83d3af6bd679f65f5573591074dbd1e550533523/LICENSE"
+    },
+    "vcvrack-rack": {
+      "title": "VCVRack/Rack",
+      "url": "https://github.com/VCVRack/Rack",
+      "category": "content-media",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "description": "Open-source virtual Eurorack modular synthesizer studio."
+    },
+    "walidboulanouar-freefall": {
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Open-source voice and screen desktop agent for macOS with MCP and multi-model support.",
+      "license_source": "https://github.com/walidboulanouar/freefall/blob/67d375713405aab12cea4bc5eadab121d822af71/LICENSE"
+    },
+    "wan-video-wan2-2": {
+      "title": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "license": "Apache-2.0.",
+      "description": "Open large-scale generative video foundation models and inference code (Wan 2.2).",
+      "license_source": "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt"
+    },
+    "z3xox-tenkaichi3decomp": {
+      "title": "z3xox/Tenkaichi3Decomp",
+      "url": "https://github.com/z3xox/Tenkaichi3Decomp",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "decompilation",
+        "game-port"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "AGPL-3.0.",
+      "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3 built on the BT3-Decompiled project (AGPL-3.0).",
+      "license_source": "https://github.com/z3xox/Tenkaichi3Decomp/blob/48d66c1f66fdcaf71428a06c9fa9eb036e994e2b/LICENSE"
+    },
+    "z91772524-ai-pojia-next": {
+      "title": "z91772524-ai/pojia-next",
+      "url": "https://github.com/z91772524-ai/pojia-next",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [
+        "tos-check",
+        "authorized-only",
+        "experimental"
+      ],
+      "reviewed": "2026-12-19",
+      "license": "MIT.",
+      "description": "Utility for backing up and replacing built-in prompts across AI coding clients.",
+      "license_source": "https://github.com/z91772524-ai/pojia-next/blob/2e915bbfec4aa9400383d855da89db1b77c113da/LICENSE"
+    },
+    "significant-gravitas-autogpt": {
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "group": "Cited by e2b-dev/awesome-ai-agents, Yuan-ManX/ai-game-devtools",
+      "description": "Autonomous AI agent platform and workflow builder for research, content and operations.",
+      "cited_by": [
+        "e2b-dev-awesome-ai-agents",
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "automatic1111-stable-diffusion-webui": {
+      "title": "AUTOMATIC1111/stable-diffusion-webui",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "group": "Cited by Yuan-ManX/ai-game-devtools",
+      "license": "AGPL-3.0.",
+      "description": "Web UI for Stable Diffusion image generation, extensions and local model workflows (AGPL-3.0).",
+      "license_source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/82a973c04367123ae98bd9abdf80d9eda9b910e2/LICENSE.txt",
+      "cited_by": [
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "langgenius-dify": {
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "backend"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "group": "Cited by Yuan-ManX/ai-game-devtools",
+      "description": "Open-source platform for building agentic workflows and RAG pipelines with multi-model support.",
+      "cited_by": [
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "langflow-ai-langflow": {
+      "title": "langflow-ai/langflow",
+      "url": "https://github.com/langflow-ai/langflow",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by Yuan-ManX/ai-game-devtools",
+      "license": "MIT.",
+      "description": "Visual framework for building, testing and deploying AI-powered agents and workflows.",
+      "license_source": "https://github.com/langflow-ai/langflow/blob/28adacade959d86f06041b86154a5cdefc86b3f1/LICENSE",
+      "cited_by": [
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "deepseek-ai-deepseek-v3": {
+      "title": "deepseek-ai/DeepSeek-V3",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "group": "Cited by Yuan-ManX/ai-game-devtools",
+      "description": "DeepSeek-V3 MoE language model architecture, inference scripts and documentation.",
+      "cited_by": [
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "openhands-openhands": {
+      "title": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by e2b-dev/awesome-ai-agents, Yuan-ManX/ai-game-devtools",
+      "license": "MIT.",
+      "description": "Open-source AI software development agent platform for coding, testing and issue resolution.",
+      "license_source": "https://github.com/OpenHands/OpenHands/blob/ef8cc0d4707a153ca2a7eb3a642c6682bac441ae/LICENSE",
+      "cited_by": [
+        "e2b-dev-awesome-ai-agents",
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "ocornut-imgui": {
+      "title": "ocornut/imgui",
+      "url": "https://github.com/ocornut/imgui",
+      "category": "pc-gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "desktop",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by Calinou/awesome-gamedev, ellisonleao/magictools",
+      "license": "MIT.",
+      "description": "Dear ImGui: bloat-free immediate-mode C++ graphical user interface library for game tools and overlays.",
+      "license_source": "https://github.com/ocornut/imgui/blob/4ae4a14e113feba6235430a2399253a18da67a60/LICENSE.txt",
+      "cited_by": [
+        "calinou-awesome-gamedev",
+        "ellisonleao-magictools"
+      ]
+    },
+    "foundationagents-metagpt": {
+      "title": "FoundationAgents/MetaGPT",
+      "url": "https://github.com/FoundationAgents/MetaGPT",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by e2b-dev/awesome-ai-agents, Yuan-ManX/ai-game-devtools",
+      "license": "MIT.",
+      "description": "Multi-agent software engineering framework assigning structured roles across requirements, design and code.",
+      "license_source": "https://github.com/FoundationAgents/MetaGPT/blob/11cdf466d042aece04fc6cfd13b28e1a70341b1f/LICENSE",
+      "cited_by": [
+        "e2b-dev-awesome-ai-agents",
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "openinterpreter-openinterpreter": {
+      "title": "openinterpreter/openinterpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "category": "agent-tooling",
+      "kind": "tool",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [
+        "authorized-only",
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "group": "Cited by e2b-dev/awesome-ai-agents",
+      "license": "Apache-2.0.",
+      "description": "Local natural-language code-execution agent interface for open and hosted LLMs.",
+      "license_source": "https://github.com/openinterpreter/openinterpreter/blob/60fe0c1209337e5b38000907ee2ea8139923c303/LICENSE",
+      "cited_by": [
+        "e2b-dev-awesome-ai-agents"
+      ]
+    },
+    "crewaiinc-crewai": {
+      "title": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by e2b-dev/awesome-ai-agents, Yuan-ManX/ai-game-devtools",
+      "license": "MIT.",
+      "description": "Python framework for orchestrating role-playing autonomous AI agent crews and flows.",
+      "license_source": "https://github.com/crewAIInc/crewAI/blob/a991e3cbfbcd22595192217a051bca421835755b/LICENSE",
+      "cited_by": [
+        "e2b-dev-awesome-ai-agents",
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "openbmb-chatdev": {
+      "title": "OpenBMB/ChatDev",
+      "url": "https://github.com/OpenBMB/ChatDev",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by e2b-dev/awesome-ai-agents, Yuan-ManX/ai-game-devtools",
+      "license": "Apache-2.0.",
+      "description": "Multi-agent software development collaboration framework powered by LLMs.",
+      "license_source": "https://github.com/OpenBMB/ChatDev/blob/464a681ba7bda869db97a50c5fa707c9a0fb57a0/LICENSE",
+      "cited_by": [
+        "e2b-dev-awesome-ai-agents",
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "hasura-graphql-engine": {
+      "title": "hasura/graphql-engine",
+      "url": "https://github.com/hasura/graphql-engine",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "backend",
+        "api-integration",
+        "data-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by dhamaniasad/awesome-postgres",
+      "license": "Apache-2.0.",
+      "description": "Instant realtime GraphQL API engine over Postgres and other databases with role-based access control and event triggers.",
+      "license_source": "https://github.com/hasura/graphql-engine/blob/8d734758a6a2348d4975704b0350fb3403c37fc5/LICENSE",
+      "cited_by": [
+        "dhamaniasad-awesome-postgres"
+      ]
+    },
+    "gitleaks-gitleaks": {
+      "title": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "category": "review-security",
+      "kind": "tool",
+      "areas": [
+        "security",
+        "devops"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by analysis-tools-dev/static-analysis",
+      "license": "MIT.",
+      "description": "Fast SAST/secret scanner for detecting hardcoded credentials, API keys and tokens in Git repositories.",
+      "license_source": "https://github.com/gitleaks/gitleaks/blob/5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c/LICENSE",
+      "cited_by": [
+        "analysis-tools-dev-static-analysis"
+      ]
+    },
+    "getredash-redash": {
+      "title": "getredash/redash",
+      "url": "https://github.com/getredash/redash",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "data-analytics",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by dhamaniasad/awesome-postgres",
+      "license": "BSD-2-Clause.",
+      "description": "Open-source SQL query, visualization and BI dashboard platform connecting to Postgres and other data sources.",
+      "license_source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/LICENSE",
+      "cited_by": [
+        "dhamaniasad-awesome-postgres"
+      ]
+    },
+    "postgrest-postgrest": {
+      "title": "PostgREST/postgrest",
+      "url": "https://github.com/PostgREST/postgrest",
+      "category": "other",
+      "kind": "tool",
+      "areas": [
+        "backend",
+        "api-integration"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by dhamaniasad/awesome-postgres",
+      "license": "MIT.",
+      "description": "Standalone web server that turns any PostgreSQL database directly into a RESTful API.",
+      "license_source": "https://github.com/PostgREST/postgrest/blob/ea5de768009d0abea00517949899068378be4fdb/LICENSE",
+      "cited_by": [
+        "dhamaniasad-awesome-postgres"
+      ]
+    },
+    "eslint-eslint": {
+      "title": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "category": "review-security",
+      "kind": "tool",
+      "areas": [
+        "frontend",
+        "qa-testing"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by analysis-tools-dev/static-analysis",
+      "license": "MIT.",
+      "description": "Pluggable static analysis and linting tool for identifying and fixing problems in JavaScript code.",
+      "license_source": "https://github.com/eslint/eslint/blob/021cc85cddc0045a41cd49a02d2505f0ce57d504/LICENSE",
+      "cited_by": [
+        "analysis-tools-dev-static-analysis"
+      ]
+    },
+    "libgdx-libgdx": {
+      "title": "libgdx/libgdx",
+      "url": "https://github.com/libgdx/libgdx",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "mobile-app",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by ellisonleao/magictools",
+      "license": "Apache-2.0.",
+      "description": "Cross-platform Java/Kotlin game development framework targeting Desktop, Android, iOS and HTML5.",
+      "license_source": "https://github.com/libgdx/libgdx/blob/3879c4e3d59ce0bb483fa0d4c1e751c6748daf73/LICENSE",
+      "cited_by": [
+        "ellisonleao-magictools"
+      ]
+    },
+    "oxc-project-oxc": {
+      "title": "oxc-project/oxc",
+      "url": "https://github.com/oxc-project/oxc",
+      "category": "review-security",
+      "kind": "tool",
+      "areas": [
+        "frontend",
+        "qa-testing"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by analysis-tools-dev/static-analysis",
+      "license": "MIT.",
+      "description": "High-performance Rust toolchain for JavaScript and TypeScript parsing, linting (oxlint) and transformation.",
+      "license_source": "https://github.com/oxc-project/oxc/blob/e437148987efa1f15794b738a684502210c53e8e/LICENSE",
+      "cited_by": [
+        "analysis-tools-dev-static-analysis"
+      ]
+    },
+    "teableio-teable": {
+      "title": "teableio/teable",
+      "url": "https://github.com/teableio/teable",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "data-engineering",
+        "backend",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "group": "Cited by dhamaniasad/awesome-postgres",
+      "description": "Postgres-backed open-source no-code spreadsheet database and AI workflow platform (AGPL-3.0).",
+      "cited_by": [
+        "dhamaniasad-awesome-postgres"
+      ]
+    },
+    "swe-agent-swe-agent": {
+      "title": "SWE-agent/SWE-agent",
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "security"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-19",
+      "group": "Cited by e2b-dev/awesome-ai-agents, Yuan-ManX/ai-game-devtools",
+      "license": "MIT.",
+      "description": "LLM agent framework for automated GitHub issue fixing and security benchmark tasks.",
+      "license_source": "https://github.com/SWE-agent/SWE-agent/blob/3ea751c087f32b16e039a2233dd6eefecef325d5/LICENSE",
+      "cited_by": [
+        "e2b-dev-awesome-ai-agents",
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "kitao-pyxel": {
+      "title": "kitao/pyxel",
+      "url": "https://github.com/kitao/pyxel",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by ellisonleao/magictools",
+      "description": "Retro 2D game engine for Python with built-in sprite, tilemap and sound editors.",
+      "cited_by": [
+        "ellisonleao-magictools"
+      ]
+    },
+    "openra-openra": {
+      "title": "OpenRA/OpenRA",
+      "url": "https://github.com/OpenRA/OpenRA",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-19",
+      "group": "Cited by ellisonleao/magictools",
+      "license": "GPL-3.0.",
+      "description": "Open-source C# real-time strategy game engine recreating classic Westwood RTS titles (GPL-3.0).",
+      "license_source": "https://github.com/OpenRA/OpenRA/blob/dd91713297f7219728a4ba9c9618a85de1091c43/COPYING",
+      "cited_by": [
+        "ellisonleao-magictools"
+      ]
+    },
+    "bkaradzic-bgfx": {
+      "title": "bkaradzic/bgfx",
+      "url": "https://github.com/bkaradzic/bgfx",
+      "category": "pc-gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by Calinou/awesome-gamedev, ellisonleao/magictools",
+      "license": "BSD-2-Clause.",
+      "description": "Cross-platform, graphics-API-agnostic rendering library supporting D3D11/12, Vulkan, Metal and OpenGL.",
+      "license_source": "https://github.com/bkaradzic/bgfx/blob/480b30456b652d39d5bff0e2cdba07755f3bb910/LICENSE",
+      "cited_by": [
+        "calinou-awesome-gamedev",
+        "ellisonleao-magictools"
+      ]
+    },
+    "typescript-eslint-typescript-eslint": {
+      "title": "typescript-eslint/typescript-eslint",
+      "url": "https://github.com/typescript-eslint/typescript-eslint",
+      "category": "review-security",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "qa-testing"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by analysis-tools-dev/static-analysis",
+      "license": "MIT.",
+      "description": "Monorepo providing parser and static-analysis lint rules for ESLint on TypeScript codebases.",
+      "license_source": "https://github.com/typescript-eslint/typescript-eslint/blob/c1740348e785fc26ca745a3979551c6cdce5e960/LICENSE",
+      "cited_by": [
+        "analysis-tools-dev-static-analysis"
+      ]
+    },
+    "terkelg-awesome-creative-coding": {
+      "title": "terkelg/awesome-creative-coding",
+      "url": "https://github.com/terkelg/awesome-creative-coding",
+      "category": "content-media",
+      "kind": "list",
+      "areas": [
+        "content-creation",
+        "frontend",
+        "ux-design"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by devanshutak25/3d-resources",
+      "description": "Curated list of creative coding, generative art, shader, data visualization and interaction design resources.",
+      "cited_by": [
+        "devanshutak25-3d-resources"
+      ]
+    },
+    "jackc-pgx": {
+      "title": "jackc/pgx",
+      "url": "https://github.com/jackc/pgx",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "backend",
+        "data-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by dhamaniasad/awesome-postgres",
+      "license": "MIT.",
+      "description": "Pure-Go PostgreSQL driver and low-level database toolkit.",
+      "license_source": "https://github.com/jackc/pgx/blob/e2af963a22aee973e9c4c407c2037c0fb78b65b3/LICENSE",
+      "cited_by": [
+        "dhamaniasad-awesome-postgres"
+      ]
+    },
+    "voltagent-voltagent": {
+      "title": "VoltAgent/voltagent",
+      "url": "https://github.com/VoltAgent/voltagent",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by VoltAgent/awesome-codex-subagents",
+      "description": "Open-source TypeScript AI agent engineering framework and observability platform.",
+      "cited_by": [
+        "voltagent-awesome-codex-subagents"
+      ]
+    },
+    "mrnerf-awesome-3d-gaussian-splatting": {
+      "title": "MrNeRF/awesome-3D-gaussian-splatting",
+      "url": "https://github.com/MrNeRF/awesome-3D-gaussian-splatting",
+      "category": "content-media",
+      "kind": "list",
+      "areas": [
+        "content-creation",
+        "data-analytics"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by devanshutak25/3d-resources",
+      "license": "MIT.",
+      "description": "Curated list of papers, implementations and tools for 3D Gaussian Splatting.",
+      "license_source": "https://github.com/MrNeRF/awesome-3D-gaussian-splatting/blob/86f926568c6c4e102acfef4ef3fd4003cacfa800/LICENSE",
+      "cited_by": [
+        "devanshutak25-3d-resources"
+      ]
+    },
+    "agmmnn-awesome-blender": {
+      "title": "agmmnn/awesome-blender",
+      "url": "https://github.com/agmmnn/awesome-blender",
+      "category": "content-media",
+      "kind": "list",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by devanshutak25/3d-resources",
+      "license": "CC0-1.0.",
+      "description": "Curated list of Blender add-ons, AI/MCP integrations, tutorials and 3D assets.",
+      "license_source": "https://github.com/agmmnn/awesome-blender/blob/2887cc6fb8489d3abc48526c32e7f6bd9cdde3c8/LICENSE",
+      "cited_by": [
+        "devanshutak25-3d-resources"
+      ]
+    },
+    "rodzill4-material-maker": {
+      "title": "RodZill4/material-maker",
+      "url": "https://github.com/RodZill4/material-maker",
+      "category": "gaming",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "game-modding",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by Calinou/awesome-gamedev, ellisonleao/magictools",
+      "license": "MIT.",
+      "description": "Procedural PBR texture authoring and 3D model painting tool built on the Godot engine.",
+      "license_source": "https://github.com/RodZill4/material-maker/blob/8ab66fa760e241a125cfcacf54a204778d349f51/LICENSE.md",
+      "cited_by": [
+        "calinou-awesome-gamedev",
+        "ellisonleao-magictools"
+      ]
+    },
+    "ivanmurzak-unity-mcp": {
+      "title": "IvanMurzak/Unity-MCP",
+      "url": "https://github.com/IvanMurzak/Unity-MCP",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "ai-automation",
+        "api-integration"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by ellisonleao/magictools, Yuan-ManX/ai-game-devtools",
+      "license": "Apache-2.0.",
+      "description": "MCP server, CLI and AI skills for controlling Unity Engine development and testing loops.",
+      "license_source": "https://github.com/IvanMurzak/Unity-MCP/blob/24b9bbd810c822295f64349f0c29024b8bb4edf5/LICENSE",
+      "cited_by": [
+        "ellisonleao-magictools",
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "hugo-dz-spritefusion-pixel-snapper": {
+      "title": "Hugo-Dz/spritefusion-pixel-snapper",
+      "url": "https://github.com/Hugo-Dz/spritefusion-pixel-snapper",
+      "category": "gaming",
+      "kind": "tool",
+      "areas": [
+        "content-creation",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by ellisonleao/magictools, Yuan-ManX/ai-game-devtools",
+      "license": "MIT.",
+      "description": "Tool that snaps AI-generated pixel art onto clean pixel grids for game sprites.",
+      "license_source": "https://github.com/Hugo-Dz/spritefusion-pixel-snapper/blob/02f9315d73d3219274d17767b36d9a231a6b1f4b/LICENSE",
+      "cited_by": [
+        "ellisonleao-magictools",
+        "yuan-manx-ai-game-devtools"
+      ]
+    },
+    "ikpil-dotrecast": {
+      "title": "ikpil/DotRecast",
+      "url": "https://github.com/ikpil/DotRecast",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "game-modding"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-19",
+      "group": "Cited by Calinou/awesome-gamedev, ellisonleao/magictools",
+      "license": "Zlib.",
+      "description": "C# port of Recast & Detour navigation mesh generation and pathfinding for .NET and Unity.",
+      "license_source": "https://github.com/ikpil/DotRecast/blob/6fce4ac0d59f4d4efdf9de0a9e5beae5784bca12/LICENSE.txt",
+      "cited_by": [
+        "calinou-awesome-gamedev",
+        "ellisonleao-magictools"
+      ]
+    },
+    "fyyre-upgdsed": {
+      "title": "Fyyre/UPGDSED",
+      "url": "https://github.com/Fyyre/UPGDSED",
+      "category": "re-tools",
+      "kind": "repository",
+      "areas": [
+        "reverse-engineering",
+        "security"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-19",
+      "group": "Cited by reverseengineering-reading-list",
+      "license": "MIT.",
+      "description": "Research tool for Windows PatchGuard and Driver Signature Enforcement analysis in owned test environments.",
+      "license_source": "https://github.com/Fyyre/UPGDSED/blob/9d1ae83dca1fbffc87549c921fcf1eccb2bd21d1/LICENSE.md",
+      "cited_by": [
+        "onethawt-reverseengineering-reading-list"
+      ]
     }
   }
 }
