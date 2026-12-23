@@ -85,7 +85,7 @@
   },
   "tools": {
     "decompdecomp": {
-      "url": "https://github.com/n-delic/decompdecomp",
+      "url": "https://github.com/decompteam/decompdecomp",
       "tracks": [
         "matching-decomp"
       ],

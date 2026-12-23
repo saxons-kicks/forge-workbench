@@ -36,7 +36,7 @@ Recognized evidence includes Nintendo 64 ROM byte-order variants; PS-X EXE; Xbox
 
 | Platform / objective | Repository | Maturity / limitations |
 |---|---|---|
-| Older consoles, matching decomp | [decompdecomp](https://github.com/n-delic/decompdecomp), [decomp.me](https://github.com/decompme/decomp.me), [objdiff](https://github.com/encounter/objdiff) | Recover and verify functions, not push-button native porting |
+| Older consoles, matching decomp | [decompdecomp](https://github.com/decompteam/decompdecomp), [decomp.me](https://github.com/decompme/decomp.me), [objdiff](https://github.com/encounter/objdiff) | Recover and verify functions, not push-button native porting |
 | Nintendo 64, static recomp | [N64Recomp](https://github.com/N64Recomp/N64Recomp) | Game-specific host runtime required |
 | PlayStation 1, static recomp | [PSXRecomp](https://github.com/RetroPortingToolKit/psxrecomp) | Experimental |
 | PlayStation 2, static recomp | [PS2Recomp](https://github.com/ran-j/PS2Recomp) | Experimental, EE/VU and graphics integration required |

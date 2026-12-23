@@ -25186,6 +25186,861 @@
         "source": "https://github.com/Fyyre/UPGDSED/blob/9d1ae83dca1fbffc87549c921fcf1eccb2bd21d1/README.md",
         "checked": "2026-12-19"
       }
+    },
+    "al1brn-geonodes": {
+      "title": "al1brn/geonodes",
+      "url": "https://github.com/al1brn/geonodes",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Create Blender Geometry Nodes procedurally with Python scripts.",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/al1brn/geonodes/blob/8d5ef64f7da3b0aeb12ea4e1e2d5633b5999fc94/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "alisadiq-ai-favstash-ai-video-editing-skills": {
+      "title": "alisadiq-ai/favstash-ai-video-editing-skills",
+      "url": "https://github.com/alisadiq-ai/favstash-ai-video-editing-skills",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "AI video editing skills for Claude Code and Codex covering Reels, Shorts, and YouTube explainers.",
+      "compatibility": {
+        "claim": "The README mentions Node.js. Not tested by Workbench.",
+        "source": "https://github.com/alisadiq-ai/favstash-ai-video-editing-skills/blob/77c11751f231d795fcbd9777a4fae0f2aa8588ba/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/alisadiq-ai/favstash-ai-video-editing-skills/blob/77c11751f231d795fcbd9777a4fae0f2aa8588ba/LICENSE"
+    },
+    "arminando-gamerig": {
+      "title": "Arminando/GameRig",
+      "url": "https://github.com/Arminando/GameRig",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "game-port"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Auto-rigging Blender addon for games built on top of Rigify.",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/Arminando/GameRig/blob/f5529583aae75c304f70cc258a341fa1e51cea6b/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "GPL-2.0.",
+      "license_source": "https://github.com/Arminando/GameRig/blob/f5529583aae75c304f70cc258a341fa1e51cea6b/LICENSE.txt"
+    },
+    "huggingface-co-atomicchat-muse-glimmer-1-5-30b-uncensored-gguf": {
+      "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "category": "llm-gateways",
+      "kind": "site",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check",
+        "experimental"
+      ],
+      "reviewed": "2026-12-23",
+      "description": "GGUF quantized weights for Muse-Glimmer-1.5-30B local inference hosted on Hugging Face."
+    },
+    "cgamboa-fisher-skill-juridico-br": {
+      "title": "cgamboa-fisher/Skill-Juridico-BR",
+      "url": "https://github.com/cgamboa-fisher/Skill-Juridico-BR",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "operations"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Agent skill for analyzing, drafting, and reviewing contracts and legal documents under Brazilian corporate law."
+    },
+    "cnr-isti-vclab-pymeshlab": {
+      "title": "cnr-isti-vclab/PyMeshLab",
+      "url": "https://github.com/cnr-isti-vclab/PyMeshLab",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Open-source Python library for 3D mesh processing built on MeshLab.",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/cnr-isti-vclab/PyMeshLab/blob/9c30334547750bcbe7126278b16739349643d04b/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/cnr-isti-vclab/PyMeshLab/blob/9c30334547750bcbe7126278b16739349643d04b/LICENSE"
+    },
+    "decompteam-decompdecomp": {
+      "title": "decompteam/decompdecomp",
+      "url": "https://github.com/decompteam/decompdecomp",
+      "category": "reverse-engineering",
+      "kind": "repository",
+      "areas": [
+        "decompilation",
+        "reverse-engineering",
+        "game-port"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-23",
+      "description": "Desktop app where AI agents assist with byte-matching C/C++ decompilation of owned games.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/decompteam/decompdecomp/blob/33510fe34b22c5c8ff4d396f54945c34e403e497/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/decompteam/decompdecomp/blob/33510fe34b22c5c8ff4d396f54945c34e403e497/LICENSE"
+    },
+    "dmtrkovalenko-fframes": {
+      "title": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Fast programmatic video rendering framework.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Rust; shows installation through npm/npx, cargo, Homebrew. Not tested by Workbench.",
+        "source": "https://github.com/dmtrKovalenko/fframes/blob/71b9259bdeb19c673afcd8266881d732e29ff6d9/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/dmtrKovalenko/fframes/blob/71b9259bdeb19c673afcd8266881d732e29ff6d9/LICENSE.txt"
+    },
+    "eatthefuture-camera-shakify": {
+      "title": "EatTheFuture/camera_shakify",
+      "url": "https://github.com/EatTheFuture/camera_shakify",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Blender addon for realistic procedural camera shake."
+    },
+    "fareedkhan-dev-train-llm-from-scratch": {
+      "title": "FareedKhan-dev/train-llm-from-scratch",
+      "url": "https://github.com/FareedKhan-dev/train-llm-from-scratch",
+      "category": "llm-learning",
+      "kind": "guide",
+      "areas": [
+        "ai-automation",
+        "data-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "End-to-end guide and code for training an LLM from scratch, from dataset preparation to generation.",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python, Docker; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/FareedKhan-dev/train-llm-from-scratch/blob/19c799a2e529be70391fa00a81494b983bf05496/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/FareedKhan-dev/train-llm-from-scratch/blob/19c799a2e529be70391fa00a81494b983bf05496/LICENSE"
+    },
+    "gkpacker-course-to-skill": {
+      "title": "gkpacker/course-to-skill",
+      "url": "https://github.com/gkpacker/course-to-skill",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Turn authorized course material into auditable, installable Codex skills.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/gkpacker/course-to-skill/blob/4a1197603de89c60edbb6b4f037082d628934a66/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/gkpacker/course-to-skill/blob/4a1197603de89c60edbb6b4f037082d628934a66/LICENSE"
+    },
+    "graseeel-versailles": {
+      "title": "graseeel/Versailles",
+      "url": "https://github.com/graseeel/Versailles",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-23",
+      "description": "Open-source real-time desktop computer-use agent with voice and live screen observation.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/graseeel/Versailles/blob/b5c519000b333ba0259d691f64eaaf6d7ba2d00f/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/graseeel/Versailles/blob/b5c519000b333ba0259d691f64eaaf6d7ba2d00f/LICENSE"
+    },
+    "huhdept-winrust": {
+      "title": "HuhDept/WinRust",
+      "url": "https://github.com/HuhDept/WinRust",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-23",
+      "description": "Windows shell replacement written in Rust with taskbar, file manager, NTFS search, task manager, and disk cleaner.",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/HuhDept/WinRust/blob/6e892a1793a87015ee840a3582fd3be92a3dd3b8/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/HuhDept/WinRust/blob/6e892a1793a87015ee840a3582fd3be92a3dd3b8/LICENSE-MIT"
+    },
+    "kevinbadi-open-edits": {
+      "title": "kevinbadi/open-edits",
+      "url": "https://github.com/kevinbadi/open-edits",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Claude Code skills for AI-assisted video editing of raw talking-head footage.",
+      "compatibility": {
+        "claim": "The README mentions macOS; mentions Python; shows installation through pip, Homebrew. Not tested by Workbench.",
+        "source": "https://github.com/kevinbadi/open-edits/blob/7fbd74651ea945711792b207e8a9f0a167f78132/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/kevinbadi/open-edits/blob/7fbd74651ea945711792b207e8a9f0a167f78132/LICENSE"
+    },
+    "magnitudedev-magnitude": {
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "category": "llm-gateways",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-23",
+      "description": "Open-source LLM inference engine spreading models across GPU, RAM, and SSD on consumer hardware.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Docker. Not tested by Workbench.",
+        "source": "https://github.com/magnitudedev/magnitude/blob/a510a9785c506568f2024c04b2182266e9e0437d/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/magnitudedev/magnitude/blob/a510a9785c506568f2024c04b2182266e9e0437d/LICENSE"
+    },
+    "makemyclip-editor": {
+      "title": "MakeMyClip/editor",
+      "url": "https://github.com/MakeMyClip/editor",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Open-source AI video editor for Claude Code and MCP clients with silence and repeated-take removal.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js; shows installation through npm/npx, Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/MakeMyClip/editor/blob/c1873ff7c2737f5a90311c73d1d63085acde40b4/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/MakeMyClip/editor/blob/c1873ff7c2737f5a90311c73d1d63085acde40b4/LICENSE"
+    },
+    "mort1d-motion-graphics-skills": {
+      "title": "Mort1d/motion-graphics-skills",
+      "url": "https://github.com/Mort1d/motion-graphics-skills",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Agent skills for generating code-driven motion graphics with original synthesized soundtracks.",
+      "compatibility": {
+        "claim": "The README mentions Node.js. Not tested by Workbench.",
+        "source": "https://github.com/Mort1d/motion-graphics-skills/blob/03a44dbcdfe367105efb1de157f0e696739b1e62/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "neimaciel-trabalhista-completo": {
+      "title": "neimaciel/trabalhista-completo",
+      "url": "https://github.com/neimaciel/trabalhista-completo",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "operations"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "PT-BR agent skill pack covering Brazilian labor law workflows and hearing preparation.",
+      "license": "MIT.",
+      "license_source": "https://github.com/neimaciel/trabalhista-completo/blob/a57287ea196226396eec29ef9212536beb78f377/LICENSE"
+    },
+    "nvidia-garak": {
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "category": "red-team",
+      "kind": "repository",
+      "areas": [
+        "security",
+        "ai-automation",
+        "qa-testing"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-23",
+      "description": "NVIDIA LLM vulnerability scanner for probing prompt injection, jailbreaks, and model weaknesses.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/NVIDIA/garak/blob/c4f36935c6420af192cd3668bb9b785e8284653d/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/NVIDIA/garak/blob/c4f36935c6420af192cd3668bb9b785e8284653d/LICENSE"
+    },
+    "nvidia-noca": {
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-23",
+      "description": "NVIDIA Open Computer Agent (NOCA): computer-use agent and CLI for desktop, browser, and terminal workflows.",
+      "compatibility": {
+        "claim": "The README mentions Python, Rust, Go; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/LICENSE"
+    },
+    "pengxiaoan-blender-product-showcase-skill": {
+      "title": "pengxiaoan/blender-product-showcase-skill",
+      "url": "https://github.com/pengxiaoan/blender-product-showcase-skill",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Reusable Codex skill for editable Blender product models and showcase animations.",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/pengxiaoan/blender-product-showcase-skill/blob/d9c64c08a053b44d75b64cad3a61e4ba1a419549/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "pkrime-expy-kit": {
+      "title": "pKrime/Expy-Kit",
+      "url": "https://github.com/pKrime/Expy-Kit",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "game-port"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Blender addon for retargeting and blending character rigs."
+    },
+    "pyvista-pymeshfix": {
+      "title": "pyvista/pymeshfix",
+      "url": "https://github.com/pyvista/pymeshfix",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Python wrapper for MeshFix to repair holes and defects in 3D surface meshes.",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/pyvista/pymeshfix/blob/e8b67cb4485bab55d1c80e518b62c556c636d40e/README.rst",
+        "checked": "2026-12-23"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/pyvista/pymeshfix/blob/e8b67cb4485bab55d1c80e518b62c556c636d40e/LICENSE"
+    },
+    "remi-kailli-blender-procedural-animation-skill": {
+      "title": "remi-kailli/blender-procedural-animation-skill",
+      "url": "https://github.com/remi-kailli/blender-procedural-animation-skill",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Agent skills to direct, animate, review, and deliver short 3D films in Blender via Python.",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/0b13fe9cdc30b79fc08aee9e1c29b2e395c67ede/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "ruminoob-sound-skill": {
+      "title": "ruminoob/sound-skill",
+      "url": "https://github.com/ruminoob/sound-skill",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Claude skill for creating sound effects, UI sounds, and music in code.",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/ruminoob/sound-skill/blob/782a9c940cb7cccd80979f0bfce9a6f1f7af8f7c/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/ruminoob/sound-skill/blob/782a9c940cb7cccd80979f0bfce9a6f1f7af8f7c/LICENSE"
+    },
+    "runelay-awesome-agent-mcp": {
+      "title": "runelay/awesome-agent-mcp",
+      "url": "https://github.com/runelay/awesome-agent-mcp",
+      "category": "agent-tooling",
+      "kind": "list",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Curated list of MCP servers that work across coding agents with copy-paste configurations.",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Docker. Not tested by Workbench.",
+        "source": "https://github.com/runelay/awesome-agent-mcp/blob/194a73c34f7f83e11756d6265222dcb830fa8218/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/runelay/awesome-agent-mcp/blob/194a73c34f7f83e11756d6265222dcb830fa8218/LICENSE"
+    },
+    "samsantosb-ship-it": {
+      "title": "samsantosb/ship-it",
+      "url": "https://github.com/samsantosb/ship-it",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "devops"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Idea-to-merged-PR delivery pipeline workflow for coding agents.",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/samsantosb/ship-it/blob/546a94594fc1de8f96ac7c89f60638d9e196a725/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/samsantosb/ship-it/blob/546a94594fc1de8f96ac7c89f60638d9e196a725/LICENSE"
+    },
+    "sensdiego-codigo-aberto": {
+      "title": "sensdiego/codigo-aberto",
+      "url": "https://github.com/sensdiego/codigo-aberto",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "operations"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Open Brazilian legal agent skills in PT-BR for Claude and ChatGPT workflows.",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/sensdiego/codigo-aberto/blob/4d712eb2c16dd294557c6f61ca68cd4cbad14617/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/sensdiego/codigo-aberto/blob/4d712eb2c16dd294557c6f61ca68cd4cbad14617/LICENSE"
+    },
+    "stability-ai-stable-fast-3d": {
+      "title": "Stability-AI/stable-fast-3d",
+      "url": "https://github.com/Stability-AI/stable-fast-3d",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-23",
+      "description": "SF3D: Stable Fast 3D single-image mesh reconstruction with UV unwrapping and illumination disentanglement.",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/Stability-AI/stable-fast-3d/blob/ff21fc491b4dc5314bf6734c7c0dabd86b5f5bb2/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "thallisribeiro-garimpo-de-ofertas": {
+      "title": "thallisribeiro/garimpo-de-ofertas",
+      "url": "https://github.com/thallisribeiro/garimpo-de-ofertas",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "marketing",
+        "ai-automation"
+      ],
+      "risk": [
+        "tos-check"
+      ],
+      "reviewed": "2026-12-23",
+      "description": "Meta Ad Library analysis and scoring helper built for marketing research workflows.",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/thallisribeiro/garimpo-de-ofertas/blob/47d1243d2fa2c773c3a459b330bfad9d91621118/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/thallisribeiro/garimpo-de-ofertas/blob/47d1243d2fa2c773c3a459b330bfad9d91621118/LICENSE"
+    },
+    "vast-ai-research-triposg": {
+      "title": "VAST-AI-Research/TripoSG",
+      "url": "https://github.com/VAST-AI-Research/TripoSG",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "High-fidelity 3D shape synthesis using large-scale rectified flow models.",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/VAST-AI-Research/TripoSG/blob/fc5c40990181e2a756c4e0b1c2f4d6b5202faf8c/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/VAST-AI-Research/TripoSG/blob/fc5c40990181e2a756c4e0b1c2f4d6b5202faf8c/LICENSE"
+    },
+    "villevu-unhobblex": {
+      "title": "villevu/UnhobbleX",
+      "url": "https://github.com/villevu/UnhobbleX",
+      "category": "pc-gaming",
+      "kind": "repository",
+      "areas": [
+        "game-modding",
+        "game-port"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Multithreaded CPU PhysX replacement shim for classic PhysX PC games.",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/villevu/UnhobbleX/blob/f2f243af942ccedb8e16d4abae4d7a5fee52fd08/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/villevu/UnhobbleX/blob/f2f243af942ccedb8e16d4abae4d7a5fee52fd08/LICENSE"
+    },
+    "xconex-estilo-mongarde": {
+      "title": "xCONEx/estilo-mongarde",
+      "url": "https://github.com/xCONEx/estilo-mongarde",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "ux-design",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "description": "Claude Code design skill encoding the ZapFlow OS visual design language.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux. Not tested by Workbench.",
+        "source": "https://github.com/xCONEx/estilo-mongarde/blob/b7b7c7af303804eede8daf106fa572ec963d2a01/README.md",
+        "checked": "2026-12-23"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/xCONEx/estilo-mongarde/blob/b7b7c7af303804eede8daf106fa572ec963d2a01/LICENSE"
+    },
+    "apify-apify-mcp-server": {
+      "title": "apify/apify-mcp-server",
+      "url": "https://github.com/apify/apify-mcp-server",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "content-creation",
+        "ecommerce"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "license": "MIT.",
+      "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automa",
+      "license_source": "https://github.com/apify/apify-mcp-server/blob/bc82e1d0a41ca0c431bc3e9830d20a21846ce84e/LICENSE.md",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ],
+      "compatibility": {
+        "claim": "The README mentions Node.js, Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/apify/apify-mcp-server/blob/bc82e1d0a41ca0c431bc3e9830d20a21846ce84e/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "cloudflare-mcp-server-cloudflare": {
+      "title": "cloudflare/mcp-server-cloudflare",
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "license": "Apache-2.0.",
+      "description": "Product specific Cloudflare MCP servers",
+      "license_source": "https://github.com/cloudflare/mcp-server-cloudflare/blob/a21972e219289337731a066befb5c66886b9ce7b/LICENSE",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ]
+    },
+    "grafana-mcp-grafana": {
+      "title": "grafana/mcp-grafana",
+      "url": "https://github.com/grafana/mcp-grafana",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "license": "Apache-2.0.",
+      "description": "MCP server for Grafana",
+      "license_source": "https://github.com/grafana/mcp-grafana/blob/bcf087c4fed4e91889d76d81a54f5e70d4884b42/LICENSE",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ],
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/grafana/mcp-grafana/blob/bcf087c4fed4e91889d76d81a54f5e70d4884b42/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "crystaldba-postgres-mcp": {
+      "title": "crystaldba/postgres-mcp",
+      "url": "https://github.com/crystaldba/postgres-mcp",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "license": "MIT.",
+      "description": "Postgres MCP Pro provides configurable read/write access and performance analysis for you and your AI agents.",
+      "license_source": "https://github.com/crystaldba/postgres-mcp/blob/03c9b31684c178dff0a4139811626411083cebf6/LICENSE",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through pip, Docker. Not tested by Workbench.",
+        "source": "https://github.com/crystaldba/postgres-mcp/blob/03c9b31684c178dff0a4139811626411083cebf6/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "tavily-ai-tavily-mcp": {
+      "title": "tavily-ai/tavily-mcp",
+      "url": "https://github.com/tavily-ai/tavily-mcp",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "description": "Production ready MCP server with real-time search, extract, map & crawl.",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js; shows installation through Homebrew. Not tested by Workbench.",
+        "source": "https://github.com/tavily-ai/tavily-mcp/blob/96c25be5ff34aaaa80eab1fdb3e16128b818389c/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "containers-kubernetes-mcp-server": {
+      "title": "containers/kubernetes-mcp-server",
+      "url": "https://github.com/containers/kubernetes-mcp-server",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "devops"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "license": "Apache-2.0.",
+      "description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+      "license_source": "https://github.com/containers/kubernetes-mcp-server/blob/04c50dcf5ee10026f8153841f9dcde1776fff20a/LICENSE",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/containers/kubernetes-mcp-server/blob/04c50dcf5ee10026f8153841f9dcde1776fff20a/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "hashicorp-terraform-mcp-server": {
+      "title": "hashicorp/terraform-mcp-server",
+      "url": "https://github.com/hashicorp/terraform-mcp-server",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "api-integration",
+        "cloud-infrastructure"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "license": "MPL-2.0.",
+      "description": "The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development.",
+      "license_source": "https://github.com/hashicorp/terraform-mcp-server/blob/5eceab4197f1baa9c3fecfbeb28c843d298c9c8d/LICENSE",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Docker; shows installation through Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/hashicorp/terraform-mcp-server/blob/5eceab4197f1baa9c3fecfbeb28c843d298c9c8d/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "cloudflare-mcp": {
+      "title": "cloudflare/mcp",
+      "url": "https://github.com/cloudflare/mcp",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "license": "Apache-2.0.",
+      "description": "MCP server for the Cloudflare API",
+      "license_source": "https://github.com/cloudflare/mcp/blob/d254d8becc90fc22dae3205765f84ea766939c1b/LICENSE",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ]
+    },
+    "mongodb-js-mongodb-mcp-server": {
+      "title": "mongodb-js/mongodb-mcp-server",
+      "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "license": "Apache-2.0.",
+      "description": "A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters.",
+      "license_source": "https://github.com/mongodb-js/mongodb-mcp-server/blob/f777a852348f1bc3a5a0c5fdedbf21853ced74ea/LICENSE",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ],
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Docker; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/mongodb-js/mongodb-mcp-server/blob/f777a852348f1bc3a5a0c5fdedbf21853ced74ea/README.md",
+        "checked": "2026-12-23"
+      }
+    },
+    "clickhouse-mcp-clickhouse": {
+      "title": "ClickHouse/mcp-clickhouse",
+      "url": "https://github.com/ClickHouse/mcp-clickhouse",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-23",
+      "group": "Cited by runelay/awesome-agent-mcp",
+      "license": "Apache-2.0.",
+      "description": "Connect ClickHouse to your AI assistants.",
+      "license_source": "https://github.com/ClickHouse/mcp-clickhouse/blob/df7da491cf31f276824e3920f886c3352278ce69/LICENSE",
+      "cited_by": [
+        "runelay-awesome-agent-mcp"
+      ],
+      "compatibility": {
+        "claim": "The README mentions macOS, Linux; mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/ClickHouse/mcp-clickhouse/blob/df7da491cf31f276824e3920f886c3352278ce69/README.md",
+        "checked": "2026-12-23"
+      }
     }
   }
 }
