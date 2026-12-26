@@ -26041,6 +26041,904 @@
         "source": "https://github.com/ClickHouse/mcp-clickhouse/blob/df7da491cf31f276824e3920f886c3352278ce69/README.md",
         "checked": "2026-12-23"
       }
+    },
+    "21ar-open-ui": {
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "ux-design"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+    },
+    "algorithmicsuperintelligence-openevolve": {
+      "title": "algorithmicsuperintelligence/openevolve",
+      "url": "https://github.com/algorithmicsuperintelligence/openevolve",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source implementation of AlphaEvolve: an evolutionary coding agent using LLMs to discover and optimize algorithms.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Rust, Docker; shows installation through pip, Docker. Not tested by Workbench.",
+        "source": "https://github.com/algorithmicsuperintelligence/openevolve/blob/79998ef3497a1c24c8bfea2007cb8cb286992477/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/algorithmicsuperintelligence/openevolve/blob/79998ef3497a1c24c8bfea2007cb8cb286992477/LICENSE"
+    },
+    "aliburkayge-faceless-youtube-skill": {
+      "title": "aliburkayge/faceless-youtube-skill",
+      "url": "https://github.com/aliburkayge/faceless-youtube-skill",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Claude Code skill workflow for faceless long-form YouTube channel research, scripting, voice, and code-driven editing.",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/aliburkayge/faceless-youtube-skill/blob/454207ed2082095c727363693b91d5d6a482f14c/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/aliburkayge/faceless-youtube-skill/blob/454207ed2082095c727363693b91d5d6a482f14c/LICENSE"
+    },
+    "anomalyco-blood": {
+      "title": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "backend",
+        "desktop"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Fast compiled programming language and toolchain.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Rust. Not tested by Workbench.",
+        "source": "https://github.com/anomalyco/blood/blob/d2566148eff50134f53f869c77c237e2581aad37/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/anomalyco/blood/blob/d2566148eff50134f53f869c77c237e2581aad37/LICENSE"
+    },
+    "armanlife-arman-vpn-client": {
+      "title": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop",
+        "mobile-app",
+        "security"
+      ],
+      "risk": [
+        "tos-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Unofficial cross-platform Firefox VPN client for Android, Windows, macOS, and Linux.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Docker; shows installation through Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/armanlife/arman-vpn-client/blob/dd90ff99e4e2aa3006154ef12a37e58cc0629689/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/armanlife/arman-vpn-client/blob/dd90ff99e4e2aa3006154ef12a37e58cc0629689/LICENSE"
+    },
+    "azakhary-humanoit": {
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "game-port"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source 3D character editor for body/face sculpting, strand-based hair grooming, garment design, and animation.",
+      "compatibility": {
+        "claim": "The README mentions Node.js. Not tested by Workbench.",
+        "source": "https://github.com/azakhary/humanoit/blob/31ebd492d41543327421d4ff33850549b15a675b/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/azakhary/humanoit/blob/31ebd492d41543327421d4ff33850549b15a675b/LICENSE"
+    },
+    "ccch1mneyyy-dsh-go": {
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "mobile-app"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Mobile runner and desktop remote controller for coding agents including Claude Code, Codex, and Antigravity.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/ccch1mneyyy/dsh-Go/blob/9a2c6fe1f1323c2e1cf013cd44e453a0ef8190f2/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/ccch1mneyyy/dsh-Go/blob/9a2c6fe1f1323c2e1cf013cd44e453a0ef8190f2/LICENSE"
+    },
+    "ccpt5-comfyui-h3altangle": {
+      "title": "CCpt5/ComfyUI-H3AltAngle",
+      "url": "https://github.com/CCpt5/ComfyUI-H3AltAngle",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Standalone ComfyUI nodes for generating alternate camera angles on a video clip with MiniMax H3.",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js. Not tested by Workbench.",
+        "source": "https://github.com/CCpt5/ComfyUI-H3AltAngle/blob/874e80303cafa5234d27cdb761946c459768c115/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/CCpt5/ComfyUI-H3AltAngle/blob/874e80303cafa5234d27cdb761946c459768c115/LICENSE"
+    },
+    "chir24-unreal-mcp": {
+      "title": "ChiR24/Unreal_mcp",
+      "url": "https://github.com/ChiR24/Unreal_mcp",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "EngineWire MCP server and Unreal Editor plugin enabling AI assistants to build levels and Blueprints in Unreal Engine 5.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/ChiR24/Unreal_mcp/blob/667ee0134974c3e8cc387f8d79461500e588183d/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/ChiR24/Unreal_mcp/blob/667ee0134974c3e8cc387f8d79461500e588183d/LICENSE"
+    },
+    "cloveric-tarobird": {
+      "title": "cloveric/tarobird",
+      "url": "https://github.com/cloveric/tarobird",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Self-hosted chat-style agentic development environment (ADE) for running Claude Code, Codex, and other coding agents.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/cloveric/tarobird/blob/7d922a8595117b2ac26b158f2551b55c25f8b3dc/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/cloveric/tarobird/blob/7d922a8595117b2ac26b158f2551b55c25f8b3dc/LICENSE"
+    },
+    "dodo-reach-hermes-link-curator": {
+      "title": "dodo-reach/hermes-link-curator",
+      "url": "https://github.com/dodo-reach/hermes-link-curator",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Hermes profile pack and FastAPI web dashboard for archiving and browsing curated links.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/dodo-reach/hermes-link-curator/blob/5bd4d5a7584ae9b34e096fed3ee77c367ecbf225/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/dodo-reach/hermes-link-curator/blob/5bd4d5a7584ae9b34e096fed3ee77c367ecbf225/LICENSE"
+    },
+    "donchitos-claude-code-game-studios": {
+      "title": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Multi-agent role and workflow skill suite for organizing game development tasks in Claude Code.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE"
+    },
+    "ekkolearnai-ekko-studio": {
+      "title": "EKKOLearnAI/ekko-studio",
+      "url": "https://github.com/EKKOLearnAI/ekko-studio",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Local-first desktop AI workspace for multi-agent chat, coding, and visual workflows.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Docker; shows installation through pip, npm/npx, Docker. Not tested by Workbench.",
+        "source": "https://github.com/EKKOLearnAI/ekko-studio/blob/9df098ae25793136c3dcf68b0a4cc61427697ade/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/EKKOLearnAI/ekko-studio/blob/9df098ae25793136c3dcf68b0a4cc61427697ade/LICENSE"
+    },
+    "evermind-ai-everos": {
+      "title": "EverMind-AI/EverOS",
+      "url": "https://github.com/EverMind-AI/EverOS",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Shared local-first Markdown memory layer across coding agents including Claude Code, Codex, OpenClaw, and Hermes.",
+      "compatibility": {
+        "claim": "The README mentions Python, Docker; shows installation through pip, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/EverMind-AI/EverOS/blob/d832577f1551c9a64126223079953f68e52652ed/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/EverMind-AI/EverOS/blob/d832577f1551c9a64126223079953f68e52652ed/LICENSE"
+    },
+    "forcewake-hermes-conductor": {
+      "title": "forcewake/hermes-conductor",
+      "url": "https://github.com/forcewake/hermes-conductor",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Multi-harness coding-CLI orchestration patterns built around Hermes with independent verification.",
+      "license": "MIT.",
+      "license_source": "https://github.com/forcewake/hermes-conductor/blob/ab0d8eab0301b3f18e6977416d080d5fa574f169/LICENSE"
+    },
+    "fursonek-smooth": {
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Windows 11 bar, home panel, Start menu, and window switcher written in Rust.",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/fursonek/smooth/blob/54532c464760170e32c128003fa35e560bff170e/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/fursonek/smooth/blob/54532c464760170e32c128003fa35e560bff170e/LICENSE"
+    },
+    "genex-games-genex-desktop": {
+      "title": "genex-games/genex-desktop",
+      "url": "https://github.com/genex-games/genex-desktop",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "game-port",
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source desktop app for AI-assisted game development targeting Unreal Engine, Unity, Godot, Roblox, and Three.js.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/genex-games/genex-desktop/blob/7eb13fa0e97437fa29bc5da11066528672695c50/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/genex-games/genex-desktop/blob/7eb13fa0e97437fa29bc5da11066528672695c50/LICENSE"
+    },
+    "gepa-ai-gepa": {
+      "title": "gepa-ai/gepa",
+      "url": "https://github.com/gepa-ai/gepa",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Reflective evolutionary optimization framework for prompts, skills, and code.",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/LICENSE"
+    },
+    "google-gemini-demolab": {
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Official skills, prompts, and scripts for building and reproducing Gemini model demos.",
+      "compatibility": {
+        "claim": "The README mentions Node.js. Not tested by Workbench.",
+        "source": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/LICENSE"
+    },
+    "hao-ai-lab-fastvideo": {
+      "title": "hao-ai-lab/FastVideo",
+      "url": "https://github.com/hao-ai-lab/FastVideo",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Unified inference and post-training framework for accelerated diffusion video generation.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/hao-ai-lab/FastVideo/blob/59bc24d5e2b18149eb507d0e030b5468937a7a3f/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/hao-ai-lab/FastVideo/blob/59bc24d5e2b18149eb507d0e030b5468937a7a3f/LICENSE"
+    },
+    "hkuds-game-anything": {
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "category": "gaming",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "game-port"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Agentic game-based learning and interactive browser game synthesis framework.",
+      "compatibility": {
+        "claim": "The README mentions Windows; mentions Python, Node.js; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/HKUDS/Game-Anything/blob/fa16c024ec3bcb3fb3315b3957f7c8ffe0228d47/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/HKUDS/Game-Anything/blob/fa16c024ec3bcb3fb3315b3957f7c8ffe0228d47/LICENSE"
+    },
+    "hkuds-vimax": {
+      "title": "HKUDS/ViMax",
+      "url": "https://github.com/HKUDS/ViMax",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Agentic end-to-end video generation pipeline combining director, screenwriter, producer, and generator stages.",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Python, Node.js; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/HKUDS/ViMax/blob/6deb711a5b66f7d7de9e56124f5e9f0e783ef273/readme.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/HKUDS/ViMax/blob/6deb711a5b66f7d7de9e56124f5e9f0e783ef273/LICENSE"
+    },
+    "huangchihhungleo-claude-real-video": {
+      "title": "HUANGCHIHHUNGLeo/claude-real-video",
+      "url": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Local CLI and agent skill extracting scene-aware deduplicated frames and transcripts from local or remote videos.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through pip, Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video/blob/531ec42393901bf3ab14dfee31e3b55c2215ec65/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video/blob/531ec42393901bf3ab14dfee31e3b55c2215ec65/LICENSE"
+    },
+    "igormundstein-winmemorycleaner": {
+      "title": "IgorMundstein/WinMemoryCleaner",
+      "url": "https://github.com/IgorMundstein/WinMemoryCleaner",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source portable Windows GUI, CLI, and service wrapper around native Windows memory management APIs.",
+      "compatibility": {
+        "claim": "The README mentions Windows; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/IgorMundstein/WinMemoryCleaner/blob/7e63176491cd673f56ae6ba91bbd0c131918c3b3/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/IgorMundstein/WinMemoryCleaner/blob/7e63176491cd673f56ae6ba91bbd0c131918c3b3/LICENSE"
+    },
+    "jaisurya-dev-art-rigby2d": {
+      "title": "jaisurya-dev-art/rigby2d",
+      "url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "game-port"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source 2D skeletal animation editor for games and film with layered PSD auto-rigging, meshes, IK, and audio lip-sync.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Rust; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/jaisurya-dev-art/rigby2d/blob/bca60e9c754743e4ac52bd09d45edf43af92cab9/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/jaisurya-dev-art/rigby2d/blob/bca60e9c754743e4ac52bd09d45edf43af92cab9/LICENSE-MIT"
+    },
+    "jonathanmuller-nomodem": {
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "reverse-engineering",
+        "security"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Software-defined LTE baseband and SoftSIM experiment running over an ESP32-S3 Wi-Fi radio.",
+      "compatibility": {
+        "claim": "The README mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/jonathanmuller/NoModem/blob/9d2c0de44b8a285ef93622aacff0a7deec94aa25/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/jonathanmuller/NoModem/blob/9d2c0de44b8a285ef93622aacff0a7deec94aa25/LICENSE"
+    },
+    "jub0t-concat": {
+      "title": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source non-linear video editor with built-in MCP server integration.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Rust; shows installation through Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/jub0t/Concat/blob/5e99d5e2d2e70d351e3e7a7bcdf7e0516f0974a6/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/jub0t/Concat/blob/5e99d5e2d2e70d351e3e7a7bcdf7e0516f0974a6/LICENSE"
+    },
+    "lewisorton-tailremote": {
+      "title": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop",
+        "devops"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Lightweight low-latency cross-platform remote desktop host running over Tailscale.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/LewisOrton/tailremote/blob/1ee59df171ee3bb47fc11d02872c69a93b304280/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/LewisOrton/tailremote/blob/1ee59df171ee3bb47fc11d02872c69a93b304280/LICENSE"
+    },
+    "microsoft-agent-lightning": {
+      "title": "microsoft/agent-lightning",
+      "url": "https://github.com/microsoft/agent-lightning",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "devops"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Microsoft training and reinforcement-learning framework for optimizing AI agents.",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/microsoft/agent-lightning/blob/3c7741de4d2e5cc67878c28ac2b1f9729bd2b739/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/microsoft/agent-lightning/blob/3c7741de4d2e5cc67878c28ac2b1f9729bd2b739/LICENSE"
+    },
+    "microsoft-graphrag": {
+      "title": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "data-engineering"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Microsoft modular graph-based Retrieval-Augmented Generation (GraphRAG) system.",
+      "license": "MIT.",
+      "license_source": "https://github.com/microsoft/graphrag/blob/9f837908c0cac04e3673f52db5f64800ac1cadb9/LICENSE"
+    },
+    "microsoft-powertoys": {
+      "title": "microsoft/PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Microsoft PowerToys collection of open-source Windows productivity and customization utilities.",
+      "compatibility": {
+        "claim": "The README mentions Windows; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/microsoft/PowerToys/blob/22ea44f880ac3d029b34fdf1a5d8bc9ece492ed4/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/microsoft/PowerToys/blob/22ea44f880ac3d029b34fdf1a5d8bc9ece492ed4/LICENSE"
+    },
+    "mizunoreisuke-ai-video-workflow": {
+      "title": "mizunoreisuke/AI-Video-Workflow",
+      "url": "https://github.com/mizunoreisuke/AI-Video-Workflow",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Portable prompt-driven video production workflow generating structured project packages for AI assistants.",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/mizunoreisuke/AI-Video-Workflow/blob/f2577e9ae9d16b1680a07c7ab849944a7abc7001/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "nocodehack-film-director": {
+      "title": "nocodehack/film-director",
+      "url": "https://github.com/nocodehack/film-director",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Claude Code skill for directing code-drawn 3D animated films without Blender or generative video.",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/nocodehack/film-director/blob/9b34b94623cc23a21ee512201614dce2c8ffb08e/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/nocodehack/film-director/blob/9b34b94623cc23a21ee512201614dce2c8ffb08e/LICENSE"
+    },
+    "sai2fast-zword": {
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "category": "re-tools",
+      "kind": "repository",
+      "areas": [
+        "reverse-engineering",
+        "decompilation",
+        "ai-automation"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Reverse-engineering and binary decompilation engine built for evidence-backed AI agent analysis.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Rust; shows installation through cargo, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/sai2fast/zword/blob/913f9cd1616eaf5c0772249135f147866ea02f65/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/sai2fast/zword/blob/913f9cd1616eaf5c0772249135f147866ea02f65/LICENSE"
+    },
+    "sharex-sharex": {
+      "title": "ShareX/ShareX",
+      "url": "https://github.com/ShareX/ShareX",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Free open-source screen capture, screen recording, annotation, and productivity suite for Windows.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/ShareX/ShareX/blob/e3a522710a10574b0ca8756d7400a88b720b9cec/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/ShareX/ShareX/blob/e3a522710a10574b0ca8756d7400a88b720b9cec/LICENSE.txt"
+    },
+    "tencent-hunyuan-hy-motion-1-0": {
+      "title": "Tencent-Hunyuan/HY-Motion-1.0",
+      "url": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "game-port",
+        "ai-automation"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Tencent Hunyuan 3D human motion and character animation generation model.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0/blob/c71ea6c694d8f221c742ff435d9447fa88f91707/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "the-shop-mitnc": {
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "operations"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0) text and reference terms.",
+      "compatibility": {
+        "claim": "The README mentions Rust, Docker. Not tested by Workbench.",
+        "source": "https://github.com/the-shop/mitnc/blob/8dea197056e82416279401cd7223d6ff8ad0f198/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "thysrael-horizon": {
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "data-analytics"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Self-hosted AI-powered news aggregator generating daily briefings with MCP support.",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js, Docker; shows installation through pip, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/Thysrael/Horizon/blob/0f93905bba27881965b0672abb78ea6ebc736c2f/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/Thysrael/Horizon/blob/0f93905bba27881965b0672abb78ea6ebc736c2f/LICENSE"
+    },
+    "uphiago-recon-skills": {
+      "title": "uphiago/recon-skills",
+      "url": "https://github.com/uphiago/recon-skills",
+      "category": "red-team",
+      "kind": "repository",
+      "areas": [
+        "security",
+        "ai-automation"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Authorized reconnaissance and pentest skill pack covering web, cloud, and MCP security assessments.",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Python. Not tested by Workbench.",
+        "source": "https://github.com/uphiago/recon-skills/blob/fd7e2e8105e8c83c5a3820bfd67082a754a69ac0/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/uphiago/recon-skills/blob/fd7e2e8105e8c83c5a3820bfd67082a754a69ac0/LICENSE"
+    },
+    "vast-ai-research-unirig": {
+      "title": "VAST-AI-Research/UniRig",
+      "url": "https://github.com/VAST-AI-Research/UniRig",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "game-port",
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "SIGGRAPH 2025 autoregressive skeleton rigging model for diverse 3D meshes.",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js; shows installation through pip, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/VAST-AI-Research/UniRig/blob/6793c6640ff01c8fb389f3993434124bb43d2933/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/VAST-AI-Research/UniRig/blob/6793c6640ff01c8fb389f3993434124bb43d2933/LICENSE"
+    },
+    "walkinglabs-learn-harness-engineering": {
+      "title": "walkinglabs/learn-harness-engineering",
+      "url": "https://github.com/walkinglabs/learn-harness-engineering",
+      "category": "llm-learning",
+      "kind": "guide",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Beginner-to-practical tutorial on coding-agent harness engineering.",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/walkinglabs/learn-harness-engineering/blob/fe2c4ebd2010aa877b504e141437729296c934e8/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/walkinglabs/learn-harness-engineering/blob/fe2c4ebd2010aa877b504e141437729296c934e8/LICENSE"
+    },
+    "wrong-nebula-sculta": {
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Lightweight pure-Rust B-rep 3D CAD/modeling engine designed for AI agents as an alternative to headless Blender.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Rust, Docker; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/wrong-nebula/sculta/blob/6b63c235f32a2a57ebeb0b914f04cd6b4e669208/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/wrong-nebula/sculta/blob/6b63c235f32a2a57ebeb0b914f04cd6b4e669208/LICENSE"
+    },
+    "yetone-magpie": {
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "category": "llm-gateways",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [
+        "tos-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Local gateway pooling multiple AI coding subscriptions across coding-agent clients.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/yetone/magpie/blob/e4ff86763edd015fe2bc4a955dbdfc903d882907/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/yetone/magpie/blob/e4ff86763edd015fe2bc4a955dbdfc903d882907/LICENSE"
+    },
+    "zhaoxuya520-reverse-skill": {
+      "title": "zhaoxuya520/reverse-skill",
+      "url": "https://github.com/zhaoxuya520/reverse-skill",
+      "category": "re-tools",
+      "kind": "repository",
+      "areas": [
+        "reverse-engineering",
+        "security",
+        "ai-automation"
+      ],
+      "risk": [
+        "authorized-only"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Skill router pack for reverse engineering, authorized penetration testing, and security research.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Node.js, Docker; shows installation through Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/zhaoxuya520/reverse-skill/blob/b972ad0e90f26d8f044828f004da22a4a585da12/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/zhaoxuya520/reverse-skill/blob/b972ad0e90f26d8f044828f004da22a4a585da12/LICENSE"
+    },
+    "zou-group-textgrad": {
+      "title": "zou-group/textgrad",
+      "url": "https://github.com/zou-group/textgrad",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Automatic differentiation via text using LLMs to backpropagate textual gradients for prompt and system optimization.",
+      "compatibility": {
+        "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/zou-group/textgrad/blob/75e912e210864b61999781778cdf756d4468120f/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/zou-group/textgrad/blob/75e912e210864b61999781778cdf756d4468120f/LICENSE"
     }
   }
 }
