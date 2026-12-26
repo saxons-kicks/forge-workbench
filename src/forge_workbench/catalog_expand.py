@@ -10,6 +10,7 @@ import json
 import re
 import subprocess
 from datetime import datetime, timezone
+from urllib.parse import quote, unquote
 
 from .core import repo_key
 from .handoff_checks import parse_day
@@ -97,13 +98,17 @@ def internal_markdown_links(readme_text, *, limit=_MAX_SUBDOCS):
     """Relative ``.md`` paths linked from a repository README (1-level, bounded, traversal-safe)."""
     seen, paths = set(), []
     for raw in _INTERNAL_MD_LINK.findall(readme_text or ''):
-        normalized = raw.replace('\\', '/')
-        if not normalized or normalized.startswith('/') or '..' in normalized.split('/'):
+        if '?' in raw or ':' in raw:
             continue
-        cleaned = normalized
+        decoded = unquote(raw).replace('\\', '/')
+        if (not decoded or decoded.startswith('/') or '?' in decoded or ':' in decoded
+                or any(ord(ch) < 32 for ch in decoded)
+                or '..' in decoded.split('/')):
+            continue
+        cleaned = decoded
         while cleaned.startswith('./'):
             cleaned = cleaned[2:]
-        if not cleaned or cleaned.startswith('/'):
+        if not cleaned or cleaned.startswith('/') or '..' in cleaned.split('/'):
             continue
         low = cleaned.lower()
         if low in seen or low == 'readme.md' or low.endswith('contributing.md') or low.endswith('code_of_conduct.md'):
@@ -125,7 +130,8 @@ def _gh_readme(slug):
 
 
 def _gh_file_raw(slug, rel_path):
-    proc = subprocess.run(['gh', 'api', f'repos/{slug}/contents/{rel_path}',
+    encoded = '/'.join(quote(part, safe='') for part in str(rel_path).split('/') if part)
+    proc = subprocess.run(['gh', 'api', f'repos/{slug}/contents/{encoded}',
                            '-H', 'Accept: application/vnd.github.raw'],
                           capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=30,
                           stdin=subprocess.DEVNULL, check=False)

@@ -124,10 +124,15 @@ def _extract_csv(path, max_bytes):
 
 
 def _extract_docx(path, max_bytes):
+    limit = max_bytes * 4
     with zipfile.ZipFile(path) as z:
-        if z.getinfo('word/document.xml').file_size > max_bytes * 4:
+        if z.getinfo('word/document.xml').file_size > limit:
             raise ValueError('document.xml too large')
-        root = ElementTree.fromstring(z.read('word/document.xml'))
+        with z.open('word/document.xml') as stream:
+            raw = stream.read(limit + 1)
+        if len(raw) > limit:
+            raise ValueError('document.xml too large')
+        root = ElementTree.fromstring(raw)
     return '\n'.join(
         ''.join(t.text or '' for t in p.iter(f'{_W_NS}t')) for p in root.iter(f'{_W_NS}p'))
 
@@ -182,6 +187,9 @@ def _extract(path, ext, max_bytes):
 
 # ------------------------------------------------------------------ walking
 def _iter_files(root):
+    from .manifest import _is_link_like
+    if _is_link_like(root):
+        return
     if root.is_file():
         yield root
         return
@@ -193,7 +201,9 @@ def _iter_files(root):
         except OSError:
             continue
         for e in entries:
-            if e.is_dir() and not e.is_symlink():
+            if _is_link_like(e):
+                continue
+            if e.is_dir():
                 if e.name.startswith('.') or e.name in SKIP_DIRS:
                     continue
                 stack.append(e)

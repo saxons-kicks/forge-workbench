@@ -41,6 +41,21 @@ The Python floor remains 3.10. CI runs on Windows and Ubuntu across Python 3.10,
 
 ## Data flow
 
+```mermaid
+flowchart LR
+    Repo["Repository + User Goal"] --> Profile["Profile & Area Resolution"]
+    Profile --> Init["init (SHA-256 Transactional Manifest)"]
+    Init --> Portable["AGENTS.md · CLAUDE.md · FORGE-WORKBENCH.md · skills/"]
+    Portable --> Session["Local Coding Session"]
+    Session --> Scan["Non-Executing Continuity Scan (resume / verify / gate)"]
+    Scan --> Private[".forge-workbench/ state.json + CONTEXT.md"]
+    Private --> Next["Next Agent / Session"]
+
+    Stars["GitHub Stars + Browser Bookmarks"] --> Hub["~/.forge-workbench/ catalog.json + catalog.db"]
+    Hub --> Recommend["recommend --goal / search / report --html"]
+    Recommend --> Session
+```
+
 `Repository / project intent -> profile selection -> capability manifests -> native skills + instruction pointer -> local working session -> evidence scan -> .forge-workbench/CONTEXT.md -> next agent/session`
 
 Optional: `browser bookmarks / GitHub stars -> private catalog -> ranked reference list -> local project attachment`.

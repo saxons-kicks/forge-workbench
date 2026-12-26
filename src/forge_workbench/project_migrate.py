@@ -243,6 +243,23 @@ def migrate_project(project, *, dry_run=False):
                 ) from exc
             time.sleep(delay)
 
+    # Snapshot original root/manifest bytes before mutating so a mid-migration error rolls back cleanly.
+    backups = []
+    created_paths = []
+    if guide_write is not None:
+        old_g, new_g, _ = guide_write
+        backups.append((old_g, old_g.read_bytes()))
+        created_paths.append(new_g)
+    for path, _ in instruction_writes:
+        backups.append((path, path.read_bytes()))
+    if gitignore_write is not None:
+        path, _ = gitignore_write
+        backups.append((path, path.read_bytes()))
+    if manifest_present:
+        backups.append((new_dir / 'managed-files.json', (new_dir / 'managed-files.json').read_bytes()))
+    if previous_dirs:
+        backups.append((new_dir / 'managed-dirs.json', (new_dir / 'managed-dirs.json').read_bytes()))
+
     new_lock = ProjectLock(root, state_dirname=STATE_DIR)
     new_lock.acquire()
     try:
@@ -264,7 +281,24 @@ def migrate_project(project, *, dry_run=False):
             payload = {'schema_version': 1, 'directories': sorted(next_dirs)}
             _write_atomic(new_dir / 'managed-dirs.json',
                           (json.dumps(payload, indent=2, ensure_ascii=False) + '\n').encode('utf-8'))
-    finally:
+    except BaseException:
+        for path, original in reversed(backups):
+            try:
+                _write_atomic(path, original)
+            except OSError:
+                pass
+        for path in reversed(created_paths):
+            try:
+                path.unlink(missing_ok=True)
+            except OSError:
+                pass
+        new_lock.release()
+        try:
+            os.rename(new_dir, legacy_dir)
+        except OSError:
+            pass
+        raise
+    else:
         new_lock.release()
 
     return {'project': str(root), 'status': 'migrated', 'from': LEGACY_STATE_DIR,

@@ -102,8 +102,10 @@ def _array(key, items, indent, lines):
             _array('', item, indent + 2, sub)
             lines.append(f'{pad}  - ' + sub[0].lstrip())
             lines.extend(sub[1:])
+        elif isinstance(item, dict):
+            lines.append(f'{pad}  - {{}}')
         else:
-            lines.append(f'{pad}  - {_scalar(item if not isinstance(item, dict) else {})}')
+            lines.append(f'{pad}  - {_scalar(item)}')
 
 
 def dumps(value):

@@ -12,8 +12,10 @@ import re
 from itertools import combinations
 from pathlib import Path
 
+import yaml
+
 from .core import now
-from .manifest import has_ignore_rule, managed_ignore_text
+from .manifest import _is_link_like, has_ignore_rule, managed_ignore_text
 from .workbench import (AGENTS, ManagedFilePlan, _validate_skill, registry, skill_paths)
 
 TEXT_SUFFIXES = {'.md', '.txt', '.json', '.yaml', '.yml', '.csv', '.toml', '.xml', '.html', '.css'}
@@ -57,9 +59,16 @@ def _frontmatter_and_body(path):
     end = lines.index('---', 1)
     meta = '\n'.join(lines[1:end])
     description = ''
-    match = re.search(r'^description:\s*(.+)$', meta, re.MULTILINE)
-    if match:
-        description = match.group(1).strip().strip('"\'')
+    try:
+        parsed = yaml.safe_load(meta)
+    except yaml.YAMLError:
+        parsed = None
+    if isinstance(parsed, dict) and isinstance(parsed.get('description'), str):
+        description = ' '.join(parsed['description'].split())
+    else:
+        match = re.search(r'^description:\s*(.+)$', meta, re.MULTILINE)
+        if match:
+            description = match.group(1).strip().strip('"\'')
     return description, '\n'.join(lines[end + 1:])
 
 
@@ -219,42 +228,57 @@ def import_skills(source, project, *, agent='claude', allow_scripts=False, dry_r
     found = sorted(p.parent for p in source.rglob('SKILL.md')
                    if len(p.relative_to(source).parts) <= 5)[:MAX_IMPORT_SKILLS]
     plan = ManagedFilePlan(project, dry_run)
-    provenance_path = project / plan.state_dirname / 'imported-skills.json'
-    provenance = {}
-    if provenance_path.is_file():
-        provenance = json.loads(provenance_path.read_text(encoding='utf-8')).get('skills', {})
-    imported, rejected = [], []
-    for directory in found:
-        name = directory.name
-        try:
-            _validate_skill(directory / 'SKILL.md')
-        except ValueError as error:
-            rejected.append({'skill': name, 'reason': str(error)})
-            continue
-        if name in canonical:
-            rejected.append({'skill': name, 'reason': 'name collides with a canonical Workbench skill'})
-            continue
-        files, skipped, risks = _scan_skill(directory, allow_scripts)
-        digest = hashlib.sha256()
-        for file in files:
-            digest.update(file.relative_to(directory).as_posix().encode('utf-8') + b'\0' + file.read_bytes())
-        for base in skill_paths(agent):
+    try:
+        provenance_path = project / plan.state_dirname / 'imported-skills.json'
+        provenance = {}
+        if provenance_path.is_file():
+            provenance = json.loads(provenance_path.read_text(encoding='utf-8')).get('skills', {})
+        imported, rejected = [], []
+        for directory in found:
+            name = directory.name
+            skill_md = directory / 'SKILL.md'
+            if _is_link_like(directory) or _is_link_like(skill_md):
+                rejected.append({'skill': name, 'reason': 'symlinked skill directory or SKILL.md'})
+                continue
+            try:
+                _validate_skill(skill_md)
+            except ValueError as error:
+                rejected.append({'skill': name, 'reason': str(error)})
+                continue
+            if name in canonical:
+                rejected.append({'skill': name, 'reason': 'name collides with a canonical Workbench skill'})
+                continue
+            files, skipped, risks = _scan_skill(directory, allow_scripts)
+            digest = hashlib.sha256()
             for file in files:
-                plan.write(project / base / name / file.relative_to(directory), file.read_bytes(), kind='copy')
-        record = {'source': str(directory), 'sha256': digest.hexdigest(), 'files': len(files),
-                  'skipped': skipped, 'risk_markers': risks, 'agent': agent,
-                  'imported_at': provenance.get(name, {}).get('imported_at') if
-                  provenance.get(name, {}).get('sha256') == digest.hexdigest() else now()}
-        provenance[name] = record
-        imported.append({'skill': name, **record})
-    if imported:
-        payload = {'schema_version': 1, 'skills': dict(sorted(provenance.items()))}
-        plan.write(provenance_path, json.dumps(payload, indent=2, ensure_ascii=False) + '\n')
-        gitignore = project / '.gitignore'
-        current = gitignore.read_bytes().decode('utf-8') if gitignore.exists() else ''
-        if not has_ignore_rule(current):
-            plan.write(gitignore, managed_ignore_text(current), allow_unowned_merge=True)
-    managed = plan.finish()
+                digest.update(file.relative_to(directory).as_posix().encode('utf-8') + b'\0' + file.read_bytes())
+            for base in skill_paths(agent):
+                for file in files:
+                    plan.write(project / base / name / file.relative_to(directory), file.read_bytes(), kind='copy')
+            record = {'source': str(directory), 'sha256': digest.hexdigest(), 'files': len(files),
+                      'skipped': skipped, 'risk_markers': risks, 'agent': agent,
+                      'imported_at': provenance.get(name, {}).get('imported_at') if
+                      provenance.get(name, {}).get('sha256') == digest.hexdigest() else now()}
+            provenance[name] = record
+            imported.append({'skill': name, **record})
+        if imported:
+            payload = {'schema_version': 1, 'skills': dict(sorted(provenance.items()))}
+            plan.write(provenance_path, json.dumps(payload, indent=2, ensure_ascii=False) + '\n')
+            gitignore = project / '.gitignore'
+            if gitignore.exists():
+                try:
+                    current = gitignore.read_bytes().decode('utf-8')
+                except UnicodeDecodeError as error:
+                    plan.conflict(gitignore, f'.gitignore is not valid UTF-8 text ({error.reason} at byte {error.start})')
+                    current = None
+            else:
+                current = ''
+            if current is not None and not has_ignore_rule(current, plan.state_dirname):
+                plan.write(gitignore, managed_ignore_text(current, plan.state_dirname), allow_unowned_merge=True)
+        managed = plan.finish()
+    except BaseException:
+        plan.abort()
+        raise
     return {'source': str(source), 'project': str(project), 'agent': agent, 'dry_run': dry_run,
             'imported': imported, 'rejected': rejected, 'managed_files': managed,
             'operations': [vars(op) for op in plan.operations],

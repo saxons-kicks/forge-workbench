@@ -37,6 +37,15 @@ def resolve_argv(argv, cwd=None):
 
 
 def _quote_cmd_arg(arg):
+    if any(ch in arg for ch in '\r\n\x00'):
+        raise ValueError('Batch command arguments must not contain CR, LF or NUL characters')
+    if '%' in arg:
+        # cmd.exe always expands %VAR% inside double quotes (CVE-2024-24576). When no
+        # delimiter/metacharacter requires quoting, caret-escaping % keeps it literal;
+        # otherwise refuse rather than silently expanding environment variables.
+        if not any(ch in _CMD_META - {'%'} for ch in arg):
+            return arg.replace('%', '^%')
+        raise ValueError('Batch command argument cannot safely combine "%" with shell metacharacters or spaces')
     if arg and not any(ch in _CMD_META for ch in arg):
         return arg
     # MSVCRT quoting (as list2cmdline) but always wrapped in quotes so cmd.exe

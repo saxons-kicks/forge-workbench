@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import sqlite3
 import sys
 from collections import Counter
 from contextlib import nullcontext
@@ -118,7 +119,7 @@ def run_sync(args, home, *, detect_browsers, load_github, refresh_report):
         try:
             from .semantic import refresh_existing_index
             refresh_existing_index(home, sources=('catalog',))
-        except (OSError, ValueError) as error:
+        except (OSError, ValueError, sqlite3.Error) as error:
             print(f'Search index refresh failed: {error}', file=sys.stderr)
     return 1 if incomplete else 0
 

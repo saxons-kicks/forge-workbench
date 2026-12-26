@@ -205,7 +205,7 @@ def plan_markdown(plan, *, max_tokens=None):
 
 
 def _state_path(project):
-    from .manifest import project_state_dir
+    from .manifest import _is_link_like, project_state_dir
     return project_state_dir(project) / 'state.json'
 
 
@@ -240,7 +240,7 @@ def check_drift(project, plan=None):
     else:
         _, state = _read_state(project)
         observed = state.get('observed') if state else None
-        from .manifest import project_state_dirname
+        from .manifest import _is_link_like, project_state_dirname
         baseline = observed.get('head_commit') if isinstance(observed, dict) else None
         origin = f'last handoff ({project_state_dirname(project)}/state.json)'
     snapshot = git_snapshot(project)
@@ -535,7 +535,8 @@ def verify_handoff(project, *, plan=None):
         v_status = validation.get('status')
         v_commit = validation.get('head_commit')
         stale = bool(
-            (drift.get('current') and v_commit and v_commit != drift['current'])
+            (drift.get('current') and (not v_commit or v_commit != drift['current']))
+            or (v_commit and not drift.get('current'))
             or validation.get('working_tree_dirty')
             or drift.get('uncommitted_changes')
         )
@@ -598,7 +599,7 @@ def handoff_gate(project, *, plan=None):
     combines independent verification (drift, validation freshness, lint, security) with
     task blockers, open hypotheses and managed-file transaction health into a 0-100 score.
     """
-    from .manifest import project_state_dir
+    from .manifest import _is_link_like, project_state_dir
 
     root = Path(project).expanduser().resolve()
     if not root.is_dir():
@@ -611,7 +612,7 @@ def handoff_gate(project, *, plan=None):
 
     # 5. Pending interrupted managed-file transaction check
     tx_dir = state_dir / 'managed-files.transaction'
-    if tx_dir.exists():
+    if tx_dir.exists() or _is_link_like(tx_dir):
         checks.append({'name': 'managed_transaction', 'status': 'fail',
                        'detail': 'Interrupted managed-file transaction pending; run `forge-workbench managed recover`.'})
     else:

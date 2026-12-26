@@ -103,12 +103,13 @@ def reference_catalog():
     return json.loads(raw)
 
 
-def validate_references(data=None):
+def validate_references(data=None, *, external_keys=None):
     from .areas import catalog as area_catalog
     data = data or reference_catalog()
     areas = set(area_catalog())
     labels = set(data.get('risk_labels', {}))
     categories = data.get('categories', {})
+    known_keys = set(data.get('references', ())) | set(external_keys or ())
     seen = {}
     reviewed = 0
     for category, entry in categories.items():
@@ -168,7 +169,7 @@ def validate_references(data=None):
         if 'cited_by' in ref:
             cited = ref['cited_by']
             if (not isinstance(cited, list) or not cited or len(set(cited)) != len(cited)
-                    or not all(isinstance(item, str) and item in data['references'] and item != key
+                    or not all(isinstance(item, str) and item in known_keys and item != key
                                for item in cited)):
                 raise ValueError(f'Reference {key} cited_by must list unique keys of other catalog references')
         reviewed += 'reviewed' in ref
@@ -205,7 +206,7 @@ def read_local_references(home, *, catalog=None):
     if refs:
         base = catalog if catalog is not None else reference_catalog()
         try:
-            validate_references({**base, 'references': refs})
+            validate_references({**base, 'references': refs}, external_keys=set(base.get('references', ())))
         except ValueError as error:
             raise ValueError(f'Invalid local reference overlay {path}: {error}') from error
     return refs

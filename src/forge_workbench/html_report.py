@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 from collections import Counter
 
 PAGE = """<!doctype html>
@@ -197,9 +198,18 @@ def catalog_html(items, *, generated, risks=None, favorites=None):
     # Escape every "<" so neither "</script>" nor "<!--<script" in untrusted data can
     # close or re-enter the JSON block's script parsing state.
     data = json.dumps(rows, ensure_ascii=False).replace('<', '\\u003c')
-    return (PAGE.replace('__GENERATED__', html.escape(generated))
-            .replace('__STATS__', ''.join(f'<div class="stat"><b>{v}</b>{html.escape(k)}</div>' for k, v in stats))
-            .replace('__CHART__', chart_svg)
-            .replace('__CATS__', options(categories)).replace('__SRCS__', options(sources))
-            .replace('__RISKS__', options(risk_counts)).replace('__FAVORITE_CATS__', options(favorite_categories))
-            .replace('__DATA__', data))
+    replacements = {
+        '__GENERATED__': html.escape(generated),
+        '__STATS__': ''.join(f'<div class="stat"><b>{v}</b>{html.escape(k)}</div>' for k, v in stats),
+        '__CHART__': chart_svg,
+        '__CATS__': options(categories),
+        '__SRCS__': options(sources),
+        '__RISKS__': options(risk_counts),
+        '__FAVORITE_CATS__': options(favorite_categories),
+        '__DATA__': data,
+    }
+    return re.sub(
+        r'__(?:GENERATED|STATS|CHART|CATS|SRCS|RISKS|FAVORITE_CATS|DATA)__',
+        lambda match: replacements[match.group(0)],
+        PAGE,
+    )

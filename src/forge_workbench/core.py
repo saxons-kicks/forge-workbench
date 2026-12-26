@@ -781,7 +781,13 @@ def task_recommendations(items, goal, limit=5, *, feedback=()):
 
 
 def _read_text_raw(path):
-    return path.read_bytes().decode('utf-8') if path.exists() else ''
+    if not path.exists():
+        return ''
+    try:
+        return path.read_bytes().decode('utf-8')
+    except UnicodeDecodeError as error:
+        raise ValueError(f'{path.name} is not valid UTF-8 text ({error.reason} at byte {error.start}); '
+                         'convert it to UTF-8 and retry') from None
 
 
 def _append_preserving_eol(path, skip_line, block):
@@ -821,17 +827,23 @@ def attach(repo, items, profiles=None, limit=25, dry_run=False):
         lines.append(f'- [{title}]({md_target(x["url"])}) — {", ".join(x.get("categories", []))}{risk}')
     if dry_run:
         return {'plan': plan, 'markdown': '\n'.join(lines) + '\n', 'written': False}
-    from .manifest import (BEGIN, END, LEGACY_BEGIN, LEGACY_END, LEGACY_STATE_DIR,
-                           has_managed_markers, project_state_dirname)
+    from .continuity import ensure_private_folder
+    from .manifest import (BEGIN, END, LEGACY_BEGIN, LEGACY_END, LEGACY_STATE_DIR, _is_link_like,
+                           has_ignore_rule, has_managed_markers, project_state_dirname)
     state_dirname = project_state_dirname(repo)
     is_legacy = state_dirname == LEGACY_STATE_DIR
     begin_marker, end_marker = (LEGACY_BEGIN, LEGACY_END) if is_legacy else (BEGIN, END)
     root = repo / state_dirname
-    root.mkdir(exist_ok=True)
+    for guarded in (root, root / 'RESOURCES.md', root / 'attachment.json', repo / '.gitignore', repo / 'AGENTS.md'):
+        if _is_link_like(guarded):
+            raise ValueError(f'Refusing to write through symlink or junction: {guarded}')
+    ensure_private_folder(root)
     (root / 'RESOURCES.md').write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
     (root / 'attachment.json').write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding='utf-8', newline='\n')
-    _append_preserving_eol(repo / '.gitignore', f'{state_dirname}/',
-                           ['# Forge Workbench private local suggestions', f'{state_dirname}/'])
+    gitignore = repo / '.gitignore'
+    if not has_ignore_rule(_read_text_raw(gitignore), state_dirname):
+        _append_preserving_eol(gitignore, None,
+                               ['# Forge Workbench private local suggestions', f'{state_dirname}/'])
     agents = repo / 'AGENTS.md'
     if not has_managed_markers(_read_text_raw(agents)):
         _append_preserving_eol(agents, None, [

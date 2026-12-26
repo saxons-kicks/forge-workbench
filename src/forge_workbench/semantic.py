@@ -488,7 +488,7 @@ def _knn_k(source, fetch_limit):
     return fetch_limit if source == 'all' else fetch_limit * 5
 
 
-def _hybrid_rows(conn, fts_query, q_blob, *, source, fetch_limit, fts_all=None):
+def _hybrid_rows(conn, fts_query, q_blob, *, source, fetch_limit, fts_all=None, include_handoffs=True):
     """RRF fusion of FTS5 and vector ranks.
 
     ``fts_all`` (the AND form of the query) adds a third ranked list, so documents that contain every
@@ -497,8 +497,12 @@ def _hybrid_rows(conn, fts_query, q_blob, *, source, fetch_limit, fts_all=None):
     Uses UNION ALL + GROUP BY instead of FULL OUTER JOIN (SQLite >= 3.39 only), and applies
     the source filter inside both candidate sets before ranking and fusion.
     """
-    src_filter = '' if source == 'all' else 'AND d.source = ?'
-    src_params = () if source == 'all' else (source,)
+    if source == 'all':
+        src_filter = '' if include_handoffs else "AND d.source != 'handoffs'"
+        src_params = ()
+    else:
+        src_filter = 'AND d.source = ?'
+        src_params = (source,)
     sql = f"""
         WITH fts_res AS (
             SELECT rowid, ROW_NUMBER() OVER (ORDER BY score) AS r FROM (
@@ -545,7 +549,7 @@ def _hybrid_rows(conn, fts_query, q_blob, *, source, fetch_limit, fts_all=None):
     return conn.execute(sql, params).fetchall()
 
 
-def _query_rows(db_path, query, *, source, limit):
+def _query_rows(db_path, query, *, source, limit, include_handoffs=True):
     tokens = _fts_tokens(query)
     fts_and = _fts_query(query, operator='AND')
     fts_or = _fts_query(query, operator='OR')
@@ -559,9 +563,14 @@ def _query_rows(db_path, query, *, source, limit):
         if caps['hybrid_ready'] and has_vec_table:
             q_vec = _embed_query(_embedding_model(), query)
             return _hybrid_rows(conn, fts_or, _serialize(q_vec), source=source, fetch_limit=fetch_limit,
-                                fts_all=fts_and if len(tokens) > 1 else None), 'hybrid'
-        source_filter = '' if source == 'all' else 'AND d.source = ?'
-        params_tail = (source,) if source != 'all' else ()
+                                fts_all=fts_and if len(tokens) > 1 else None,
+                                include_handoffs=include_handoffs), 'hybrid'
+        if source == 'all':
+            source_filter = '' if include_handoffs else "AND d.source != 'handoffs'"
+            params_tail = ()
+        else:
+            source_filter = 'AND d.source = ?'
+            params_tail = (source,)
         sql = f"""
             -- FTS-only ranking weights tags (category, kind, areas) above title and body; the hybrid
             -- fusion keeps plain bm25 because the vector list already carries that signal.
@@ -606,13 +615,16 @@ def search_index(query, *, home=None, source='all', project=None, limit=10, rein
         build_info = _ensure_index(db_path, home, source=source, project=project, reindex=reindex)
         if not _fts_query(query):
             return {'query': query, 'mode': 'empty', 'reindexed': build_info is not None, 'results': []}
+        include_handoffs = project is not None or source == 'handoffs'
         try:
-            rows, mode = _query_rows(db_path, query, source=source, limit=limit)
+            rows, mode = _query_rows(db_path, query, source=source, limit=limit,
+                                     include_handoffs=include_handoffs)
         except sqlite3.DatabaseError as exc:
             if not _is_corruption(exc):
                 raise
             build_info = build_index(home, source='all', project=project)
-            rows, mode = _query_rows(db_path, query, source=source, limit=limit)
+            rows, mode = _query_rows(db_path, query, source=source, limit=limit,
+                                     include_handoffs=include_handoffs)
     except sqlite3.Error as exc:
         raise RuntimeError(f'Search index error ({db_path}): {exc}. '
                            'Retry, or rebuild with `forge-workbench search --reindex`.') from exc

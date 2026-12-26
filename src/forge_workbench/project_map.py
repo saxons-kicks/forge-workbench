@@ -16,6 +16,14 @@ from .core import now
 
 MAX_MAP_FILES = 1000
 MAX_SOURCE_BYTES = 512 * 1024
+MAX_EDGES = 5000
+_LANG_EXTS = {
+    'python': ('.py',),
+    'go': ('.go',),
+    'rust': ('.rs',),
+    'javascript': ('.js', '.jsx', '.mjs', '.cjs', '.ts', '.tsx'),
+    'typescript': ('.ts', '.tsx', '.js', '.jsx', '.mjs', '.cjs'),
+}
 
 
 def _walk_files(project: Path):
@@ -257,10 +265,15 @@ def _internal_edges(modules):
             else:
                 parts.append(part)
         stem = Path(*parts) if parts else Path('.')
-        candidates = [stem.as_posix()]
+        base_posix = stem.as_posix()
+        candidates = [base_posix]
         for ext in ('.ts', '.tsx', '.js', '.jsx', '.mjs', '.cjs'):
-            candidates.append(stem.with_suffix(ext).as_posix())
+            candidates.append(f'{base_posix}{ext}')
             candidates.append((stem / f'index{ext}').as_posix())
+        # Support TypeScript ESM imports written with explicit .js/.mjs/.cjs/.jsx extensions.
+        if stem.suffix.lower() in _JS_EXTS:
+            for ext in ('.ts', '.tsx', '.js', '.jsx', '.mjs', '.cjs'):
+                candidates.append(stem.with_suffix(ext).as_posix())
         return [c for c in candidates if c in paths][:1]
 
     def rust_targets(source, imp):
@@ -281,13 +294,17 @@ def _internal_edges(modules):
     def absolute_targets(imp, lang):
         sep = '/' if lang == 'go' else '.'
         parts = tuple(p for p in imp.split(sep) if p)
+        allowed = _LANG_EXTS.get(lang)
         for size in range(len(parts), 0, -1):
             hits = by_suffix.get(parts[:size])
             if hits:
-                return hits
+                filtered = [h for h in hits if not allowed or h.endswith(allowed)]
+                if filtered:
+                    return filtered
         return []
 
     edges, seen = [], set()
+    truncated = False
     for mod in modules:
         source = mod['path']
         lang = mod.get('language', 'python')
@@ -304,9 +321,12 @@ def _internal_edges(modules):
                 key = (source, target, imp)
                 if target == source or key in seen:
                     continue
+                if len(edges) >= MAX_EDGES:
+                    truncated = True
+                    return edges, truncated
                 seen.add(key)
                 edges.append({'from': source, 'to': target, 'import': imp})
-    return edges[:200]
+    return edges, truncated
 
 
 def _structural_analysis(modules, edges):
@@ -405,7 +425,7 @@ def map_project(project):
     if 'pyproject.toml' in manifests:
         for script_name, target in manifests['pyproject.toml'].get('scripts', {}).items():
             entrypoints.append(f'{script_name} -> {target}')
-    edges = _internal_edges(modules)
+    edges, edges_truncated = _internal_edges(modules)
     analysis = _structural_analysis(modules, edges)
     mod_community = analysis['_mod_community']
     for mod in modules:
@@ -417,6 +437,7 @@ def map_project(project):
         'generated_at': now(),
         'files_scanned': len(files),
         'truncated': truncated,
+        'edges_truncated': edges_truncated,
         'entrypoints': sorted(dict.fromkeys(entrypoints)),
         'manifests': manifests,
         'languages': analysis['languages'],
@@ -432,12 +453,13 @@ def map_project(project):
 def project_map_markdown(mapping):
     """Render a compact Markdown summary of the project map."""
     lang_summary = ', '.join(f'{k}: {v}' for k, v in (mapping.get('languages') or {}).items()) or 'none'
+    edges_label = f'{len(mapping["edges"])}' + (' (truncated)' if mapping.get('edges_truncated') else '')
     lines = [
         f'# Project Map — {Path(mapping["project"]).name}',
         '',
         f'Generated: {mapping["generated_at"]}',
         f'Files scanned: {mapping["files_scanned"]}' + (' (truncated)' if mapping['truncated'] else ''),
-        f'Modules: {len(mapping["modules"])} ({lang_summary}) | Internal edges: {len(mapping["edges"])} | '
+        f'Modules: {len(mapping["modules"])} ({lang_summary}) | Internal edges: {edges_label} | '
         f'Communities: {len(mapping.get("communities", []))}',
         '',
         '## Entrypoints',
@@ -598,7 +620,9 @@ def impact_analysis(mapping, target):
             affected_entrypoints.append(ep)
         elif ' -> ' in ep:
             mod_ref = ep.split(' -> ', 1)[1].split(':', 1)[0].replace('.', '/')
-            if any(p.endswith(mod_ref + '.py') or p.endswith(mod_ref + '/__init__.py') for p in affected_set):
+            py_suffix, init_suffix = mod_ref + '.py', mod_ref + '/__init__.py'
+            if any(p == py_suffix or p.endswith('/' + py_suffix)
+                   or p == init_suffix or p.endswith('/' + init_suffix) for p in affected_set):
                 affected_entrypoints.append(ep)
 
     community = next((m.get('community') for m in mapping.get('modules', []) if m['path'] == resolved), None)

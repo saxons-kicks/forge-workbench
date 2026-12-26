@@ -11,6 +11,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+from .manifest import has_ignore_rule
 from .workbench import ManagedFilePlan, registry
 
 _ASM_REG = (r'(?:r?[abcd]x|e[abcd]x|[re]?[sd]i|[re]?[sb]p|r(?:8|9|1[0-5])[dwb]?|xmm\d+|[abcd][lh]'
@@ -104,16 +105,31 @@ def cleanroom_init(target, *, dry_run=False, rea_tools=None, mode='clean-room'):
                     'files': sorted(_layout(source, oracle, tools, mode=mode))}
         root.mkdir(parents=True)
         plan = ManagedFilePlan(root, dry_run)
-    for relative, content in _layout(source, oracle, tools, mode=mode).items():
-        plan.write(root / relative, content)
-    gitignore = root / '.gitignore'
-    current = gitignore.read_text(encoding='utf-8') if gitignore.exists() else ''
-    wanted = [f'{plan.state_dirname}/', 'lab/target/', 'lab/rebuild/', 'clean/src/build/']
-    missing = [line for line in wanted if line not in current.splitlines()]
-    if missing:
-        plan.write(gitignore, current.rstrip() + ('\n\n' if current.strip() else '')
-                   + '# Forge Workbench clean room\n' + '\n'.join(missing) + '\n', allow_unowned_merge=True)
-    managed = plan.finish()
+    try:
+        for relative, content in _layout(source, oracle, tools, mode=mode).items():
+            plan.write(root / relative, content)
+        gitignore = root / '.gitignore'
+        if gitignore.exists():
+            try:
+                current = gitignore.read_bytes().decode('utf-8')
+            except UnicodeDecodeError as error:
+                plan.conflict(gitignore, f'.gitignore is not valid UTF-8 text ({error.reason} at byte {error.start})')
+                current = None
+        else:
+            current = ''
+        if current is not None:
+            wanted = ['lab/target/', 'lab/rebuild/', 'clean/src/build/']
+            missing = []
+            if not has_ignore_rule(current, plan.state_dirname):
+                missing.append(f'{plan.state_dirname}/')
+            missing += [line for line in wanted if line not in current.splitlines()]
+            if missing:
+                plan.write(gitignore, current.rstrip() + ('\n\n' if current.strip() else '')
+                           + '# Forge Workbench clean room\n' + '\n'.join(missing) + '\n', allow_unowned_merge=True)
+        managed = plan.finish()
+    except BaseException:
+        plan.abort()
+        raise
     return {'target': str(root), 'dry_run': dry_run, 'managed_files': managed,
             'operations': [vars(op) for op in plan.operations],
             'next': ['Put the target in lab/target/', 'Build the clean container from clean/.devcontainer',

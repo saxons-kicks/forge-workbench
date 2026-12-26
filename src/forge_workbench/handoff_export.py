@@ -25,6 +25,20 @@ from .workbench import _continuity_state, continuation_markdown, inspect_project
 FORMATS = ('json', 'toon', 'markdown', 'claude-memory', 'memory', 'wiki', 'slides')
 
 
+_YAML_PLAIN = re.compile(r'^[A-Za-z0-9._/@+()-]+(?:\s+[A-Za-z0-9._/@+()-]+)*$')
+_YAML_RESERVED = {'true', 'false', 'null', 'yes', 'no', 'on', 'off', '~'}
+
+
+def _yaml_scalar(value):
+    """YAML-safe scalar: keep simple strings plain, JSON-quote anything YAML could misparse."""
+    text = str(value)
+    if (text and _YAML_PLAIN.fullmatch(text) and text[0] not in '-?@`'
+            and text.lower() not in _YAML_RESERVED
+            and not re.fullmatch(r'-?\d+(?:\.\d+)?', text)):
+        return text
+    return json.dumps(text, ensure_ascii=False)
+
+
 def _slug(text):
     return re.sub(r'[^a-z0-9]+', '-', text.lower()).strip('-')[:48] or 'project'
 
@@ -159,9 +173,10 @@ def export_handoff(project, fmt, output=None):
         slug = f'{_slug(name)}-continuity'
         pages = _pages(data, state)
         body = '\n'.join(pages['overview.md'][2:] + [''] + pages['open-work.md'][2:])
+        desc = f'Continuity snapshot for {name} exported by Forge Workbench on {data["generated_at"][:10]}'
         memory = ('---\n'
-                  f'name: {slug}\n'
-                  f'description: Continuity snapshot for {name} exported by Forge Workbench on {data["generated_at"][:10]}\n'
+                  f'name: {_yaml_scalar(slug)}\n'
+                  f'description: {_yaml_scalar(desc)}\n'
                   'metadata:\n  type: project\n'
                   '---\n\n'
                   f'{body}\n\n'
@@ -175,10 +190,10 @@ def export_handoff(project, fmt, output=None):
         rev = data.get('head_commit') or 'unknown'
         front = ('---\n'
                  'schema: aiwh-memory/1\n'
-                 f'project: {name}\n'
-                 f'branch: {data["branch"]}\n'
-                 f'revision: {rev}\n'
-                 f'generated_at: {data["generated_at"]}\n'
+                 f'project: {_yaml_scalar(name)}\n'
+                 f'branch: {_yaml_scalar(data["branch"])}\n'
+                 f'revision: {_yaml_scalar(rev)}\n'
+                 f'generated_at: {_yaml_scalar(data["generated_at"])}\n'
                  'agents: [codex, claude, antigravity, hermes, openclaude]\n'
                  '---\n\n')
         open_tasks = [t for t in state['tasks'] if t.get('status') not in ('completed', 'cancelled')]
@@ -247,7 +262,11 @@ def export_handoff(project, fmt, output=None):
         files['log.md'] = f'# {name}: log\n\nAppend-only; newest entry last.\n\n{log_entry}'
     written = []
     if output is not None:
-        target = Path(output).expanduser().resolve()
+        from .manifest import _is_link_like
+        raw_target = Path(output).expanduser()
+        if _is_link_like(raw_target):
+            raise ValueError(f'Refusing to write handoff export through symlink or junction: {raw_target}')
+        target = raw_target.resolve()
         single_file_target = (
             len(files) == 1
             and not target.is_dir()
@@ -264,6 +283,8 @@ def export_handoff(project, fmt, output=None):
             target.mkdir(parents=True, exist_ok=True)
             for filename, content in files.items():
                 path = target / filename
+                if _is_link_like(path):
+                    raise ValueError(f'Refusing to overwrite symlinked export file: {path}')
                 if filename == 'MEMORY.md' and path.exists():
                     existing = path.read_text(encoding='utf-8')
                     if content.strip() in existing:

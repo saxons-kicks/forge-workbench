@@ -26939,6 +26939,974 @@
       },
       "license": "MIT.",
       "license_source": "https://github.com/zou-group/textgrad/blob/75e912e210864b61999781778cdf756d4468120f/LICENSE"
+    },
+    "aider-ai-aider": {
+      "title": "Aider-AI/aider",
+      "url": "https://github.com/Aider-AI/aider",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "AI pair programming in your terminal with Git-aware diffs.",
+      "compatibility": {
+        "claim": "The README mentions Python, Rust; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/LICENSE.txt"
+    },
+    "akaunting-akaunting": {
+      "title": "akaunting/akaunting",
+      "url": "https://github.com/akaunting/akaunting",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "sales",
+        "operations"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source online accounting software for small businesses.",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/akaunting/akaunting/blob/3ca1adde3374ab1c761eba3ea5e4c57d762184ab/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "automatisch-automatisch": {
+      "title": "automatisch/automatisch",
+      "url": "https://github.com/automatisch/automatisch",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "operations",
+        "cloud-infrastructure",
+        "api-integration"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source self-hosted workflow automation alternative to Zapier.",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/automatisch/automatisch/blob/41f3c56a163103cae761bb44f03638cb84e859ee/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "cline-cline": {
+      "title": "cline/cline",
+      "url": "https://github.com/cline/cline",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Autonomous coding agent available as an IDE extension, CLI assistant, and SDK.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS; mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/LICENSE"
+    },
+    "continuedev-continue": {
+      "title": "continuedev/continue",
+      "url": "https://github.com/continuedev/continue",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source IDE and CLI coding agent supporting local and remote models.",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/continuedev/continue/blob/5522c6f44ca0ac3528b37244818fbfa39b5af470/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/continuedev/continue/blob/5522c6f44ca0ac3528b37244818fbfa39b5af470/LICENSE"
+    },
+    "coollabsio-coolify": {
+      "title": "coollabsio/coolify",
+      "url": "https://github.com/coollabsio/coolify",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "devops",
+        "cloud-infrastructure",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source self-hostable PaaS for deploying apps, databases, and one-click services.",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Go, Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/coollabsio/coolify/blob/e3e8348ef09fa51fa2ab730847435c3d0d8c5875/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/coollabsio/coolify/blob/e3e8348ef09fa51fa2ab730847435c3d0d8c5875/LICENSE"
+    },
+    "darktable-org-darktable": {
+      "title": "darktable-org/darktable",
+      "url": "https://github.com/darktable-org/darktable",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source photography workflow application and RAW image developer.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/darktable-org/darktable/blob/45980b69bf45617097508ffc25bb575b0199b0e1/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/darktable-org/darktable/blob/45980b69bf45617097508ffc25bb575b0199b0e1/LICENSE"
+    },
+    "dokploy-dokploy": {
+      "title": "Dokploy/dokploy",
+      "url": "https://github.com/Dokploy/dokploy",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "devops",
+        "cloud-infrastructure",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source self-hostable deployment platform alternative to Vercel and Netlify.",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js, Docker; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/Dokploy/dokploy/blob/e4e60cf64ed7c7c4081783ca843e387a4854be1b/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "dreammis-social-auto-upload": {
+      "title": "dreammis/social-auto-upload",
+      "url": "https://github.com/dreammis/social-auto-upload",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "marketing"
+      ],
+      "risk": [
+        "tos-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Automated video publishing tool across social media platforms (TikTok, YouTube, Douyin, Bilibili).",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js. Not tested by Workbench.",
+        "source": "https://github.com/dreammis/social-auto-upload/blob/ea113097bd14956975129f0008ecccd221d02218/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/dreammis/social-auto-upload/blob/ea113097bd14956975129f0008ecccd221d02218/LICENSE"
+    },
+    "duckdb-duckdb": {
+      "title": "duckdb/duckdb",
+      "url": "https://github.com/duckdb/duckdb",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "data-analytics",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "In-process analytical SQL database management system optimized for OLAP workloads.",
+      "compatibility": {
+        "claim": "The README mentions Python, Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/duckdb/duckdb/blob/0a7e8df597f639b8e9d582962b9ae329a76e38e9/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/duckdb/duckdb/blob/0a7e8df597f639b8e9d582962b9ae329a76e38e9/LICENSE"
+    },
+    "flowiseai-flowise": {
+      "title": "FlowiseAI/Flowise",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Visual low-code builder for LLM chains and AI agent workflows.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Docker; shows installation through npm/npx, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/FlowiseAI/Flowise/blob/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "gethomepage-homepage": {
+      "title": "gethomepage/homepage",
+      "url": "https://github.com/gethomepage/homepage",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "devops",
+        "cloud-infrastructure",
+        "frontend"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Self-hosted application dashboard and startpage with Docker and service API widgets.",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through npm/npx, Docker. Not tested by Workbench.",
+        "source": "https://github.com/gethomepage/homepage/blob/e987201e22672c08901efeb6dc692918e30a60fe/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/gethomepage/homepage/blob/e987201e22672c08901efeb6dc692918e30a60fe/LICENSE"
+    },
+    "gohugoio-hugo": {
+      "title": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Fast static site generator written in Go for docs, blogs, and content sites.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/gohugoio/hugo/blob/c5ff0aac72d41cb0aaab24631b0d6cadb5339c19/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/gohugoio/hugo/blob/c5ff0aac72d41cb0aaab24631b0d6cadb5339c19/LICENSE"
+    },
+    "gptme-gptme": {
+      "title": "gptme/gptme",
+      "url": "https://github.com/gptme/gptme",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Local terminal coding and automation agent with shell, Python, and browser tools.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/gptme/gptme/blob/22db66c869dd59e43b465721a53f3ab77e5e2012/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/gptme/gptme/blob/22db66c869dd59e43b465721a53f3ab77e5e2012/LICENSE"
+    },
+    "handbrake-handbrake": {
+      "title": "HandBrake/HandBrake",
+      "url": "https://github.com/HandBrake/HandBrake",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source multi-platform video transcoder."
+    },
+    "heyform-heyform": {
+      "title": "heyform/heyform",
+      "url": "https://github.com/heyform/heyform",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "marketing",
+        "operations"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source self-hostable form builder.",
+      "compatibility": {
+        "claim": "The README mentions Node.js. Not tested by Workbench.",
+        "source": "https://github.com/heyform/heyform/blob/56970f932587d35c9b59a939d242446afc36c79b/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/heyform/heyform/blob/56970f932587d35c9b59a939d242446afc36c79b/LICENSE"
+    },
+    "huginn-huginn": {
+      "title": "huginn/huginn",
+      "url": "https://github.com/huginn/huginn",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "operations",
+        "api-integration"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Self-hosted event monitoring and automation agents.",
+      "compatibility": {
+        "claim": "The README mentions Node.js, Docker; shows installation through npm/npx, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/huginn/huginn/blob/9f081676314b1c3d89d536b6901e31a1f711c347/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/huginn/huginn/blob/9f081676314b1c3d89d536b6901e31a1f711c347/LICENSE"
+    },
+    "invoiceninja-invoiceninja": {
+      "title": "invoiceninja/invoiceninja",
+      "url": "https://github.com/invoiceninja/invoiceninja",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "sales",
+        "operations",
+        "product-management"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Source-available invoicing, quoting, project, and time-tracking platform.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Docker. Not tested by Workbench.",
+        "source": "https://github.com/invoiceninja/invoiceninja/blob/40a67c46068791a36990b208e1f189a3cf83e392/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "invoke-ai-invokeai": {
+      "title": "invoke-ai/InvokeAI",
+      "url": "https://github.com/invoke-ai/InvokeAI",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source creative studio for local image and visual media generation models.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/invoke-ai/InvokeAI/blob/d709ad6ba65c84221cdb57edfa60a75e7a6cf896/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/invoke-ai/InvokeAI/blob/d709ad6ba65c84221cdb57edfa60a75e7a6cf896/LICENSE"
+    },
+    "janhq-jan": {
+      "title": "janhq/jan",
+      "url": "https://github.com/janhq/jan",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Offline-first desktop ChatGPT alternative for running local LLMs.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Rust; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "jgraph-drawio": {
+      "title": "jgraph/drawio",
+      "url": "https://github.com/jgraph/drawio",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "ux-design",
+        "desktop",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Client-side JavaScript diagramming and architecture flowchart editor.",
+      "compatibility": {
+        "claim": "The README mentions Docker. Not tested by Workbench.",
+        "source": "https://github.com/jgraph/drawio/blob/cdf72adce764bcc945fab900b1213df3013418ec/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/jgraph/drawio/blob/cdf72adce764bcc945fab900b1213df3013418ec/LICENSE"
+    },
+    "jozkah-flint": {
+      "title": "Jozkah/flint",
+      "url": "https://github.com/Jozkah/flint",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [
+        "experimental"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Local-first agentic desktop workspace forked from Jan.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Rust; shows installation through npm/npx, Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/Jozkah/flint/blob/8b1251b0390b5259b0f9a82e89dc8b3a87672630/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/Jozkah/flint/blob/8b1251b0390b5259b0f9a82e89dc8b3a87672630/LICENSE"
+    },
+    "kde-kdenlive": {
+      "title": "KDE/kdenlive",
+      "url": "https://github.com/KDE/kdenlive",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Free and open-source non-linear video editor built on MLT and KDE Frameworks.",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/KDE/kdenlive/blob/68bcd111f4dde55f66c35e12cce1ecdece52dd52/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/KDE/kdenlive/blob/68bcd111f4dde55f66c35e12cce1ecdece52dd52/COPYING"
+    },
+    "kde-krita": {
+      "title": "KDE/krita",
+      "url": "https://github.com/KDE/krita",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "desktop",
+        "ux-design"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source cross-platform digital painting and illustration application.",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/KDE/krita/blob/4b8b8f65c3c9583e18dc46022d944e146a1e75b5/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-3.0.",
+      "license_source": "https://github.com/KDE/krita/blob/4b8b8f65c3c9583e18dc46022d944e146a1e75b5/COPYING"
+    },
+    "kimai-kimai": {
+      "title": "kimai/kimai",
+      "url": "https://github.com/kimai/kimai",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "operations",
+        "product-management"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source self-hosted time-tracking, timesheet, and invoicing web application.",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/kimai/kimai/blob/55a9382660bf42cf78fecc3c46d08cc57d74e46a/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/kimai/kimai/blob/55a9382660bf42cf78fecc3c46d08cc57d74e46a/LICENSE"
+    },
+    "knadh-listmonk": {
+      "title": "knadh/listmonk",
+      "url": "https://github.com/knadh/listmonk",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "marketing",
+        "operations"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Self-hosted single-binary newsletter and mailing list manager.",
+      "compatibility": {
+        "claim": "The README mentions Docker; shows installation through Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/knadh/listmonk/blob/154a9a1c4aa48b6ac29e99a37049e2e0cab50cc1/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/knadh/listmonk/blob/154a9a1c4aa48b6ac29e99a37049e2e0cab50cc1/LICENSE"
+    },
+    "louislam-uptime-kuma": {
+      "title": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "devops",
+        "cloud-infrastructure",
+        "operations"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Self-hosted uptime monitoring and alerting dashboard.",
+      "compatibility": {
+        "claim": "The README mentions Windows, Linux; mentions Node.js, Docker; shows installation through npm/npx, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/louislam/uptime-kuma/blob/90ad84f78c9f4ae9a00b0dc38cc90496694e6b73/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/louislam/uptime-kuma/blob/90ad84f78c9f4ae9a00b0dc38cc90496694e6b73/LICENSE"
+    },
+    "lutzroeder-netron": {
+      "title": "lutzroeder/netron",
+      "url": "https://github.com/lutzroeder/netron",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "data-analytics",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Visualizer for neural network, ONNX, CoreML, and deep learning model graphs.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python; shows installation through pip, Homebrew, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/lutzroeder/netron/blob/b2efc4cfe2e6af1e33da39566834f27990ab1b86/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/lutzroeder/netron/blob/b2efc4cfe2e6af1e33da39566834f27990ab1b86/LICENSE"
+    },
+    "mautic-mautic": {
+      "title": "mautic/mautic",
+      "url": "https://github.com/mautic/mautic",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "marketing",
+        "sales"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source self-hosted marketing automation platform.",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/mautic/mautic/blob/d40ba023c3111462bcb82626b1cd04c876b6e9a0/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "mifi-lossless-cut": {
+      "title": "mifi/lossless-cut",
+      "url": "https://github.com/mifi/lossless-cut",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Cross-platform FFmpeg-powered lossless video and audio trimmer/editor.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/mifi/lossless-cut/blob/89a3d70d40ef6deaae8b7e72c283917b2289374e/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "GPL-2.0.",
+      "license_source": "https://github.com/mifi/lossless-cut/blob/89a3d70d40ef6deaae8b7e72c283917b2289374e/LICENSE"
+    },
+    "mudler-localai": {
+      "title": "mudler/LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "backend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source OpenAI-compatible local AI inference engine for LLMs, vision, and audio.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/mudler/LocalAI/blob/0b4afd1acd5f330db782d668a2a16bde7374b285/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/mudler/LocalAI/blob/0b4afd1acd5f330db782d668a2a16bde7374b285/LICENSE"
+    },
+    "nocodb-nocodb": {
+      "title": "nocodb/nocodb",
+      "url": "https://github.com/nocodb/nocodb",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "backend",
+        "data-analytics",
+        "operations"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Self-hostable open-source Airtable alternative turning SQL databases into smart spreadsheets.",
+      "compatibility": {
+        "claim": "The README mentions Linux; mentions Docker; shows installation through Docker. Not tested by Workbench.",
+        "source": "https://github.com/nocodb/nocodb/blob/b04c32b90edc63f7f7787f1c7fc4e3b8b413ea92/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "node-red-node-red": {
+      "title": "node-red/node-red",
+      "url": "https://github.com/node-red/node-red",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "operations",
+        "api-integration"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Flow-based low-code programming tool for event-driven automation and IoT.",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/node-red/node-red/blob/3d7a7c4b7432a52189bce4fc53fbdd8b8e281252/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/node-red/node-red/blob/3d7a7c4b7432a52189bce4fc53fbdd8b8e281252/LICENSE"
+    },
+    "nomic-ai-gpt4all": {
+      "title": "nomic-ai/gpt4all",
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "category": "llm-learning",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "desktop"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Run local open-weight LLMs privately on consumer CPUs and GPUs.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through pip. Not tested by Workbench.",
+        "source": "https://github.com/nomic-ai/gpt4all/blob/b666d16db5aeab8b91aaf7963adcee9c643734d7/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/nomic-ai/gpt4all/blob/b666d16db5aeab8b91aaf7963adcee9c643734d7/LICENSE.txt"
+    },
+    "obsproject-obs-studio": {
+      "title": "obsproject/obs-studio",
+      "url": "https://github.com/obsproject/obs-studio",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "desktop"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Free and open-source software for video recording and live streaming.",
+      "license": "GPL-2.0.",
+      "license_source": "https://github.com/obsproject/obs-studio/blob/1aa92f2402ef4ef79c867e412a57ddc2f344e276/COPYING"
+    },
+    "payloadcms-payload": {
+      "title": "payloadcms/payload",
+      "url": "https://github.com/payloadcms/payload",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "fullstack",
+        "backend",
+        "frontend"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source fullstack TypeScript and Next.js headless CMS and application framework.",
+      "license": "MIT.",
+      "license_source": "https://github.com/payloadcms/payload/blob/c3bb921197a77055b2870b1f63206c935adb3893/LICENSE.md"
+    },
+    "pocketbase-pocketbase": {
+      "title": "pocketbase/pocketbase",
+      "url": "https://github.com/pocketbase/pocketbase",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "backend",
+        "fullstack"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Open-source single-file realtime backend with embedded SQLite, auth, and admin UI.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Go; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/pocketbase/pocketbase/blob/7f2773ec234b62d0b80ca47c508397cb3d0da3ea/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/pocketbase/pocketbase/blob/7f2773ec234b62d0b80ca47c508397cb3d0da3ea/LICENSE.md"
+    },
+    "restic-restic": {
+      "title": "restic/restic",
+      "url": "https://github.com/restic/restic",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "devops",
+        "operations",
+        "security"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Fast, encrypted, deduplicating cross-platform backup program.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux. Not tested by Workbench.",
+        "source": "https://github.com/restic/restic/blob/5ab6cc6caceae525a4fb7755cd5b4c1444cc39dc/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "BSD-2-Clause.",
+      "license_source": "https://github.com/restic/restic/blob/5ab6cc6caceae525a4fb7755cd5b4c1444cc39dc/LICENSE"
+    },
+    "todieornot-xiaohongshu-mcp-nodejs": {
+      "title": "ToDieOrNot/xiaohongshu-mcp-nodejs",
+      "url": "https://github.com/ToDieOrNot/xiaohongshu-mcp-nodejs",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "marketing"
+      ],
+      "risk": [
+        "tos-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Node.js MCP server for Xiaohongshu multi-account publishing and data collection.",
+      "compatibility": {
+        "claim": "The README mentions Node.js, Docker; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/ToDieOrNot/xiaohongshu-mcp-nodejs/blob/ba4defc35c93055ba4852a2d19383c6d645105aa/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "toeverything-affine": {
+      "title": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "category": "desktop-tools",
+      "kind": "repository",
+      "areas": [
+        "desktop",
+        "product-management",
+        "ux-design"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Local-first open-source workspace combining docs, whiteboards, and knowledge management.",
+      "compatibility": {
+        "claim": "The README mentions Node.js, Rust, Docker; shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/toeverything/AFFiNE/blob/724a9171d0dca9f02abe9a1f42571f0e3580cc3e/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "umami-software-umami": {
+      "title": "umami-software/umami",
+      "url": "https://github.com/umami-software/umami",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "data-analytics",
+        "marketing",
+        "cloud-infrastructure"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Privacy-focused, cookieless self-hosted web and product analytics.",
+      "compatibility": {
+        "claim": "The README mentions Node.js, Docker; shows installation through npm/npx, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/LICENSE"
+    },
+    "vercel-next-js": {
+      "title": "vercel/next.js",
+      "url": "https://github.com/vercel/next.js",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "fullstack"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Full-stack React framework for production web applications."
+    },
+    "vuejs-vitepress": {
+      "title": "vuejs/vitepress",
+      "url": "https://github.com/vuejs/vitepress",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Vite and Vue powered static site generator for technical documentation.",
+      "compatibility": {
+        "claim": "The README shows installation through prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/vuejs/vitepress/blob/82705dd4c47e349ca05fab497283b5fa618f43b7/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "MIT.",
+      "license_source": "https://github.com/vuejs/vitepress/blob/82705dd4c47e349ca05fab497283b5fa618f43b7/LICENSE"
+    },
+    "windmill-labs-windmill": {
+      "title": "windmill-labs/windmill",
+      "url": "https://github.com/windmill-labs/windmill",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "backend",
+        "devops"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Code-first self-hostable workflow engine, internal app builder, and AI agent orchestrator.",
+      "compatibility": {
+        "claim": "The README mentions Python, Node.js, Rust, Docker; shows installation through Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/windmill-labs/windmill/blob/8321de572d2dacda385decd5179e3004d09834f2/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "withastro-astro": {
+      "title": "withastro/astro",
+      "url": "https://github.com/withastro/astro",
+      "category": "rebuild-stack",
+      "kind": "repository",
+      "areas": [
+        "frontend",
+        "content-creation"
+      ],
+      "risk": [],
+      "reviewed": "2026-12-26",
+      "description": "Content-driven web framework with zero-JS-by-default islands architecture.",
+      "compatibility": {
+        "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
+        "source": "https://github.com/withastro/astro/blob/828cedfc8053dff8adc671cd2b62734de5cfa228/README.md",
+        "checked": "2026-12-26"
+      }
+    },
+    "wordpress-wordpress": {
+      "title": "WordPress/WordPress",
+      "url": "https://github.com/WordPress/WordPress",
+      "category": "content-media",
+      "kind": "repository",
+      "areas": [
+        "content-creation",
+        "frontend"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source content management system (Git mirror of WordPress core)."
+    },
+    "xpzouying-xiaohongshu-mcp": {
+      "title": "xpzouying/xiaohongshu-mcp",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "category": "agent-tooling",
+      "kind": "repository",
+      "areas": [
+        "ai-automation",
+        "marketing"
+      ],
+      "risk": [
+        "tos-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "MCP server for Xiaohongshu automation and content workflows.",
+      "compatibility": {
+        "claim": "The README mentions Windows, macOS, Linux; mentions Go, Docker; shows installation through npm/npx, Docker, prebuilt releases. Not tested by Workbench.",
+        "source": "https://github.com/xpzouying/xiaohongshu-mcp/blob/7f0fe84a319b66d4226d9a71373406b663ffe67c/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "Apache-2.0.",
+      "license_source": "https://github.com/xpzouying/xiaohongshu-mcp/blob/7f0fe84a319b66d4226d9a71373406b663ffe67c/LICENSE"
+    },
+    "zammad-zammad": {
+      "title": "zammad/zammad",
+      "url": "https://github.com/zammad/zammad",
+      "category": "other",
+      "kind": "repository",
+      "areas": [
+        "operations",
+        "sales"
+      ],
+      "risk": [
+        "licensing-check"
+      ],
+      "reviewed": "2026-12-26",
+      "description": "Open-source web-based helpdesk and customer support ticketing system.",
+      "compatibility": {
+        "claim": "The README mentions Docker. Not tested by Workbench.",
+        "source": "https://github.com/zammad/zammad/blob/fb5f344cd1705aab3059a6372c163ed6943666a9/README.md",
+        "checked": "2026-12-26"
+      },
+      "license": "AGPL-3.0.",
+      "license_source": "https://github.com/zammad/zammad/blob/fb5f344cd1705aab3059a6372c163ed6943666a9/LICENSE"
     }
   }
 }

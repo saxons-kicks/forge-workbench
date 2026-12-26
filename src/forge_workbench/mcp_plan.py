@@ -94,8 +94,12 @@ def mcp_plan(project, *, agent='claude', mcps=None, areas=None, windows=None, ap
         if not configured:
             raise ValueError('No selected MCP has a verified launch command; nothing to apply')
         plan = ManagedFilePlan(project, False)
-        plan.write(project / '.mcp.json', snippet)
-        managed = plan.finish()
+        try:
+            plan.write(project / '.mcp.json', snippet)
+            managed = plan.finish()
+        except BaseException:
+            plan.abort()
+            raise
         result['managed_files'] = managed
         result['applied'] = '.mcp.json' in managed['added'] or '.mcp.json' in managed['changed']
         if '.mcp.json' in managed['conflicting']:

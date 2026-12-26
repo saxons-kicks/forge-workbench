@@ -56,8 +56,10 @@ def run_curate(args, home, *, load_github, refresh_report):
             accepts += loaded['accept']
             rejects += loaded['reject']
         failures = 0
+        accepted_count = 0
         if accepts:
             batch = accept_references(accepts)
+            accepted_count = len(batch['accepted'])
             for key in batch['accepted']:
                 print(f'Accepted: {key}')
             for url, err in batch['errors']:
@@ -69,7 +71,7 @@ def run_curate(args, home, *, load_github, refresh_report):
             except ValueError as error:
                 failures += 1
                 print(f'Not rejected {entry.get("url")}: {error}', file=sys.stderr)
-        if accepts and failures < len(accepts):
+        if accepted_count > 0:
             print(f'Written: {write_document()}')
             if write_readme_counts():
                 print('README counts updated.')

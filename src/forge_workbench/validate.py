@@ -41,11 +41,25 @@ def _split_windows(command):
     while i < len(command):
         ch = command[i]
         if quote:
+            if quote == '"' and ch == '\\':
+                # CommandLineToArgvW rule: 2n backslashes before '"' yields n backslashes + closing quote;
+                # 2n+1 backslashes before '"' yields n backslashes + literal '"'.
+                run = 0
+                while i + run < len(command) and command[i + run] == '\\':
+                    run += 1
+                if i + run < len(command) and command[i + run] == '"':
+                    current.append('\\' * (run // 2))
+                    if run % 2 == 1:
+                        current.append('"')
+                    else:
+                        quote = None
+                    i += run + 1
+                    continue
+                current.append('\\' * run)
+                i += run
+                continue
             if ch == quote:
                 quote = None
-            elif quote == '"' and ch == '\\' and command[i + 1:i + 2] == '"':
-                current.append('"')
-                i += 1
             else:
                 current.append(ch)
         elif ch == '"' or (ch == "'" and not current):
@@ -117,9 +131,11 @@ def evaluate_evidence(project, evidence):
         reasons.append(f'HEAD moved from {recorded_head[:12]} to {current_head[:12]}')
     elif recorded_head and not current_head:
         reasons.append('Git revision is no longer readable')
+    elif not recorded_head and current_head:
+        reasons.append('Validation was recorded without a Git revision')
     if dirty and not evidence.get('working_tree_dirty'):
         reasons.append('working tree has uncommitted changes since validation')
-    elif dirty and evidence.get('working_tree_dirty'):
+    elif evidence.get('working_tree_dirty'):
         reasons.append('working tree was dirty during or after validation')
     return {
         'effective_status': 'stale' if reasons else evidence['status'],

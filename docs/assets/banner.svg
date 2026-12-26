@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Forge Workbench — Local-first bootstrap, continuity and capability intelligence for coding agents">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#161b2e"/>
+    </linearGradient>
+    <radialGradient id="glowAmber" cx="18%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="84%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="50%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="anvil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#bg)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#glowAmber)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#glowCyan)"/>
+
+  <!-- Top accent bar -->
+  <rect x="64" y="34" width="140" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Forge Anvil + Spark Emblem -->
+  <g transform="translate(68, 72)">
+    <rect x="0" y="0" width="148" height="148" rx="28" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+    <!-- Sparks -->
+    <polygon points="94,24 98,35 109,39 98,43 94,54 90,43 79,39 90,35" fill="#fbbf24"/>
+    <circle cx="116" cy="28" r="3.5" fill="#38bdf8"/>
+    <circle cx="68" cy="30" r="2.8" fill="#fb923c"/>
+    <!-- Stylized Anvil -->
+    <path d="M 30 74 L 116 74 L 116 86 C 116 94 106 98 96 98 L 88 98 L 96 116 L 112 116 L 112 124 L 36 124 L 36 116 L 52 116 L 60 98 L 48 98 C 36 98 26 88 24 78 L 30 74 Z" fill="url(#anvil)"/>
+    <!-- Terminal prompt chevron on anvil -->
+    <path d="M 52 82 L 60 88 L 52 94" fill="none" stroke="#0b1020" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="65" y1="94" x2="78" y2="94" stroke="#0b1020" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(248, 86)">
+    <text x="0" y="0" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.4">LOCAL-FIRST AGENT HARNESS &amp; CONTINUITY CLI</text>
+    <text x="0" y="54" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Forge Workbench</text>
+    <text x="0" y="92" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Transactional project bootstrap, zero-trust handoffs, polyglot impact maps &amp; offline search.</text>
+  </g>
+
+  <!-- Supported Agents Pills -->
+  <g transform="translate(248, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="84" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+    <circle cx="16" cy="15" r="4" fill="#38bdf8"/>
+    <text x="27" y="19.5" fill="#e2e8f0">Codex</text>
+
+    <rect x="94" y="0" width="128" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+    <circle cx="110" cy="15" r="4" fill="#fb923c"/>
+    <text x="121" y="19.5" fill="#e2e8f0">Claude Code</text>
+
+    <rect x="232" y="0" width="126" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+    <circle cx="248" cy="15" r="4" fill="#a78bfa"/>
+    <text x="259" y="19.5" fill="#e2e8f0">Antigravity</text>
+
+    <rect x="368" y="0" width="90" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+    <circle cx="384" cy="15" r="4" fill="#34d399"/>
+    <text x="395" y="19.5" fill="#e2e8f0">Hermes</text>
+
+    <rect x="468" y="0" width="118" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+    <circle cx="484" cy="15" r="4" fill="#fbbf24"/>
+    <text x="495" y="19.5" fill="#e2e8f0">OpenClaude</text>
+
+    <rect x="598" y="0" width="136" height="30" rx="15" fill="#0f293a" stroke="#0284c7"/>
+    <text x="615" y="19.5" fill="#7dd3fc">MCP Read-Only</text>
+  </g>
+
+  <!-- Bottom Strip -->
+  <line x1="64" y1="264" x2="1136" y2="264" stroke="#1e293b" stroke-width="1"/>
+  <g transform="translate(64, 290)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">
+    <text x="0" y="0">Python 3.10+ · PyYAML only</text>
+    <text x="255" y="0">·</text>
+    <text x="275" y="0">SHA-256 Rollback Manifest</text>
+    <text x="515" y="0">·</text>
+    <text x="535" y="0">SQLite FTS5 / Hybrid RRF</text>
+    <text x="770" y="0">·</text>
+    <text x="790" y="0">Zero Paid Providers · MIT</text>
+  </g>
+</svg>
