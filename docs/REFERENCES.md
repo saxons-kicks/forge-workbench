@@ -119,7 +119,7 @@ Areas: `ai-automation`
 | Cited by RAG_Techniques: [NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) | repository | ai-automation, backend | - | 2026-12-07 |
 | Cited by RAG_Techniques: [NirDiamant/Prompt_Engineering](https://github.com/NirDiamant/Prompt_Engineering) | repository | ai-automation, backend | - | 2026-12-07 |
 | Cited by VoltAgent/awesome-claude-code-subagents: [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents) | list | ai-automation | - | 2026-12-19 ([MIT.](https://github.com/VoltAgent/awesome-codex-subagents/blob/9abe3279a0aa4ee518381af800ca1062398f5433/LICENSE)) |
-| Cited by VoltAgent/awesome-codex-subagents: [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) | repository | ai-automation, backend | - | 2026-12-19 |
+| Cited by VoltAgent/awesome-codex-subagents: [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) | repository | ai-automation, backend | - | 2026-12-26 ([MIT](https://github.com/VoltAgent/voltagent/blob/856c0a415566993b8cd8032e8266ef459be7c6cc/LICENCE)) |
 | Cited by Yuan-ManX/ai-game-devtools: [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | repository | ai-automation, frontend | - | 2026-12-19 ([MIT.](https://github.com/langflow-ai/langflow/blob/28adacade959d86f06041b86154a5cdefc86b3f1/LICENSE)) |
 | Cited by Yuan-ManX/ai-game-devtools: [langgenius/dify](https://github.com/langgenius/dify) | repository | ai-automation, backend | licensing-check | 2026-12-19 |
 | Cited by ai-agents-for-beginners: [microsoft/edgeai-for-beginners](https://github.com/microsoft/edgeai-for-beginners) | course | ai-automation | - | 2026-12-07 ([MIT.](https://github.com/microsoft/edgeai-for-beginners/blob/39989b20f177581d1aed6458e0bde1be31cf0551/LICENSE)) |
@@ -218,7 +218,7 @@ Areas: `ai-automation`
 | Cited by awesome-selfhosted/awesome-selfhosted, llm-course: [langfuse/langfuse](https://github.com/langfuse/langfuse) | repository | cloud-infrastructure, ai-automation, data-analytics | - | 2026-12-07 |
 | Cited by awesome-webos: [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) | repository | frontend, ai-automation, mobile-app | - | 2026-12-07 ([MIT.](https://github.com/simbasjungles/free-my-tv/blob/7e07456fc3c249e0133bacd87a184e1a654127ba/LICENSE)) |
 | Cited by build-your-own-x: [DoctorWkt/acwj](https://github.com/DoctorWkt/acwj) | repository | ai-automation | licensing-check | 2026-12-07 ([GPL-3.0.](https://github.com/DoctorWkt/acwj/blob/84855ea20dcd2f300ba8e91951cf6aa1e7810225/LICENSE)) |
-| Cited by build-your-own-x: [langchain-ai/rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch) | repository | ai-automation | - | 2026-12-07 |
+| Cited by build-your-own-x: [langchain-ai/rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch) | repository | ai-automation | - | 2026-12-26 |
 | Cited by build-your-own-x: [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | repository | ai-automation, backend | - | 2026-12-07 |
 | Cited by build-your-own-x, practical-tutorials/project-based-learning: [ssloy/tinyrenderer](https://github.com/ssloy/tinyrenderer) | course | ai-automation, fullstack | - | 2026-12-07 |
 | Cited by claude-code-best-practice: [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | repository | ai-automation, product-management | - | 2026-12-08 |
@@ -249,7 +249,7 @@ Areas: `ai-automation`
 | Cited by runelay/awesome-agent-mcp: [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) | repository | ai-automation | - | 2026-12-23 ([Apache-2.0.](https://github.com/grafana/mcp-grafana/blob/bcf087c4fed4e91889d76d81a54f5e70d4884b42/LICENSE)) |
 | Cited by runelay/awesome-agent-mcp: [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) | repository | ai-automation, api-integration, cloud-infrastructure | - | 2026-12-23 ([MPL-2.0.](https://github.com/hashicorp/terraform-mcp-server/blob/5eceab4197f1baa9c3fecfbeb28c843d298c9c8d/LICENSE)) |
 | Cited by runelay/awesome-agent-mcp: [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | repository | ai-automation | - | 2026-12-23 ([Apache-2.0.](https://github.com/mongodb-js/mongodb-mcp-server/blob/f777a852348f1bc3a5a0c5fdedbf21853ced74ea/LICENSE)) |
-| Cited by runelay/awesome-agent-mcp: [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp) | repository | ai-automation | - | 2026-12-23 |
+| Cited by runelay/awesome-agent-mcp: [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp) | repository | ai-automation | - | 2026-12-26 ([MIT](https://github.com/tavily-ai/tavily-mcp/blob/96c25be5ff34aaaa80eab1fdb3e16128b818389c/LICENCE)) |
 | Cited by sickn33/agentic-awesome-skills, vinta/awesome-python: [unslothai/unsloth](https://github.com/unslothai/unsloth) | tool | ai-automation | - | 2026-12-08 ([Apache-2.0.](https://github.com/unslothai/unsloth/blob/c29f5bd7bb6fa74a24be62f1ddbaf5ba0795d560/LICENSE)) |
 | Cited by zhuyansen/awesome-claude-video-skills: [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | repository | content-creation, ai-automation | - | 2026-12-07 ([MIT.](https://github.com/alchaincyf/huashu-art-motion/blob/a6fccc853406f7e5ba844010098817ec31164ffd/LICENSE)) |
 | Cited by zhuyansen/awesome-claude-video-skills: [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | repository | content-creation, ai-automation | - | 2026-12-07 ([Apache-2.0.](https://github.com/EverMind-AI/Raven/blob/210bd3683ff5a752299c5c55f9d2eae7071bf218/LICENSE)) |
@@ -261,7 +261,7 @@ Areas: `ai-automation`
 | Code understanding: [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | repository | ai-automation | - | 2026-12-15 ([MIT.](https://github.com/KnowifyLab/Understand-Anything/blob/e9cf0198834776e2f63310cb4c160107a194d07b/LICENSE)) |
 | Computer/browser use: [agent-desktop](https://github.com/vercel-labs/agent-desktop) | repository | ai-automation, qa-testing | - | 2026-11-29 ([Apache-2.0.](https://github.com/vercel-labs/agent-desktop/blob/e3d65c25fd9a5271b6cbc0c98b7761a4815377c0/LICENSE)) |
 | Computer/browser use: [Lightpanda](https://github.com/lightpanda-io/browser) | repository | ai-automation, qa-testing | - | 2026-11-29 ([GNU AGPL v3 \(Lightpanda 1.0.6 browser code\)](https://github.com/lightpanda-io/browser/blob/1.0.6/LICENSE)) |
-| Computer/browser use: [oxylabs/web-api-mcp](https://github.com/oxylabs/web-api-mcp) | repository | ai-automation, api-integration | tos-check | - ([MIT.](https://github.com/oxylabs/web-api-mcp/blob/8792c5a3f652bf826c52fc8f94ef96088512ee0b/LICENSE)) |
+| Computer/browser use: [oxylabs/web-api-mcp](https://github.com/oxylabs/web-api-mcp) | repository | ai-automation, api-integration | tos-check | 2026-12-26 ([MIT.](https://github.com/oxylabs/web-api-mcp/blob/8792c5a3f652bf826c52fc8f94ef96088512ee0b/LICENSE)) |
 | Continuity and cost: [agent-second-brain](https://github.com/smixs/agent-second-brain) | repository | ai-automation | tos-check | 2026-12-19 ([MIT.](https://github.com/smixs/agent-second-brain/blob/7828ed62cf76aae87bee7f2660468ab88495cf3d/LICENSE)) |
 | Continuity and cost: [ai-memory](https://github.com/akitaonrails/ai-memory) | repository | ai-automation | - | 2026-11-29 ([MIT.](https://github.com/akitaonrails/ai-memory/blob/10acfdf10f48b0e787ebb74f9fab0d04dc53624e/LICENSE)) |
 | Continuity and cost: [billion-context](https://github.com/ranxianglei/billion-context) | repository | ai-automation | experimental | 2026-11-29 ([MIT as declared by the npm package manifest.](https://github.com/ranxianglei/billion-context/blob/ba038cd463b3a093e8dacb7a5ecc851c4a16a4ef/package.json)) |
@@ -270,13 +270,13 @@ Areas: `ai-automation`
 | Continuity and cost: [gbrain](https://github.com/garrytan/gbrain) | repository | ai-automation | - | 2026-11-29 ([MIT.](https://github.com/garrytan/gbrain/blob/aac04a4f9ecec0f54d14e77da35005c0ee4572f8/LICENSE)) |
 | Continuity and cost: [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) | guide | ai-automation | - | 2026-11-10 |
 | Continuity and cost: [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | repository | ai-automation | - | 2026-11-29 ([MIT.](https://github.com/microsoft/TokenEconomizer/blob/747b8016538c13da7ba9d455b89e5e6595bf5294/LICENSE)) |
-| Curated lists: [10 Claude Code plugins to install on day one \(X thread\)](https://x.com/yurshevv/status/2115880049379364982) | guide | ai-automation | - | - |
+| Curated lists: [10 Claude Code plugins to install on day one \(X thread\)](https://x.com/yurshevv/status/2115880049379364982) | guide | ai-automation | - | 2026-12-26 |
 | Curated lists: [awesome-claude-code](https://github.com/jqueryscript/awesome-claude-code) | list | ai-automation | - | 2026-11-29 ([CC0-1.0 for the directory repository.](https://github.com/jqueryscript/awesome-claude-code/blob/da84734dd1d77fbc669c69b6f96b0352473d7d94/LICENSE)) |
 | Curated lists: [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) | list | ai-automation | - | 2026-11-29 ([Apache-2.0 for the toolkit repository.](https://github.com/rohitg00/awesome-claude-code-toolkit/blob/ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9/LICENSE)) |
 | Curated lists: [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | list | ai-automation | - | 2026-11-29 ([Apache-2.0 for the repository.](https://github.com/Shubhamsaboo/awesome-llm-apps/blob/e1b69da564c5721a1baffade073ebad43c7a2403/LICENSE)) |
 | Curated lists: [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | list | ai-automation | - | 2026-11-29 ([MIT for the directory repository. Individual servers have their own terms.](https://github.com/punkpeye/awesome-mcp-servers/blob/27551f13dd8ae3929f1cdff66724e2e64e49da7f/LICENSE)) |
 | Curated lists: [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | list | ai-automation | - | 2026-11-29 ([MIT for the examples repository.](https://github.com/shanraisshan/claude-code-best-practice/blob/8baffc51d0f1d4721f81a8016e7bff68ea4661b5/LICENSE)) |
-| Curated lists: [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | repository | ai-automation | licensing-check | - ([AGPL-3.0.](https://github.com/elder-plinius/CL4R1T4S/blob/93a584765460c2fb0ad58380bba476f2149df138/LICENSE)) |
+| Curated lists: [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | repository | ai-automation | licensing-check | 2026-12-26 ([AGPL-3.0.](https://github.com/elder-plinius/CL4R1T4S/blob/93a584765460c2fb0ad58380bba476f2149df138/LICENSE)) |
 | Curated lists: [krillinai/awesome-opus-animation](https://github.com/krillinai/awesome-opus-animation) | list | content-creation, frontend | - | 2026-11-29 ([MIT for repository files. Linked third-party works and assets have their own terms.](https://github.com/krillinai/awesome-opus-animation/blob/d22b8d1379bc4a194fed2aee945e6e9e6bcb828a/README.md)) |
 | Design skills: [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | repository | ux-design, frontend | - | 2026-11-29 ([MIT.](https://github.com/alchaincyf/huashu-design/blob/v3.5.0/LICENSE)) |
 | Design skills: [Cocoon-AI/architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator) | repository | ux-design, frontend | - | 2026-11-29 ([MIT.](https://github.com/Cocoon-AI/architecture-diagram-generator/blob/4b9087d55268c79a935105439dbcd37b630fc3f3/LICENSE)) |
@@ -293,14 +293,13 @@ Areas: `ai-automation`
 | Harnesses: [hermes-agent](https://github.com/NousResearch/hermes-agent) | repository | ai-automation | - | 2026-11-29 ([MIT \(Hermes Agent 0.23.5 repository code\)](https://github.com/NousResearch/hermes-agent/blob/v0.23.5/LICENSE)) |
 | Harnesses: [jcode](https://github.com/1jehuang/jcode) | repository | ai-automation | - | 2026-11-29 ([MIT.](https://github.com/1jehuang/jcode/blob/093a9e70acf31465bad69a486a6350a5014c7cf1/LICENSE)) |
 | Harnesses: [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | repository | ai-automation, backend | - | 2026-11-28 ([MIT](https://github.com/langchain-ai/langchain/blob/master/LICENSE)) |
-| Harnesses: [langchain-ai/social-media-agent](https://github.com/langchain-ai/social-media-agent) | repository | ai-automation, marketing, content-creation | tos-check | 2026-11-29 ([MIT.](https://github.com/langchain-ai/social-media-agent/blob/3fa82d88507a375b768dbdf1fcb895b40b0bf1f1/LICENSE)) |
+| Harnesses: [langchain-ai/social-media-agent](https://github.com/langchain-ai/social-media-agent) | repository | ai-automation, marketing, content-creation | tos-check | 2026-12-26 ([MIT.](https://github.com/langchain-ai/social-media-agent/blob/3fa82d88507a375b768dbdf1fcb895b40b0bf1f1/LICENSE)) |
 | Harnesses: [opencode](https://github.com/anomalyco/opencode) | repository | ai-automation | - | 2026-11-28 ([MIT \(OpenCode 1.19.6\)](https://github.com/anomalyco/opencode/blob/v1.19.6/LICENSE)) |
 | Harnesses: [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids) | repository | ai-automation, desktop, browser-extension | experimental, tos-check | 2026-12-02 ([MIT.](https://github.com/totec448-spec/chat-on-steroids/blob/26db66a1392c5e8dc429f58565fc262a28198b56/LICENSE)) |
 | Motion and video generation: [cth9191/animate](https://github.com/cth9191/animate) | repository | ux-design, content-creation | - | 2026-11-29 ([MIT.](https://github.com/cth9191/animate/blob/7e5eb56feb2dd573f890e1b7b34748af43d58263/LICENSE)) |
 | Motion and video generation: [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | repository | content-creation, ai-automation | experimental | 2026-12-02 |
 | Motion and video generation: [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | repository | content-creation, ai-automation, frontend | - | 2026-12-02 ([MIT.](https://github.com/iart-ai/motion-skills/blob/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f/LICENSE)) |
 | Motion and video generation: [joeseesun/opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) | list | content-creation, ai-automation | - | 2026-12-19 |
-| Motion and video generation: [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | repository | content-creation, ai-automation | - | 2026-12-02 ([MIT.](https://github.com/kaomei/stickman-video-director/blob/c1f4dc68acae595e3858e1a70303513b7ba74339/LICENSE)) |
 | Motion and video generation: [konlu/story-studio](https://github.com/konlu/story-studio) | repository | content-creation, ai-automation | - | 2026-12-02 |
 | Motion and video generation: [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | repository | content-creation, ai-automation | - | 2026-12-02 |
 | Motion and video generation: [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | repository | content-creation, ai-automation | - | 2026-12-02 ([MIT.](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/LICENSE)) |
@@ -308,7 +307,7 @@ Areas: `ai-automation`
 | Motion and video generation: [studioigor/3d-animator-skill](https://github.com/studioigor/3d-animator-skill) | repository | ux-design, content-creation | - | 2026-11-29 ([MIT for the skill source. Bundled graphics use separately licensed fonts.](https://github.com/studioigor/3d-animator-skill/blob/16919e10713107df981f8a45c5ac850de41ebab4/README.md)) |
 | Motion and video generation: [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | repository | content-creation, ai-automation | - | 2026-12-02 ([MIT.](https://github.com/Vincentwei1021/mg-styles-15/blob/3d7fcf76ecfb6aabd5f7f8d07f7a6f9324278f1e/LICENSE)) |
 | Motion and video generation: [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) | repository | content-creation, ai-automation | - | 2026-12-02 |
-| Research skills: [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) | repository | marketing, ai-automation | tos-check | - ([MIT.](https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/LICENSE)) |
+| Research skills: [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) | repository | marketing, ai-automation | tos-check | 2026-12-26 ([MIT.](https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/LICENSE)) |
 | Research skills: [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) | repository | ai-automation | - | 2026-11-29 ([MIT.](https://github.com/LearningCircuit/local-deep-research/blob/6e4488233529c404e663121b764132d4b7399455/LICENSE)) |
 | Skill collections: [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | repository | ai-automation | - | 2026-11-29 ([MIT for the collection.](https://github.com/alirezarezvani/claude-skills/blob/d3cc4c620288c571a95efc898edc91f522acaa7f/LICENSE)) |
 | Skill collections: [anthropics/skills](https://github.com/anthropics/skills) | repository | ai-automation | - | 2026-11-29 ([Apache-2.0 for many examples and the DOCX, PDF, PPTX and XLSX skills in this revision. Check the individual skill&#x27;s license.](https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/README.md#about-this-repository)) |
@@ -349,10 +348,10 @@ Areas: `security`, `qa-testing`
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | tool | security, qa-testing, api-integration | authorized-only | 2026-11-17 ([Apache-2.0.](https://github.com/zaproxy/zaproxy/blob/92ae1689dbee1588dae92e023a58ec1154dbf124/LICENSE)) |
 | AI PR review: [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | repository | security, qa-testing | - | 2026-11-29 ([Apache-2.0.](https://github.com/alibaba/open-code-review/blob/main/LICENSE)) |
 | AI PR review: [opencodereview](https://github.com/BridgLabs/opencodereview) | repository | security, qa-testing | - | 2026-11-29 ([PolyForm Small Business License 1.0.0.](https://github.com/BridgLabs/opencodereview/blob/main/LICENSE)) |
-| Anti-AI reverse-engineering hardening: [BLA \(Blind LLM Agents\)](https://github.com/qybaihe/bla) | repository | security, reverse-engineering, desktop | experimental | - ([MIT.](https://github.com/qybaihe/bla/blob/0426d0c88d8530918f405f4f4aeab18e2455671f/LICENSE)) |
-| Audits and pentest automation: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | repository | security, qa-testing | - | - ([MIT.](https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/LICENSE)) |
-| Audits and pentest automation: [guardian-cli](https://github.com/zakirkun/guardian-cli) | repository | security, qa-testing | authorized-only | - |
-| Audits and pentest automation: [Shannon](https://github.com/KeygraphHQ/shannon) | repository | security, qa-testing | authorized-only | - ([AGPL-3.0.](https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/LICENSE)) |
+| Anti-AI reverse-engineering hardening: [BLA \(Blind LLM Agents\)](https://github.com/qybaihe/bla) | repository | security, reverse-engineering, desktop | experimental | 2026-12-26 ([MIT.](https://github.com/qybaihe/bla/blob/0426d0c88d8530918f405f4f4aeab18e2455671f/LICENSE)) |
+| Audits and pentest automation: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | repository | security, qa-testing | - | 2026-12-26 ([MIT.](https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/LICENSE)) |
+| Audits and pentest automation: [guardian-cli](https://github.com/zakirkun/guardian-cli) | repository | security, qa-testing | authorized-only | 2026-12-26 |
+| Audits and pentest automation: [Shannon](https://github.com/KeygraphHQ/shannon) | repository | security, qa-testing | authorized-only | 2026-12-26 ([AGPL-3.0.](https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/LICENSE)) |
 | Cited by Hack-with-Github/Awesome-Hacking: [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | guide | security | - | 2026-12-19 ([CC-BY-SA-4.0.](https://github.com/OWASP/CheatSheetSeries/blob/560f4909c65fd272ee04b6c4e4b4c0c94e87f108/LICENSE.md)) |
 | Cited by Hack-with-Github/Awesome-Hacking, trimstray/the-book-of-secret-knowledge (+1): [analysis-tools-dev/static-analysis](https://github.com/analysis-tools-dev/static-analysis) | list | security, qa-testing | - | 2026-12-19 ([MIT.](https://github.com/analysis-tools-dev/static-analysis/blob/e3d50ece11ce17fc0a2600f13084a1b466d54a56/LICENSE)) |
 | Cited by ai-agents-for-beginners: [microsoft/Security-101](https://github.com/microsoft/Security-101) | repository | ai-automation, security | - | 2026-12-07 ([CC0-1.0.](https://github.com/microsoft/Security-101/blob/b0a31ff7ebb9983d24bcdc6a38a4d008e6e89d0c/LICENSE)) |
@@ -394,7 +393,7 @@ Areas: `reverse-engineering`, `decompilation`
 | Cited by awesome-reverse-engineering (morluto), Awesome-REA: [capstone-engine/capstone](https://github.com/capstone-engine/capstone) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
 | Cited by awesome-reverse-engineering (morluto), Awesome-REA: [fkie-cad/FACT_core](https://github.com/fkie-cad/FACT_core) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 ([GPL-3.0.](https://github.com/fkie-cad/FACT_core/blob/7d44d7c3fb8e834b9ac1c9b266f96c7318c47bfe/LICENSE)) |
 | Cited by awesome-reverse-engineering (morluto), Awesome-REA: [GDRETools/gdsdecomp](https://github.com/GDRETools/gdsdecomp) | repository | reverse-engineering | - | 2026-12-07 ([MIT.](https://github.com/GDRETools/gdsdecomp/blob/e2780fcc73ab14083967d3945e513d1f6af1dbd0/LICENSE)) |
-| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [GlasgowEmbedded/glasgow](https://github.com/GlasgowEmbedded/glasgow) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
+| Cited by awesome-reverse-engineering (morluto), Awesome-REA: [GlasgowEmbedded/glasgow](https://github.com/GlasgowEmbedded/glasgow) | repository | reverse-engineering, decompilation | - | 2026-12-26 ([0BSD](https://github.com/GlasgowEmbedded/glasgow/blob/dea426cd629db21d567ed5848f4a2f2320ba2c26/LICENSE-0BSD.txt)) |
 | Cited by awesome-reverse-engineering (morluto), Awesome-REA: [google/bindiff](https://github.com/google/bindiff) | repository | reverse-engineering, decompilation | - | 2026-12-07 ([Apache-2.0.](https://github.com/google/bindiff/blob/1f0db7e6ed3087de66f327cd21c0c59d72f7fd05/LICENSE)) |
 | Cited by awesome-reverse-engineering (morluto), Awesome-REA: [greatscottgadgets/packetry](https://github.com/greatscottgadgets/packetry) | repository | reverse-engineering, decompilation | - | 2026-12-07 ([BSD-3-Clause.](https://github.com/greatscottgadgets/packetry/blob/f63dc4a893e9f33649372229d36c8297e6c004d5/LICENSE)) |
 | Cited by awesome-reverse-engineering (morluto), Awesome-REA: [joxeankoret/diaphora](https://github.com/joxeankoret/diaphora) | repository | reverse-engineering, decompilation | licensing-check | 2026-12-07 ([AGPL-3.0.](https://github.com/joxeankoret/diaphora/blob/fcd7bdffb05b91951b5b56a5fb368b52964354f5/LICENSE)) |
@@ -413,16 +412,16 @@ Areas: `reverse-engineering`, `decompilation`
 | Cited by awesome-reverse-engineering (morluto), trimstray/the-book-of-secret-knowledge: [VirusTotal/yara](https://github.com/VirusTotal/yara) | repository | reverse-engineering, decompilation | authorized-only | 2026-12-07 ([BSD-3-Clause.](https://github.com/VirusTotal/yara/blob/4d25502506a3681f85ca7f281324878654512484/COPYING)) |
 | Cited by awesome-reversing, reverse-engineering (wtsxDev): [Rurik/Noriben](https://github.com/Rurik/Noriben) | repository | reverse-engineering, decompilation | - | 2026-12-07 |
 | Cited by awesome-reversing, reverse-engineering (wtsxDev): [vivisect/vivisect](https://github.com/vivisect/vivisect) | repository | reverse-engineering, decompilation | - | 2026-12-07 ([Apache-2.0.](https://github.com/vivisect/vivisect/blob/66c93f0c1caa949434b9b1ba8bb64c8bad0eb3d9/LICENSE.txt)) |
-| Example rebuilds: [dx-ball](https://github.com/N0zoM1z0/dx-ball) | repository | reverse-engineering, decompilation | - | - ([MIT.](https://github.com/N0zoM1z0/dx-ball/blob/d58af823627219c141c60b8f328acb01960e0ad8/LICENSE)) |
-| Example rebuilds: [rec-rs](https://github.com/michaelshimeles/rec-rs) | repository | reverse-engineering, decompilation | - | - ([Apache-2.0.](https://github.com/michaelshimeles/rec-rs/blob/3969027b70589bb0254566daa242fb9d93d10ed9/LICENSE-MIT)) |
-| Game modding: [decomp.wtf](https://github.com/i12bp8/decomp.wtf) | repository | reverse-engineering, decompilation | - | - ([MIT.](https://github.com/i12bp8/decomp.wtf/blob/575b4a30ed481ff5497dfb9ce4f599368a95a04a/LICENSE)) |
-| Game modding: [universal-modder](https://github.com/rehan-remade/universal-modder) | repository | reverse-engineering, decompilation | - | - ([MIT.](https://github.com/rehan-remade/universal-modder/blob/a34eae75732d7fd5e7810abde188063e72829525/LICENSE)) |
+| Example rebuilds: [dx-ball](https://github.com/N0zoM1z0/dx-ball) | repository | reverse-engineering, decompilation | - | 2026-12-26 ([MIT.](https://github.com/N0zoM1z0/dx-ball/blob/d58af823627219c141c60b8f328acb01960e0ad8/LICENSE)) |
+| Example rebuilds: [rec-rs](https://github.com/michaelshimeles/rec-rs) | repository | reverse-engineering, decompilation | - | 2026-12-26 ([Apache-2.0.](https://github.com/michaelshimeles/rec-rs/blob/3969027b70589bb0254566daa242fb9d93d10ed9/LICENSE-MIT)) |
+| Game modding: [decomp.wtf](https://github.com/i12bp8/decomp.wtf) | repository | reverse-engineering, decompilation | - | 2026-12-26 ([MIT.](https://github.com/i12bp8/decomp.wtf/blob/575b4a30ed481ff5497dfb9ce4f599368a95a04a/LICENSE)) |
+| Game modding: [universal-modder](https://github.com/rehan-remade/universal-modder) | repository | reverse-engineering, decompilation | - | 2026-12-26 ([MIT.](https://github.com/rehan-remade/universal-modder/blob/a34eae75732d7fd5e7810abde188063e72829525/LICENSE)) |
 | REA ecosystem: [Awesome-REA](https://github.com/reacher-z/Awesome-REA) | list | reverse-engineering, decompilation | - | 2026-12-19 ([MIT.](https://github.com/reacher-z/Awesome-REA/blob/fec47cfc145242b5d30ef278c121df046f403cb1/LICENSE)) |
 | REA ecosystem: [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | list | reverse-engineering, decompilation | - | 2026-12-19 ([CC0-1.0.](https://github.com/AIshihzong/awesome-reverse-engineer-anything/blob/e3ce461bbc7d802913f7f7ab8a25d531e8745384/LICENSE)) |
-| REA ecosystem: [leanrea](https://github.com/aicodeking/leanrea) | repository | reverse-engineering, decompilation | - | - ([MIT.](https://github.com/aicodeking/leanrea/blob/09ba4aa0217f82cd880f855a60b877f59f39b22b/LICENSE)) |
-| REA ecosystem: [rea](https://github.com/morluto/rea) | repository | reverse-engineering, decompilation | - | - ([MIT.](https://github.com/morluto/rea/blob/4435e566a4398b0aaa1aea06da9c31595b92ef7f/LICENSE)) |
-| REA ecosystem: [rea-lab](https://github.com/pablodiazjorge/rea-lab) | repository | reverse-engineering, decompilation | - | - ([MIT.](https://github.com/pablodiazjorge/rea-lab/blob/857660602d9eb2bb4f123d77b048298c7fc30434/LICENSE)) |
-| REA ecosystem: [REA-Prompts](https://github.com/JoasASantos/REA-Prompts) | repository | reverse-engineering, decompilation | - | - ([MIT.](https://github.com/JoasASantos/REA-Prompts/blob/9756618f25af1920c8965f8969820eed22247936/LICENSE)) |
+| REA ecosystem: [leanrea](https://github.com/aicodeking/leanrea) | repository | reverse-engineering, decompilation | - | 2026-12-26 ([MIT.](https://github.com/aicodeking/leanrea/blob/09ba4aa0217f82cd880f855a60b877f59f39b22b/LICENSE)) |
+| REA ecosystem: [rea](https://github.com/morluto/rea) | repository | reverse-engineering, decompilation | - | 2026-12-26 ([MIT.](https://github.com/morluto/rea/blob/4435e566a4398b0aaa1aea06da9c31595b92ef7f/LICENSE)) |
+| REA ecosystem: [rea-lab](https://github.com/pablodiazjorge/rea-lab) | repository | reverse-engineering, decompilation | - | 2026-12-26 ([MIT.](https://github.com/pablodiazjorge/rea-lab/blob/857660602d9eb2bb4f123d77b048298c7fc30434/LICENSE)) |
+| REA ecosystem: [REA-Prompts](https://github.com/JoasASantos/REA-Prompts) | repository | reverse-engineering, decompilation | - | 2026-12-26 ([MIT.](https://github.com/JoasASantos/REA-Prompts/blob/9756618f25af1920c8965f8969820eed22247936/LICENSE)) |
 
 ## LLM learning and local models
 
@@ -450,7 +449,7 @@ Areas: `ai-automation`
 | [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) | repository | ai-automation | experimental | 2026-12-19 ([MIT.](https://github.com/vanwayplus/open_solved_jepa/blob/83d3af6bd679f65f5573591074dbd1e550533523/LICENSE)) |
 | [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | guide | ai-automation | - | 2026-12-26 ([MIT.](https://github.com/walkinglabs/learn-harness-engineering/blob/fe2c4ebd2010aa877b504e141437729296c934e8/LICENSE)) |
 | Cited by ComposioHQ/awesome-claude-skills, awesome-claude-code: [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) | guide | ai-automation | - | 2026-12-19 |
-| Cited by Yuan-ManX/ai-game-devtools: [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) | repository | ai-automation | licensing-check | 2026-12-19 |
+| Cited by Yuan-ManX/ai-game-devtools: [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) | repository | ai-automation | licensing-check | 2026-12-26 ([MIT](https://github.com/deepseek-ai/DeepSeek-V3/blob/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/LICENSE-CODE)) |
 | Cited by build-your-own-x: [rasbt/reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) | course | ai-automation | - | 2026-12-19 ([Apache-2.0.](https://github.com/rasbt/reasoning-from-scratch/blob/4a43236459670b92989a5771a9ca31c506ab0c9c/LICENSE)) |
 | Cited by hesreallyhim/awesome-claude-code, awesome-claude-code: [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | course | ai-automation | - | 2026-12-19 ([MIT.](https://github.com/shareAI-lab/learn-claude-code/blob/448c75bb596917ad196cc1fb7558f459c5c50fdd/LICENSE)) |
 | Cited by hesreallyhim/awesome-claude-code, awesome-claude-code (+1): [zebbern/claude-code-guide](https://github.com/zebbern/claude-code-guide) | guide | ai-automation | - | 2026-12-19 ([MIT.](https://github.com/zebbern/claude-code-guide/blob/45fa078aff0dd83580d3f09c902c080df8f6a313/LICENSE)) |
@@ -493,7 +492,7 @@ Areas: `content-creation`, `marketing`
 | [browser-use/video-use](https://github.com/browser-use/video-use) | repository | content-creation, ai-automation | experimental | 2026-11-29 ([MIT.](https://github.com/browser-use/video-use/blob/main/LICENSE)) |
 | [CCpt5/ComfyUI-H3AltAngle](https://github.com/CCpt5/ComfyUI-H3AltAngle) | repository | content-creation, ai-automation | experimental | 2026-12-26 ([MIT.](https://github.com/CCpt5/ComfyUI-H3AltAngle/blob/874e80303cafa5234d27cdb761946c459768c115/LICENSE)) |
 | [chr15m/jsfxr](https://github.com/chr15m/jsfxr) | repository | content-creation, frontend, game-modding | - | 2026-12-19 ([Unlicense.](https://github.com/chr15m/jsfxr/blob/b7b6aa27d62f8f356db267276bf54b451555c49d/UNLICENSE)) |
-| [clonechat](https://github.com/felipeadeildo/clonechat) | repository | content-creation | tos-check, licensing-check | - |
+| [clonechat](https://github.com/felipeadeildo/clonechat) | repository | content-creation | tos-check, licensing-check | 2026-12-26 |
 | [cnr-isti-vclab/PyMeshLab](https://github.com/cnr-isti-vclab/PyMeshLab) | repository | content-creation, backend | - | 2026-12-23 ([GPL-3.0.](https://github.com/cnr-isti-vclab/PyMeshLab/blob/9c30334547750bcbe7126278b16739349643d04b/LICENSE)) |
 | [cobalt](https://cobalt.tools/) | tool | content-creation | licensing-check, tos-check | 2026-11-28 |
 | [coqui-ai/TTS](https://github.com/coqui-ai/TTS) | repository | content-creation, ai-automation | licensing-check | 2026-12-19 ([MPL-2.0.](https://github.com/coqui-ai/TTS/blob/dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e/LICENSE.txt)) |
@@ -506,7 +505,7 @@ Areas: `content-creation`, `marketing`
 | [devanshutak25/3d-resources](https://github.com/devanshutak25/3d-resources) | list | content-creation, game-modding | - | 2026-12-15 ([CC0-1.0.](https://github.com/devanshutak25/3d-resources/blob/68ea3a7ee1d281041a6d9fbaf739f7e375326ae3/LICENSE)) |
 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | repository | content-creation, frontend | - | 2026-12-23 ([MIT.](https://github.com/dmtrKovalenko/fframes/blob/71b9259bdeb19c673afcd8266881d732e29ff6d9/LICENSE.txt)) |
 | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | repository | content-creation, ai-automation, frontend | - | 2026-12-19 ([MIT.](https://github.com/doorlessai/explainer-video/blob/94d8889b0caa869d4d901c31a4327c115c728095/LICENSE)) |
-| [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) | repository | content-creation, ai-automation | - | 2026-12-15 ([MIT.](https://github.com/doorlessai/stickman-video-director/blob/4c7e8c091991fc2d403b3a748ba16e6aca305898/LICENSE)) |
+| [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) | repository | content-creation, ai-automation | - | 2026-12-26 ([MIT.](https://github.com/doorlessai/stickman-video-director/blob/4c7e8c091991fc2d403b3a748ba16e6aca305898/LICENSE)) |
 | [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) | repository | content-creation, marketing | tos-check | 2026-12-26 ([MIT.](https://github.com/dreammis/social-auto-upload/blob/ea113097bd14956975129f0008ecccd221d02218/LICENSE)) |
 | [EatTheFuture/camera_shakify](https://github.com/EatTheFuture/camera_shakify) | repository | content-creation | - | 2026-12-23 |
 | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | repository | content-creation, ai-automation, game-modding | - | 2026-12-19 ([MIT.](https://github.com/EL4CTEO/blender-skills/blob/ab56338e2c785a959d99fbaf31424e3dbae301fd/LICENSE)) |
@@ -577,7 +576,7 @@ Areas: `content-creation`, `marketing`
 | [modelscope/FunClip](https://github.com/modelscope/FunClip) | tool | content-creation, ai-automation | - | 2026-12-08 ([MIT.](https://github.com/modelscope/FunClip/blob/f77efa78eb503e0783fe98bb8c116afc8dae9f38/LICENSE)) |
 | [Mort1d/motion-graphics-skills](https://github.com/Mort1d/motion-graphics-skills) | repository | content-creation, ai-automation | - | 2026-12-23 |
 | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | repository | content-creation, frontend | - | 2026-11-29 ([MIT \(Motion Canvas 3.17.2 repository code\).](https://github.com/motion-canvas/motion-canvas/blob/v3.17.2/LICENSE)) |
-| [MTG/essentia](https://github.com/MTG/essentia) | repository | content-creation, data-analytics, backend | licensing-check | 2026-12-19 |
+| [MTG/essentia](https://github.com/MTG/essentia) | repository | content-creation, data-analytics, backend | licensing-check | 2026-12-26 ([AGPL-3.0](https://github.com/MTG/essentia/blob/df27f949d7827a43b4afc216fd5c788454b0f8a4/COPYING.txt)) |
 | [mtytel/vital](https://github.com/mtytel/vital) | tool | content-creation, desktop | licensing-check | 2026-12-19 ([GPL-3.0.](https://github.com/mtytel/vital/blob/636ca0ef517a4db087a6a08a6a8a5e704e21f836/LICENSE)) |
 | [musescore/MuseScore](https://github.com/musescore/MuseScore) | tool | content-creation, desktop | licensing-check | 2026-12-19 |
 | [mylxsw/cinematic-video-skill](https://github.com/mylxsw/cinematic-video-skill) | repository | content-creation, ai-automation | experimental | 2026-11-29 ([MIT.](https://github.com/mylxsw/cinematic-video-skill/blob/main/LICENSE)) |
@@ -634,7 +633,7 @@ Areas: `content-creation`, `marketing`
 | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | repository | content-creation, ai-automation | - | 2026-11-29 ([MIT.](https://github.com/zenstory-ai/drama-skills/blob/main/LICENSE)) |
 | [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | repository | content-creation, ai-automation | licensing-check | 2026-12-19 ([MIT.](https://github.com/zhenbai123/GPT-code-video-skills/blob/ef323efe68a14e215307f067cc45782fcab9a279/LICENSE)) |
 | [Zyphra/ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) | repository | content-creation, ai-automation | licensing-check | 2026-11-29 ([MIT for the repository source.](https://github.com/Zyphra/ZONOS3-Mini/blob/main/LICENSE)) |
-| Android/TV: [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | repository | mobile-app | tos-check | - ([GPL-3.0.](https://github.com/TeamNewPipe/NewPipe/blob/a3e8fdeb0857f5854963a9ece9c3f099d78fc088/LICENSE)) |
+| Android/TV: [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | repository | mobile-app | tos-check | 2026-12-26 ([GPL-3.0.](https://github.com/TeamNewPipe/NewPipe/blob/a3e8fdeb0857f5854963a9ece9c3f099d78fc088/LICENSE)) |
 | Audio and speech: [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | repository | content-creation, ai-automation | - | 2026-12-02 ([MIT.](https://github.com/ACE-Music/ACE-Step-1.5/blob/ca1e85fe9430179831e6bc6be790c332190a3866/LICENSE)) |
 | Audio and speech: [audacity/audacity](https://github.com/audacity/audacity) | repository | content-creation | - | 2026-11-29 ([GPL-3.0 by default for project source, with file-specific exceptions and separate documentation terms.](https://github.com/audacity/audacity/blob/Audacity-4.0.2/LICENSE.txt)) |
 | Audio and speech: [csteinmetz1/pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) | repository | content-creation | - | 2026-11-29 ([MIT \(pyloudnorm 0.2.0 code\).](https://github.com/csteinmetz1/pyloudnorm/blob/v0.2.0/LICENSE)) |
@@ -646,11 +645,11 @@ Areas: `content-creation`, `marketing`
 | Audio and speech: [librosa/librosa](https://github.com/librosa/librosa) | repository | content-creation | - | 2026-11-29 ([ISC \(librosa 1.0.1 code\).](https://github.com/librosa/librosa/blob/1.0.1/LICENSE.md)) |
 | Audio and speech: [m-bain/whisperX](https://github.com/m-bain/whisperX) | repository | content-creation | - | 2026-11-29 ([BSD-2-Clause.](https://github.com/m-bain/whisperX/blob/v3.8.6/LICENSE)) |
 | Audio and speech: [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) | repository | content-creation, ai-automation | - | 2026-12-02 ([Apache-2.0.](https://github.com/multimodal-art-projection/YuE/blob/1116bea76032bee5668e5f097294d082fa0b84f0/LICENSE)) |
-| Audio and speech: [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) | repository | content-creation | tos-check | - ([MIT.](https://github.com/myshell-ai/OpenVoice/blob/74a1d147b17a8c3092dd5430504bd83ef6c7eb23/LICENSE)) |
+| Audio and speech: [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) | repository | content-creation | tos-check | 2026-12-26 ([MIT.](https://github.com/myshell-ai/OpenVoice/blob/74a1d147b17a8c3092dd5430504bd83ef6c7eb23/LICENSE)) |
 | Audio and speech: [open-mmlab/Amphion](https://github.com/open-mmlab/Amphion) | repository | content-creation, ai-automation | - | 2026-12-02 ([MIT.](https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/LICENSE)) |
 | Audio and speech: [openai/whisper](https://github.com/openai/whisper) | repository | content-creation | - | 2026-11-28 ([MIT \(code and released model weights\)](https://github.com/openai/whisper/blob/v20250625/README.md#license)) |
 | Audio and speech: [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio) | repository | content-creation | - | 2026-11-29 ([MIT for the library source.](https://github.com/pyannote/pyannote-audio/blob/4.1.1/LICENSE)) |
-| Audio and speech: [RVC — retrieval-based voice conversion WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | repository | content-creation | tos-check | - ([MIT.](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/81eed5e8f68b6bed1789f682fe78cdd324495afc/LICENSE)) |
+| Audio and speech: [RVC — retrieval-based voice conversion WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | repository | content-creation | tos-check | 2026-12-26 ([MIT.](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/81eed5e8f68b6bed1789f682fe78cdd324495afc/LICENSE)) |
 | Audio and speech: [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy) | repository | content-creation, ai-automation | - | 2026-11-29 ([Apache-2.0.](https://github.com/souzatharsis/podcastfy/blob/main/LICENSE)) |
 | Audio and speech: [spotify/basic-pitch](https://github.com/spotify/basic-pitch) | repository | content-creation | - | 2026-11-29 ([Apache-2.0 \(Basic Pitch 0.4.0 repository code\).](https://github.com/spotify/basic-pitch/blob/v0.4.0/LICENSE)) |
 | Audio and speech: [spotify/pedalboard](https://github.com/spotify/pedalboard) | repository | content-creation | - | 2026-11-29 ([GPL-3.0 for project code.](https://github.com/spotify/pedalboard/blob/v0.9.26/LICENSE)) |
@@ -668,27 +667,26 @@ Areas: `content-creation`, `marketing`
 | Cited by joeseesun/opus-video-prompts: [riba2534/claude-opus-5-5-demo](https://github.com/riba2534/claude-opus-5-5-demo) | repository | content-creation, ai-automation | - | 2026-12-07 |
 | Cited by joeseesun/opus-video-prompts, zhuyansen/awesome-claude-video-skills: [JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo) | repository | content-creation, ai-automation | - | 2026-12-07 |
 | Cited by joeseesun/opus-video-prompts, zhuyansen/awesome-claude-video-skills: [opusvideo/awesome-claude-video](https://github.com/opusvideo/awesome-claude-video) | list | content-creation, ai-automation | - | 2026-12-19 |
-| Downloads/media: [OpenSelena/libreget](https://github.com/OpenSelena/libreget) | repository | content-creation | tos-check, licensing-check | - ([GPL-3.0.](https://github.com/OpenSelena/libreget/blob/a8aacc771a0ea28a92687b978efc6b3b8552b849/LICENSE)) |
-| Media and file utilities: [AnyConv](https://anyconv.com/) | site | content-creation | - | - |
+| Downloads/media: [OpenSelena/libreget](https://github.com/OpenSelena/libreget) | repository | content-creation | tos-check, licensing-check | 2026-12-26 ([GPL-3.0.](https://github.com/OpenSelena/libreget/blob/a8aacc771a0ea28a92687b978efc6b3b8552b849/LICENSE)) |
+| Media and file utilities: [AnyConv](https://anyconv.com/) | site | content-creation | - | 2026-12-26 |
 | Media and file utilities: [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) | repository | content-creation | - | 2026-11-29 ([MIT.](https://github.com/chidiwilliams/buzz/blob/v1.4.5/LICENSE)) |
-| Media and file utilities: [ClipConverter](https://www.clipconverter.cc/) | site | content-creation | tos-check | - |
+| Media and file utilities: [ClipConverter](https://www.clipconverter.cc/) | site | content-creation | tos-check | 2026-12-26 |
 | Media and file utilities: [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | repository | content-creation, ai-automation | - | 2026-11-29 ([GNU GPL v3 \(ComfyUI repository code\)](https://github.com/Comfy-Org/ComfyUI/blob/master/LICENSE)) |
 | Media and file utilities: [danielgatis/rembg](https://github.com/danielgatis/rembg) | repository | content-creation, ux-design | - | 2026-11-29 ([MIT.](https://github.com/danielgatis/rembg/blob/v2.0.88/LICENSE.txt)) |
 | Media and file utilities: [fknt-dev/zimatise_docs](https://github.com/fknt-dev/zimatise_docs) | repository | content-creation | - | 2026-11-29 ([MIT for the documentation repository.](https://github.com/fknt-dev/zimatise_docs/blob/main/LICENSE)) |
-| Media and file utilities: [Imagy poster print](https://imagy.app/pt/print-image-on-multiple-pages/) | site | content-creation | - | - |
+| Media and file utilities: [Imagy poster print](https://imagy.app/pt/print-image-on-multiple-pages/) | site | content-creation | - | 2026-12-26 |
 | Media and file utilities: [jsvine/pdfplumber](https://github.com/jsvine/pdfplumber) | repository | data-engineering, data-analytics | - | 2026-11-28 ([MIT](https://github.com/jsvine/pdfplumber/blob/stable/LICENSE.txt)) |
-| Media and file utilities: [MP3Cut](https://mp3cut.net/) | site | content-creation | - | - |
-| Media and file utilities: [Myinstants](https://www.myinstants.com/) | site | content-creation | - | - |
+| Media and file utilities: [MP3Cut](https://mp3cut.net/) | site | content-creation | - | 2026-12-26 |
+| Media and file utilities: [Myinstants](https://www.myinstants.com/) | site | content-creation | - | 2026-12-26 |
 | Media and file utilities: [ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | repository | content-creation, data-engineering | - | 2026-11-28 ([MPL-2.0 \(core program\)](https://github.com/ocrmypdf/OCRmyPDF/blob/v17.14.2/LICENSES/MPL-2.0.txt)) |
-| Media and file utilities: [Rasterbator](https://posterizer.online/rasterbator/) | site | content-creation | - | - |
-| Media and file utilities: [Remove.bg](https://www.remove.bg/) | site | content-creation | - | - |
-| Media and file utilities: [Scribd Downloader](https://scribd.vdownloaders.com/) | site | content-creation | tos-check | - |
-| Media and file utilities: [SlideSaver](https://slidesaver.app/) | site | content-creation | tos-check | - |
-| Media and file utilities: [Smallpdf](https://smallpdf.com/) | site | content-creation | - | - |
+| Media and file utilities: [Rasterbator](https://posterizer.online/rasterbator/) | site | content-creation | - | 2026-12-26 |
+| Media and file utilities: [Remove.bg](https://www.remove.bg/) | site | content-creation | - | 2026-12-26 |
+| Media and file utilities: [Scribd Downloader](https://scribd.vdownloaders.com/) | site | content-creation | tos-check | 2026-12-26 |
+| Media and file utilities: [Smallpdf](https://smallpdf.com/) | site | content-creation | - | 2026-12-26 |
 | Media and file utilities: [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | repository | data-engineering, ai-automation | - | 2026-11-28 ([Apache-2.0 \(local Python library\)](https://github.com/Unstructured-IO/unstructured/blob/main/LICENSE.md)) |
 | Media and file utilities: [upscayl/upscayl](https://github.com/upscayl/upscayl) | repository | content-creation | - | 2026-11-29 ([AGPL-3.0.](https://github.com/upscayl/upscayl/blob/v2.15.0/LICENSE)) |
-| Media and file utilities: [Watch2Gether](https://w2g.tv/) | site | content-creation | - | - |
-| Media and file utilities: [Y2meta](https://y2meta.is/) | site | content-creation | tos-check | - |
+| Media and file utilities: [Watch2Gether](https://w2g.tv/) | site | content-creation | - | 2026-12-26 |
+| Media and file utilities: [Y2meta](https://y2meta.is/) | site | content-creation | tos-check | 2026-12-26 |
 | Media and scientific libraries: [allenai/olmocr](https://github.com/allenai/olmocr) | repository | data-engineering, ai-automation | - | 2026-11-28 ([Apache-2.0 \(toolkit\)](https://github.com/allenai/olmocr/blob/main/LICENSE)) |
 | Media and scientific libraries: [datalab-to/surya](https://github.com/datalab-to/surya) | repository | data-engineering, ai-automation | licensing-check | 2026-11-29 ([Apache-2.0 for project code. Model weights use a separate modified AI Pubs Open Rail-M license.](https://github.com/datalab-to/surya/blob/master/README.md#commercial-usage)) |
 | Media and scientific libraries: [docling-project/docling](https://github.com/docling-project/docling) | repository | data-engineering, ai-automation | - | 2026-11-28 ([MIT \(codebase\). Individual models have their own licenses.](https://github.com/docling-project/docling/blob/main/LICENSE)) |
@@ -702,8 +700,8 @@ Areas: `content-creation`, `marketing`
 | Media and scientific libraries: [python-pillow/Pillow](https://github.com/python-pillow/Pillow) | repository | content-creation | - | 2026-11-29 ([MIT-CMU \(Pillow 13.0.0 library code\)](https://github.com/python-pillow/Pillow/blob/13.0.0/LICENSE)) |
 | Media and scientific libraries: [scipy/scipy](https://github.com/scipy/scipy) | repository | content-creation | - | 2026-11-29 ([BSD-3-Clause \(SciPy 1.18.1 code\).](https://github.com/scipy/scipy/blob/v1.18.1/LICENSE.txt)) |
 | Motion and video generation: [Agents365-ai/video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) | repository | content-creation, ai-automation | - | 2026-12-02 ([MIT.](https://github.com/Agents365-ai/video-podcast-maker/blob/148c0c3608f1019039e50c2523989a8bc350e2cb/LICENSE)) |
-| Motion and video generation: [Build your own AI production studio \(X thread\)](https://x.com/francescoinweb3/status/2108882188624121896) | guide | content-creation, ai-automation | - | - |
-| Motion and video generation: [Building a 2.5D motion studio with Opus 5 \(X thread\)](https://x.com/Y0urDumble/status/2115164938884862375) | guide | content-creation, ai-automation | - | - |
+| Motion and video generation: [Build your own AI production studio \(X thread\)](https://x.com/francescoinweb3/status/2108882188624121896) | guide | content-creation, ai-automation | - | 2026-12-26 |
+| Motion and video generation: [Building a 2.5D motion studio with Opus 5 \(X thread\)](https://x.com/Y0urDumble/status/2115164938884862375) | guide | content-creation, ai-automation | - | 2026-12-26 |
 | Motion and video generation: [cryptowluha — Motion Design With Fable 5.2: 12 Rules](https://x.com/cryptowluha/status/2125490835286278324) | guide | content-creation, ux-design | - | 2026-12-02 |
 | Motion and video generation: [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | repository | content-creation, ai-automation | - | 2026-12-02 ([MIT.](https://github.com/digitalsamba/agent-video-toolkit/blob/ced15c00efb8e896ac4bc3be2cec56bb3d2d0e27/LICENSE)) |
 | Motion and video generation: [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | repository | content-creation | licensing-check | 2026-11-29 ([Apache-2.0 for project code.](https://github.com/FlashML-org/FreeVideo/blob/main/LICENSE)) |
@@ -711,14 +709,14 @@ Areas: `content-creation`, `marketing`
 | Motion and video generation: [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | repository | content-creation, frontend | - | 2026-11-29 ([MIT for the skills repository. GSAP itself has separate terms.](https://github.com/greensock/gsap-skills/blob/main/LICENSE)) |
 | Motion and video generation: [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | repository | content-creation, frontend | - | 2026-11-29 ([Apache-2.0.](https://github.com/heygen-com/hyperframes/blob/v0.9.104/LICENSE)) |
 | Motion and video generation: [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) | repository | content-creation, ai-automation | - | 2026-12-02 ([Apache-2.0.](https://github.com/Lightricks/LTX-Video/blob/50f0aef1297574a4b29acbdb874e3a363a6d5f2e/LICENSE)) |
-| Motion and video generation: [Motion engineering: what Opus 5.5 gets wrong \(X thread\)](https://x.com/m4lkxx/status/2116504147465757161) | guide | content-creation, ai-automation | - | - |
+| Motion and video generation: [Motion engineering: what Opus 5.5 gets wrong \(X thread\)](https://x.com/m4lkxx/status/2116504147465757161) | guide | content-creation, ai-automation | - | 2026-12-26 |
 | Motion and video generation: [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | repository | content-creation, frontend | - | 2026-11-29 ([MIT.](https://github.com/mromidev/claude-animated-shorts/blob/main/LICENSE)) |
 | Motion and video generation: [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion) | repository | content-creation, frontend | - | 2026-11-29 ([MIT for the project source.](https://github.com/oil-oil/oil-motion/blob/main/LICENSE)) |
 | Motion and video generation: [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | repository | content-creation, frontend | - | 2026-11-29 ([AGPL-3.0.](https://github.com/OpenMontageInc/OpenMontage/blob/main/LICENSE)) |
 | Motion and video generation: [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | repository | content-creation, frontend | - | 2026-11-29 ([MIT.](https://github.com/patch-gg/pixelfx/blob/main/LICENSE)) |
 | Motion and video generation: [Remocn/remocn](https://github.com/Remocn/remocn) | repository | content-creation, frontend | - | 2026-12-02 ([MIT.](https://github.com/Remocn/remocn/blob/dcb684f238c6217c7e6e6e96195d1b25def9a998/LICENSE)) |
 | Motion and video generation: [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | repository | content-creation, frontend | - | 2026-11-29 ([Remotion License \(v4.0.547\). Free for eligible users, including individuals and for-profit organizations with up to three employees. Other users need a Company License.](https://github.com/remotion-dev/remotion/blob/v4.0.547/LICENSE.md)) |
-| Motion and video generation: [remotion-dev/skills](https://github.com/remotion-dev/skills) | repository | content-creation, frontend | - | - |
+| Motion and video generation: [remotion-dev/skills](https://github.com/remotion-dev/skills) | repository | content-creation, frontend | - | 2026-12-26 |
 | Motion and video generation: [Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | repository | content-creation, ai-automation | - | 2026-12-02 |
 | Motion and video generation: [timoncool/videosos](https://github.com/timoncool/videosos) | repository | content-creation, frontend, ai-automation | - | 2026-12-02 |
 | Motion and video generation: [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | repository | content-creation, frontend | - | 2026-11-29 ([PolyForm Noncommercial 1.0.0 with a required notice. The author requires prior authorization for commercial toolkit use, and bundled fonts use OFL-1.1.](https://github.com/Vincentwei1021/anything2explainer/blob/ddf03a5f2b920526a7460a6d1a35fb94dfcbc15d/LICENSE)) |
@@ -727,21 +725,21 @@ Areas: `content-creation`, `marketing`
 | Motion and video generation: [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | list | content-creation, ai-automation | - | 2026-12-19 |
 | Research skills: [appllama-skills](https://github.com/Appllama/appllama-skills) | repository | content-creation, marketing | - | 2026-11-29 ([MIT for the skills. Appllama branding has separate trademark terms.](https://github.com/Appllama/appllama-skills/blob/7682d2c38224e35366029dfac57e22d64d17f9f8/README.md)) |
 | Research skills: [last30days-skill](https://github.com/mvanhorn/last30days-skill) | repository | content-creation, marketing | - | 2026-11-29 ([MIT.](https://github.com/mvanhorn/last30days-skill/blob/2107c767942af0e3b15c387f6ef3509179c5e91d/LICENSE)) |
-| Research skills: [social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | repository | content-creation, marketing | - | - ([MIT.](https://github.com/ScrapeCreators/social-media-research-skills/blob/64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2/LICENSE)) |
+| Research skills: [social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | repository | content-creation, marketing | - | 2026-12-26 ([MIT.](https://github.com/ScrapeCreators/social-media-research-skills/blob/64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2/LICENSE)) |
 | Short-form clipping: [Anil-matcha/AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | repository | content-creation, ai-automation | licensing-check | 2026-11-29 ([MIT.](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator/blob/main/LICENSE)) |
 | Short-form clipping: [artbyjazi/autoclip](https://github.com/artbyjazi/autoclip) | repository | content-creation, ai-automation | licensing-check | 2026-11-29 ([MIT for project code.](https://github.com/artbyjazi/autoclip/blob/main/LICENSE)) |
 | Short-form clipping: [atharv01h/Stickman-Studio](https://github.com/atharv01h/Stickman-Studio) | repository | content-creation, ai-automation | - | 2026-12-02 ([MIT.](https://github.com/atharv01h/Stickman-Studio/blob/94165c0c0e66b38bbd10a7c7873dc04f3275a46d/LICENSE)) |
 | Short-form clipping: [AveryRunsAI — Stickman Video Workflow for YouTube](https://x.com/AveryRunsAI/status/2124444676937621723) | guide | content-creation | - | 2026-12-02 |
-| Short-form clipping: [CelticMatheus: AI-only YouTube channel walkthrough \(X thread\)](https://x.com/CelticMatheus/status/2121649610951110914) | guide | content-creation, marketing | experimental | - |
-| Short-form clipping: [davixavier-coder/skill-clips](https://github.com/davixavier-coder/skill-clips) | repository | content-creation, marketing | licensing-check, experimental | - |
+| Short-form clipping: [CelticMatheus: AI-only YouTube channel walkthrough \(X thread\)](https://x.com/CelticMatheus/status/2121649610951110914) | guide | content-creation, marketing | experimental | 2026-12-26 |
+| Short-form clipping: [davixavier-coder/skill-clips](https://github.com/davixavier-coder/skill-clips) | repository | content-creation, marketing | licensing-check, experimental | 2026-12-26 |
 | Short-form clipping: [divyaprakash0426/autoshorts](https://github.com/divyaprakash0426/autoshorts) | repository | content-creation, marketing | tos-check | 2026-11-29 ([Apache-2.0.](https://github.com/divyaprakash0426/autoshorts/blob/main/LICENSE)) |
 | Short-form clipping: [FujiwaraChoki/supoclip](https://github.com/FujiwaraChoki/supoclip) | repository | content-creation | licensing-check | 2026-11-29 ([SupoClip Noncommercial Source License 1.1. Commercial use and several team or business uses require written permission.](https://github.com/FujiwaraChoki/supoclip/blob/90c6d1d8ed4767190a9bbf5cec470d6ae1f656f2/LICENSE)) |
 | Short-form clipping: [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) | repository | content-creation, ai-automation, api-integration | - | 2026-12-02 ([MIT.](https://github.com/gyoridavid/short-video-maker/blob/42b6ab0231f2af93b0631da20dbcbac5f46bfd2b/LICENSE)) |
 | Short-form clipping: [Hacck3y/gtavi-claudecode](https://github.com/Hacck3y/gtavi-claudecode) | repository | content-creation, ai-automation | licensing-check, tos-check, experimental | 2026-11-23 ([MIT.](https://github.com/Hacck3y/gtavi-claudecode/blob/be4c4de183a35e9dc0b3733ea8ace9fc9affa329/LICENSE)) |
-| Short-form clipping: [JayWebtech/autoshorts](https://github.com/JayWebtech/autoshorts) | repository | content-creation, marketing | tos-check | - |
-| Short-form clipping: [kamilstanuch/Autocrop-vertical](https://github.com/kamilstanuch/Autocrop-vertical) | repository | content-creation, marketing | tos-check | - |
+| Short-form clipping: [JayWebtech/autoshorts](https://github.com/JayWebtech/autoshorts) | repository | content-creation, marketing | tos-check | 2026-12-26 |
+| Short-form clipping: [kamilstanuch/Autocrop-vertical](https://github.com/kamilstanuch/Autocrop-vertical) | repository | content-creation, marketing | tos-check | 2026-12-26 |
 | Short-form clipping: [mehbul/chopify](https://github.com/mehbul/chopify) | repository | content-creation | licensing-check | 2026-11-29 ([MIT for project code.](https://github.com/mehbul/chopify/blob/main/LICENSE)) |
-| Short-form clipping: [MinightDev/Autoshorts](https://github.com/MinightDev/Autoshorts) | repository | content-creation, marketing | tos-check | - |
+| Short-form clipping: [MinightDev/Autoshorts](https://github.com/MinightDev/Autoshorts) | repository | content-creation, marketing | tos-check | 2026-12-26 |
 | Short-form clipping: [mutonby/openshorts](https://github.com/mutonby/openshorts) | repository | content-creation, marketing | tos-check | 2026-11-29 ([MIT for the project source.](https://github.com/mutonby/openshorts/blob/main/LICENSE)) |
 | Short-form clipping: [NaufalRizqullah/opensource-clipping](https://github.com/NaufalRizqullah/opensource-clipping) | repository | content-creation | licensing-check | 2026-11-29 ([MIT for project code.](https://github.com/NaufalRizqullah/opensource-clipping/blob/main/LICENSE)) |
 | Short-form clipping: [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | repository | content-creation, ai-automation | experimental | 2026-12-19 ([MIT.](https://github.com/RayVentura/ShortGPT/blob/3df4e0f7a422bf7386565d498bf4521a2544c614/LICENSE)) |
@@ -751,18 +749,18 @@ Areas: `content-creation`, `marketing`
 | Video/media: [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | repository | content-creation, ai-automation, desktop | - | 2026-12-02 ([AGPL-3.0.](https://github.com/0xsline/OpenChatCut/blob/1d555c2b0684fd765a97652e5ce59989cb8cfed2/LICENSE)) |
 | Video/media: [anatomy](https://github.com/wheresryan22/anatomy) | repository | content-creation, marketing | - | 2026-11-29 ([MIT.](https://github.com/wheresryan22/anatomy/blob/main/LICENSE)) |
 | Video/media: [black-forest-labs/flux2](https://github.com/black-forest-labs/flux2) | repository | content-creation, marketing | licensing-check | 2026-11-29 ([Apache-2.0 for the inference code. Model weights have model-specific terms.](https://github.com/black-forest-labs/flux2/blob/main/LICENSE.md)) |
-| Video/media: [Editar vídeo com o Claude — Matheus Gobbi](https://matheusgobbi.com/edit) | site | content-creation, ai-automation | - | - |
-| Video/media: [HeliosGen](https://github.com/SegFault42/HeliosGen) | repository | content-creation, marketing | - | - |
+| Video/media: [Editar vídeo com o Claude — Matheus Gobbi](https://matheusgobbi.com/edit) | site | content-creation, ai-automation | - | 2026-12-26 |
+| Video/media: [HeliosGen](https://github.com/SegFault42/HeliosGen) | repository | content-creation, marketing | - | 2026-12-26 |
 | Video/media: [iptv-org/iptv](https://github.com/iptv-org/iptv) | list | content-creation | licensing-check | 2026-12-02 ([Unlicense.](https://github.com/iptv-org/iptv/blob/8f681d90893e49d7a1293e7c2f55bf487383d83b/LICENSE)) |
-| Video/media: [iv-org/invidious](https://github.com/iv-org/invidious) | repository | content-creation | tos-check | - ([AGPL-3.0.](https://github.com/iv-org/invidious/blob/6660fd4f5744ce7768fddfc4920a4dd3c08d5fdd/LICENSE)) |
+| Video/media: [iv-org/invidious](https://github.com/iv-org/invidious) | repository | content-creation | tos-check | 2026-12-26 ([AGPL-3.0.](https://github.com/iv-org/invidious/blob/6660fd4f5744ce7768fddfc4920a4dd3c08d5fdd/LICENSE)) |
 | Video/media: [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | repository | operations | licensing-check | 2026-11-29 ([GPL-2.0 for the server source.](https://github.com/jellyfin/jellyfin/blob/master/LICENSE)) |
-| Video/media: [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) | repository | content-creation, marketing | tos-check | - ([Apache-2.0.](https://github.com/krillinai/OpenCreator/blob/27776a28fe33deec428a5a87625039eced2ddd05/LICENSE)) |
-| Video/media: [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) | repository | content-creation | experimental | - ([GPL-3.0.](https://github.com/Likely7/Veyra-NRVideo/blob/4be50a12a51dbb874a9f973ce7451ea610d8d710/LICENSE)) |
+| Video/media: [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) | repository | content-creation, marketing | tos-check | 2026-12-26 ([Apache-2.0.](https://github.com/krillinai/OpenCreator/blob/27776a28fe33deec428a5a87625039eced2ddd05/LICENSE)) |
+| Video/media: [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) | repository | content-creation | experimental | 2026-12-26 ([GPL-3.0.](https://github.com/Likely7/Veyra-NRVideo/blob/4be50a12a51dbb874a9f973ce7451ea610d8d710/LICENSE)) |
 | Video/media: [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | repository | content-creation, marketing | licensing-check | 2026-11-29 ([MIT for the project source.](https://github.com/harry0703/MoneyPrinterTurbo/blob/main/LICENSE)) |
 | Video/media: [motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | repository | content-creation, marketing | - | 2026-11-29 ([MIT for the skill repository.](https://github.com/charlie947/motion-graphics-skills/blob/main/LICENSE)) |
 | Video/media: [OpenCut](https://github.com/OpenCut-app/OpenCut) | repository | content-creation, marketing | - | 2026-11-29 ([MIT.](https://github.com/OpenCut-app/OpenCut/blob/v0.3.0/LICENSE)) |
 | Video/media: [RafaelGodoyEbert/ViralCutter](https://github.com/RafaelGodoyEbert/ViralCutter) | repository | content-creation, marketing | tos-check | 2026-11-29 ([GPL-3.0.](https://github.com/RafaelGodoyEbert/ViralCutter/blob/main/LICENSE)) |
-| Video/media: [rea-video](https://github.com/JuneYaooo/rea-video) | repository | content-creation, marketing | - | - ([Apache-2.0.](https://github.com/JuneYaooo/rea-video/blob/c02a5b71758c57a59cab84f9803d0121a201591e/LICENSE)) |
+| Video/media: [rea-video](https://github.com/JuneYaooo/rea-video) | repository | content-creation, marketing | - | 2026-12-26 ([Apache-2.0.](https://github.com/JuneYaooo/rea-video/blob/c02a5b71758c57a59cab84f9803d0121a201591e/LICENSE)) |
 | Video/media: [storytold/effectcraft](https://github.com/storytold/effectcraft) | repository | content-creation, desktop | experimental | 2026-12-02 ([Apache-2.0.](https://github.com/storytold/effectcraft/blob/43bdbfdff5bf9e06d7d5f30ad2f66c2ee76034a7/LICENSE-MIT)) |
 | Video/media: [trykimu/videoeditor](https://github.com/trykimu/videoeditor) | repository | content-creation, frontend, ai-automation | - | 2026-12-02 |
 | Web 3D and graphics libraries: [ashima/webgl-noise](https://github.com/ashima/webgl-noise) | repository | frontend, content-creation | - | 2026-11-29 ([MIT.](https://github.com/ashima/webgl-noise/blob/6abed1e77ed1e18b181627c35f688eb30c9fe75e/LICENSE)) |
@@ -812,7 +810,7 @@ Areas: `qa-testing`
 
 | Reference | Kind | Areas | Risk | Reviewed |
 |---|---|---|---|---|
-| [api-clientes-exemplo-microservico](https://github.com/vinnypessoni/api-clientes-exemplo-microservico) | repository | qa-testing | - | - |
+| [api-clientes-exemplo-microservico](https://github.com/vinnypessoni/api-clientes-exemplo-microservico) | repository | qa-testing | - | 2026-12-26 |
 | [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright) | repository | qa-testing, ai-automation | - | 2026-11-28 ([MIT](https://github.com/executeautomation/mcp-playwright/blob/main/LICENSE)) |
 | [gen-ai-para-produtividade-em-testes](https://github.com/juliodelimas/gen-ai-para-produtividade-em-testes) | repository | qa-testing | - | 2026-11-29 ([CC-BY-4.0 for the prompt collection.](https://github.com/juliodelimas/gen-ai-para-produtividade-em-testes/blob/main/LICENSE)) |
 | [microsoft/playwright](https://github.com/microsoft/playwright) | repository | qa-testing, frontend | - | 2026-12-05 ([Apache-2.0.](https://github.com/microsoft/playwright/blob/5c5b53596461a77ffcd50de8bd50e61eb3202afe/LICENSE)) |
@@ -823,27 +821,27 @@ Areas: `qa-testing`
 | Cited by awesome-claude-code, awesome-claude-code-toolkit: [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) | repository | qa-testing, ai-automation | - | 2026-12-07 ([MIT.](https://github.com/lackeyjb/playwright-skill/blob/dd47a6a023e249eb1b36e9e943eab89d0900865d/LICENSE)) |
 | Cited by awesome-mcp-servers, vinta/awesome-python: [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | repository | ai-automation, qa-testing, backend | - | 2026-12-07 ([MIT.](https://github.com/seleniumbase/SeleniumBase/blob/d41621ecceccc2b307390974fc1c15e970d9ce5e/LICENSE)) |
 | Cited by trimstray/the-book-of-secret-knowledge, vinta/awesome-python: [locustio/locust](https://github.com/locustio/locust) | repository | qa-testing, backend | authorized-only | 2026-12-07 ([MIT.](https://github.com/locustio/locust/blob/ecaf8a3b39ff2c30e084481f0023897eb85bc82b/LICENSE)) |
-| QA tools: [4Devs test data](https://www.4devs.com.br/) | site | qa-testing | - | - |
+| QA tools: [4Devs test data](https://www.4devs.com.br/) | site | qa-testing | - | 2026-12-26 |
 | QA tools: [AChecker](https://achecker.achecks.ca/checker/index.php) | site | qa-testing | - | 2026-11-29 ([GNU GPL version 2 for the original AChecker source.](https://github.com/inclusive-design/AChecker/blob/main/LICENSE)) |
 | QA tools: [Android core app quality](https://developer.android.com/docs/quality-guidelines/core-app-quality) | site | qa-testing | - | 2026-11-29 ([The Android Developers site licenses documentation under Apache-2.0 unless otherwise noted, with documented exceptions for designated content.](https://developer.android.com/license)) |
 | QA tools: [Apache JMeter](https://jmeter.apache.org/) | site | qa-testing | - | 2026-11-29 ([Apache-2.0.](https://github.com/apache/jmeter/blob/rel/v5.6.3/LICENSE)) |
 | QA tools: [Appium Inspector](https://github.com/appium/appium-inspector) | repository | qa-testing | - | 2026-11-29 ([Apache-2.0 \(official Appium Inspector 2026.11.6 repository code\)](https://github.com/appium/appium-inspector/blob/v2026.11.6/LICENSE)) |
-| QA tools: [ASES acessibilidade](https://asesweb.governoeletronico.gov.br/) | site | qa-testing | - | - |
-| QA tools: [Automation Panda](https://automationpanda.com/testing/) | site | qa-testing | - | - |
-| QA tools: [Broken Link Checker](https://www.brokenlinkcheck.com/) | site | qa-testing | - | - |
+| QA tools: [ASES acessibilidade](https://asesweb.governoeletronico.gov.br/) | site | qa-testing | - | 2026-12-26 |
+| QA tools: [Automation Panda](https://automationpanda.com/testing/) | site | qa-testing | - | 2026-12-26 |
+| QA tools: [Broken Link Checker](https://www.brokenlinkcheck.com/) | site | qa-testing | - | 2026-12-26 |
 | QA tools: [BrowserStack](https://www.browserstack.com/) | site | qa-testing | - | 2026-11-29 ([Hosted service access is governed by the service agreement and applicable subscription or evaluation terms.](https://www.browserstack.com/terms)) |
 | QA tools: [Chaos Monkey](https://netflix.github.io/chaosmonkey/) | site | qa-testing | - | 2026-11-29 ([Apache-2.0.](https://github.com/Netflix/chaosmonkey/blob/master/LICENSE)) |
-| QA tools: [Hotjar](https://www.hotjar.com/) | site | qa-testing | - | - |
+| QA tools: [Hotjar](https://www.hotjar.com/) | site | qa-testing | - | 2026-12-26 |
 | QA tools: [LambdaTest](https://www.lambdatest.com/) | site | qa-testing | - | 2026-11-29 ([Proprietary hosted service. The service terms grant a limited access license for the subscription term.](https://www.testmuai.com/legal/terms-of-service/)) |
 | QA tools: [OWASP ZAP](https://www.zaproxy.org/) | site | qa-testing | authorized-only | 2026-11-29 ([Apache-2.0 for the ZAP application.](https://github.com/zaproxy/zaproxy/blob/v2.17.0/LICENSE)) |
 | QA tools: [PageSpeed Insights](https://pagespeed.web.dev/) | site | qa-testing | - | 2026-11-29 ([Google licenses this API documentation under CC-BY-4.0 and its code samples under Apache-2.0, except where otherwise noted.](https://developers.google.com/speed/docs/insights/v5/get-started)) |
-| QA tools: [Pairwise testing tools](https://www.pairwise.org/tools.html) | site | qa-testing | - | - |
+| QA tools: [Pairwise testing tools](https://www.pairwise.org/tools.html) | site | qa-testing | - | 2026-12-26 |
 | QA tools: [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | repository | qa-testing, security, ai-automation | - | 2026-11-28 ([MIT \(open-source toolkit\)](https://github.com/promptfoo/promptfoo/blob/main/LICENSE)) |
 | QA tools: [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | repository | qa-testing, frontend | - | 2026-11-29 ([Apache-2.0 \(Puppeteer 25.19.0 repository code\)](https://github.com/puppeteer/puppeteer/blob/puppeteer-v25.19.0/LICENSE)) |
 | QA tools: [SonarQube](https://www.sonarqube.org/) | site | qa-testing | - | 2026-11-29 ([LGPL-3.0 for Community Build without analyzers. Bundled analyzers use the Sonar Source-Available License v1.0.](https://www.sonarsource.com/license/)) |
-| QA tools: [T-PAIN Android test heuristic](https://medium.com/revista-tspi/t-pain-heur%C3%ADstica-de-testes-para-aplica%C3%A7%C3%B5es-android-11260f9f98c1) | site | qa-testing | - | - |
-| QA tools: [TestDataHub](https://testdatahub.com/generate_files) | site | qa-testing | - | - |
-| QA tools: [xDecision](https://juliodelima.com.br/xdecision/pt) | site | qa-testing | - | - |
+| QA tools: [T-PAIN Android test heuristic](https://medium.com/revista-tspi/t-pain-heur%C3%ADstica-de-testes-para-aplica%C3%A7%C3%B5es-android-11260f9f98c1) | site | qa-testing | - | 2026-12-26 |
+| QA tools: [TestDataHub](https://testdatahub.com/generate_files) | site | qa-testing | - | 2026-12-26 |
+| QA tools: [xDecision](https://juliodelima.com.br/xdecision/pt) | site | qa-testing | - | 2026-12-26 |
 
 ## Security research and red-team
 
@@ -859,46 +857,44 @@ Areas: `security`
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | repository | security, ai-automation, qa-testing | authorized-only | 2026-12-23 ([Apache-2.0.](https://github.com/NVIDIA/garak/blob/c4f36935c6420af192cd3668bb9b785e8284653d/LICENSE)) |
 | [uphiago/recon-skills](https://github.com/uphiago/recon-skills) | repository | security, ai-automation | authorized-only | 2026-12-26 ([MIT.](https://github.com/uphiago/recon-skills/blob/fd7e2e8105e8c83c5a3820bfd67082a754a69ac0/LICENSE)) |
 | [usestrix/strix](https://github.com/usestrix/strix) | repository | security, ai-automation | authorized-only | 2026-11-17 ([Apache-2.0.](https://github.com/usestrix/strix/blob/a5156209d2534d7e330177f55a56d8864ff251ab/LICENSE)) |
-| Android privilege escalation research: [CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU) | repository | security | authorized-only | - ([GPL-3.0.](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU/blob/3d6ef60df3e95e5385ef5ec5470e47af5d00899c/LICENSE)) |
-| Audits and pentest automation: [BaaRai/ARTEX \(English, AGPL-3.0\)](https://github.com/BaaRai/ARTEX) | repository | security | authorized-only, experimental | - ([AGPL-3.0.](https://github.com/BaaRai/ARTEX/blob/76f8125601451e5b5d2f74dfe63107075ef455ad/LICENSE)) |
-| Audits and pentest automation: [failsafe-security/artex](https://github.com/failsafe-security/artex) | repository | security | authorized-only, experimental | - ([AGPL-3.0.](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/LICENSE)) |
-| Audits and pentest automation: [s0ld13rr/pentestcode](https://github.com/s0ld13rr/pentestcode) | repository | security, ai-automation | authorized-only, experimental | - ([MIT.](https://github.com/s0ld13rr/pentestcode/blob/6565a0cd60e3c807dcc1863b1bccbebd45c45d2c/LICENSE)) |
+| Android privilege escalation research: [CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU) | repository | security | authorized-only | 2026-12-26 ([GPL-3.0.](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU/blob/3d6ef60df3e95e5385ef5ec5470e47af5d00899c/LICENSE)) |
+| Audits and pentest automation: [BaaRai/ARTEX \(English, AGPL-3.0\)](https://github.com/BaaRai/ARTEX) | repository | security | authorized-only, experimental | 2026-12-26 ([AGPL-3.0.](https://github.com/BaaRai/ARTEX/blob/76f8125601451e5b5d2f74dfe63107075ef455ad/LICENSE)) |
+| Audits and pentest automation: [failsafe-security/artex](https://github.com/failsafe-security/artex) | repository | security | authorized-only, experimental | 2026-12-26 ([AGPL-3.0.](https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/LICENSE)) |
+| Audits and pentest automation: [s0ld13rr/pentestcode](https://github.com/s0ld13rr/pentestcode) | repository | security, ai-automation | authorized-only, experimental | 2026-12-26 ([MIT.](https://github.com/s0ld13rr/pentestcode/blob/6565a0cd60e3c807dcc1863b1bccbebd45c45d2c/LICENSE)) |
 | Cited by Awesome-REA: [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | tool | security, ai-automation | authorized-only, experimental | 2026-12-08 ([Apache-2.0.](https://github.com/BitterSecurity/Decepticon/blob/a3fa57b60a23b47c17afd15adfd63a49b78bb032/LICENSE)) |
 | Cited by Hack-with-Github/Awesome-Hacking, trimstray/the-book-of-secret-knowledge: [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | repository | security | authorized-only | 2026-12-08 ([MIT.](https://github.com/danielmiessler/SecLists/blob/d768eca266c5332ba677e03db1a7f4b41e4e1eb4/LICENSE)) |
-| LLM safety/jailbreak corpora (red-teaming evaluation): [ai-jailbreaks](https://github.com/Alejandros17487/ai-jailbreaks) | repository | security | authorized-only | - |
-| LLM safety/jailbreak corpora (red-teaming evaluation): [antigravity-filter-bypass](https://github.com/v1ktorrr0x/antigravity-filter-bypass) | repository | security, ai-automation | authorized-only, tos-check, experimental | - |
-| LLM safety/jailbreak corpora (red-teaming evaluation): [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | repository | security | authorized-only | - |
-| OSINT: [sherlock](https://github.com/sherlock-project/sherlock) | repository | security | authorized-only | - ([MIT.](https://github.com/sherlock-project/sherlock/blob/8d04b636979db6f0895c16e2526e7e21f0184526/LICENSE)) |
-| OSINT and recon: [Arquivo.pt](https://arquivo.pt/) | site | security | - | - |
+| LLM safety/jailbreak corpora (red-teaming evaluation): [antigravity-filter-bypass](https://github.com/v1ktorrr0x/antigravity-filter-bypass) | repository | security, ai-automation | authorized-only, tos-check, experimental | 2026-12-26 |
+| LLM safety/jailbreak corpora (red-teaming evaluation): [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | repository | security | authorized-only | 2026-12-26 |
+| OSINT: [sherlock](https://github.com/sherlock-project/sherlock) | repository | security | authorized-only | 2026-12-26 ([MIT.](https://github.com/sherlock-project/sherlock/blob/8d04b636979db6f0895c16e2526e7e21f0184526/LICENSE)) |
+| OSINT and recon: [Arquivo.pt](https://arquivo.pt/) | site | security | - | 2026-12-26 |
 | OSINT and recon: [ASN Lookup](https://asnlookup.com/) | site | security | - | - |
-| OSINT and recon: [Censys](https://censys.com/) | site | security | authorized-only | - |
+| OSINT and recon: [Censys](https://censys.com/) | site | security | authorized-only | 2026-12-26 |
 | OSINT and recon: [crt.sh](https://crt.sh/) | site | security | - | - |
-| OSINT and recon: [Crunchbase](https://www.crunchbase.com/) | site | security | - | - |
-| OSINT and recon: [DNS Issue bulk lookup](https://www.dnsissue.com/bulkdnslookup/) | site | security | - | - |
-| OSINT and recon: [DNSDumpster](https://dnsdumpster.com/) | site | security | authorized-only | - |
-| OSINT and recon: [DomainTools Whois](https://whois.domaintools.com/) | site | security | - | - |
-| OSINT and recon: [Have I Been Pwned](https://haveibeenpwned.com/) | site | security | - | - |
-| OSINT and recon: [IANA Root Zone DB](https://www.iana.org/domains/root/db) | site | security | - | - |
-| OSINT and recon: [Meta CT search](https://developers.facebook.com/tools/ct/search/) | site | security | - | - |
-| OSINT and recon: [Netcraft DNS](https://searchdns.netcraft.com/) | site | security | - | - |
-| OSINT and recon: [Nmap](https://nmap.org/) | site | security | authorized-only | - |
-| OSINT and recon: [OSINT Framework](https://osintframework.com/) | site | security | authorized-only | - |
-| OSINT and recon: [PortSwigger XSS cheat sheet](https://portswigger.net/web-security/cross-site-scripting/cheat-sheet) | site | security | authorized-only | - |
-| OSINT and recon: [Registro.br Whois](https://registro.br/tecnologia/ferramentas/whois/) | site | security | - | - |
-| OSINT and recon: [ReverseWhois](https://www.reversewhois.io/) | site | security | authorized-only | - |
+| OSINT and recon: [Crunchbase](https://www.crunchbase.com/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [DNS Issue bulk lookup](https://www.dnsissue.com/bulkdnslookup/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [DNSDumpster](https://dnsdumpster.com/) | site | security | authorized-only | 2026-12-26 |
+| OSINT and recon: [DomainTools Whois](https://whois.domaintools.com/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [Have I Been Pwned](https://haveibeenpwned.com/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [IANA Root Zone DB](https://www.iana.org/domains/root/db) | site | security | - | 2026-12-26 |
+| OSINT and recon: [Netcraft DNS](https://searchdns.netcraft.com/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [Nmap](https://nmap.org/) | site | security | authorized-only | 2026-12-26 |
+| OSINT and recon: [OSINT Framework](https://osintframework.com/) | site | security | authorized-only | 2026-12-26 |
+| OSINT and recon: [PortSwigger XSS cheat sheet](https://portswigger.net/web-security/cross-site-scripting/cheat-sheet) | site | security | authorized-only | 2026-12-26 |
+| OSINT and recon: [Registro.br Whois](https://registro.br/tecnologia/ferramentas/whois/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [ReverseWhois](https://www.reversewhois.io/) | site | security | authorized-only | 2026-12-26 |
 | OSINT and recon: [SecurityTrails](https://securitytrails.com/) | site | security | authorized-only | - |
-| OSINT and recon: [Shodan](https://www.shodan.io/) | site | security | authorized-only | - |
-| OSINT and recon: [URL to Domain](https://urltodomain.com/) | site | security | - | - |
-| OSINT and recon: [ViewDNS](https://viewdns.info/) | site | security | - | - |
-| OSINT and recon: [VirusTotal](https://www.virustotal.com/) | site | security | - | - |
-| OSINT and recon: [Wayback Machine](https://web.archive.org/) | site | security | - | - |
-| OSINT and recon: [Who.is](https://who.is/) | site | security | - | - |
-| OSINT and recon: [WhoisXML API](https://whois.whoisxmlapi.com/lookup) | site | security | - | - |
-| OSINT and recon: [Whoxy](https://www.whoxy.com/) | site | security | - | - |
-| OSINT and recon: [ZoomEye](https://www.zoomeye.org/) | site | security | authorized-only | - |
-| Offensive toolkits and scanners: [hackingtool](https://github.com/Z4nzu/hackingtool) | repository | security | authorized-only | - ([MIT.](https://github.com/Z4nzu/hackingtool/blob/c3a858990f1f772e5c59f10c51f1a7aeb888ef23/LICENSE)) |
-| Offensive toolkits and scanners: [php2shell-scanner](https://github.com/assetnote/php2shell-scanner) | repository | security | authorized-only | - ([MIT.](https://github.com/assetnote/php2shell-scanner/blob/052b56ef4f9bf674aa31ac645068144747bade3d/LICENSE)) |
-| Web payload references: [Ultimate XSS Polyglot \(HackVault\)](https://github.com/0xsobky/HackVault/wiki/Unleashing-an-Ultimate-XSS-Polyglot) | guide | security, frontend | authorized-only | - |
+| OSINT and recon: [Shodan](https://www.shodan.io/) | site | security | authorized-only | 2026-12-26 |
+| OSINT and recon: [URL to Domain](https://urltodomain.com/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [ViewDNS](https://viewdns.info/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [VirusTotal](https://www.virustotal.com/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [Wayback Machine](https://web.archive.org/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [Who.is](https://who.is/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [WhoisXML API](https://whois.whoisxmlapi.com/lookup) | site | security | - | 2026-12-26 |
+| OSINT and recon: [Whoxy](https://www.whoxy.com/) | site | security | - | 2026-12-26 |
+| OSINT and recon: [ZoomEye](https://www.zoomeye.org/) | site | security | authorized-only | 2026-12-26 |
+| Offensive toolkits and scanners: [hackingtool](https://github.com/Z4nzu/hackingtool) | repository | security | authorized-only | 2026-12-26 ([MIT.](https://github.com/Z4nzu/hackingtool/blob/c3a858990f1f772e5c59f10c51f1a7aeb888ef23/LICENSE)) |
+| Offensive toolkits and scanners: [php2shell-scanner](https://github.com/assetnote/php2shell-scanner) | repository | security | authorized-only | 2026-12-26 ([MIT.](https://github.com/assetnote/php2shell-scanner/blob/052b56ef4f9bf674aa31ac645068144747bade3d/LICENSE)) |
+| Web payload references: [Ultimate XSS Polyglot \(HackVault\)](https://github.com/0xsobky/HackVault/wiki/Unleashing-an-Ultimate-XSS-Polyglot) | guide | security, frontend | authorized-only | 2026-12-26 |
 
 ## LLM gateways and providers
 
@@ -907,29 +903,28 @@ Areas: `ai-automation`
 | Reference | Kind | Areas | Risk | Reviewed |
 |---|---|---|---|---|
 | [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) | site | ai-automation | licensing-check, experimental | 2026-12-23 |
-| [free-claude-code](https://github.com/Alishahryar1/free-claude-code) | repository | ai-automation | tos-check | - |
-| [freellmapi](https://github.com/tashfeenahmed/freellmapi) | repository | ai-automation | tos-check | - ([MIT.](https://github.com/tashfeenahmed/freellmapi/blob/e780babf2d66a3cd84e82f1800f795cfff4cd27e/LICENSE)) |
-| [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | repository | ai-automation | tos-check | - ([AGPL-3.0.](https://github.com/PurpleDoubleD/locally-uncensored/blob/188f5a6619cdc83ebaded994869e35c136ba7e13/LICENSE)) |
+| [free-claude-code](https://github.com/Alishahryar1/free-claude-code) | repository | ai-automation | tos-check | 2026-12-26 |
+| [freellmapi](https://github.com/tashfeenahmed/freellmapi) | repository | ai-automation | tos-check | 2026-12-26 ([MIT.](https://github.com/tashfeenahmed/freellmapi/blob/e780babf2d66a3cd84e82f1800f795cfff4cd27e/LICENSE)) |
+| [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | repository | ai-automation | tos-check | 2026-12-26 ([AGPL-3.0.](https://github.com/PurpleDoubleD/locally-uncensored/blob/188f5a6619cdc83ebaded994869e35c136ba7e13/LICENSE)) |
 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | repository | ai-automation | experimental | 2026-12-23 ([Apache-2.0.](https://github.com/magnitudedev/magnitude/blob/a510a9785c506568f2024c04b2182266e9e0437d/LICENSE)) |
-| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | repository | ai-automation | tos-check | - ([MIT.](https://github.com/cheaper-inference/OmniRoute/blob/a7bd957367d9cd0b344155c788e11e05af996c91/LICENSE)) |
-| [openclaude](https://github.com/Twigpine/openclaude) | repository | ai-automation | tos-check, experimental | - |
+| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | repository | ai-automation | tos-check | 2026-12-26 ([MIT.](https://github.com/cheaper-inference/OmniRoute/blob/a7bd957367d9cd0b344155c788e11e05af996c91/LICENSE)) |
+| [openclaude](https://github.com/Twigpine/openclaude) | repository | ai-automation | tos-check, experimental | 2026-12-26 |
 | [ShawTim/gemini-app2api](https://github.com/ShawTim/gemini-app2api) | repository | ai-automation, api-integration | tos-check, experimental | 2026-12-19 ([MIT.](https://github.com/ShawTim/gemini-app2api/blob/2c1157bf14029042859e1c0265b4d4e5711204bd/LICENSE)) |
 | [VidLab](https://vidlab.ai/) | site | ai-automation, content-creation | tos-check | 2026-12-15 |
-| [Vyce AI](https://vyceai.com) | site | ai-automation | tos-check | - |
+| [Vyce AI](https://vyceai.com) | site | ai-automation | tos-check | 2026-12-26 |
 | [wanghuayu666/Web-AI-Router](https://github.com/wanghuayu666/Web-AI-Router) | repository | ai-automation, browser-extension | tos-check, experimental | 2026-11-28 ([MIT.](https://github.com/wanghuayu666/Web-AI-Router/blob/95c699d7f46086039dc1f7b7ecff388771017f3d/LICENSE)) |
 | [yetone/magpie](https://github.com/yetone/magpie) | repository | ai-automation | tos-check | 2026-12-26 ([MIT.](https://github.com/yetone/magpie/blob/e4ff86763edd015fe2bc4a955dbdfc903d882907/LICENSE)) |
-| [ZenMux](https://zenmux.ai) | site | ai-automation | tos-check | - |
-| Chat UIs and routers: [ChatGPT](https://chatgpt.com/) | site | ai-automation | - | - |
-| Chat UIs and routers: [DeepSeek Chat](https://chat.deepseek.com/) | site | ai-automation | - | - |
-| Chat UIs and routers: [Deploy.com models](https://deploy.com/explore) | site | ai-automation | experimental | - |
-| Chat UIs and routers: [Google Gemini](https://gemini.google.com/) | site | ai-automation | - | - |
-| Chat UIs and routers: [Grok](https://grok.com/) | site | ai-automation | - | - |
-| Chat UIs and routers: [LarpRouter](https://larprouter.com/) | site | ai-automation | tos-check, experimental | - |
-| Chat UIs and routers: [Microsoft 365 Copilot Chat](https://m365.cloud.microsoft/chat) | site | ai-automation | - | - |
+| [ZenMux](https://zenmux.ai) | site | ai-automation | tos-check | 2026-12-26 |
+| Chat UIs and routers: [ChatGPT](https://chatgpt.com/) | site | ai-automation | - | 2026-12-26 |
+| Chat UIs and routers: [DeepSeek Chat](https://chat.deepseek.com/) | site | ai-automation | - | 2026-12-26 |
+| Chat UIs and routers: [Deploy.com models](https://deploy.com/explore) | site | ai-automation | experimental | 2026-12-26 |
+| Chat UIs and routers: [Google Gemini](https://gemini.google.com/) | site | ai-automation | - | 2026-12-26 |
+| Chat UIs and routers: [Grok](https://grok.com/) | site | ai-automation | - | 2026-12-26 |
+| Chat UIs and routers: [Microsoft 365 Copilot Chat](https://m365.cloud.microsoft/chat) | site | ai-automation | - | 2026-12-26 |
 | Chat UIs and routers: [open-webui/open-webui](https://github.com/open-webui/open-webui) | repository | ai-automation | - | 2026-11-28 ([Open WebUI License with branding restrictions from v0.6.6. Earlier code through v0.6.5 retains BSD-3-Clause.](https://github.com/open-webui/open-webui/blob/main/LICENSE)) |
 | Cited by awesome-selfhosted/awesome-selfhosted, awesome-claude-code (+1): [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway) | tool | ai-automation, api-integration | experimental | 2026-12-08 ([MIT.](https://github.com/mnfst/llm-gateway/blob/f22ccd366bd313df7a780b9b2fe9437da57ecee0/LICENSE)) |
 | Free LLM API lists: [awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis) | list | ai-automation, api-integration | tos-check, experimental | 2026-12-19 ([MIT.](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/12d68ae5ce03247c3f2328c883b864325c53d0dd/LICENSE)) |
-| Free LLM API lists: [BitLLM \(P2P inference\)](https://bitllm.org/) | site | ai-automation | experimental | - |
+| Free LLM API lists: [BitLLM \(P2P inference\)](https://bitllm.org/) | site | ai-automation | experimental | 2026-12-26 |
 | Local inference: [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | repository | api-integration, content-creation | - | 2026-11-29 ([AGPL-3.0.](https://github.com/LibreTranslate/LibreTranslate/blob/v1.10.0/LICENSE)) |
 
 ## Desktop, mobile and productivity tools
@@ -965,9 +960,9 @@ Areas: `desktop`, `mobile-app`
 | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | repository | desktop, content-creation | - | 2026-11-29 ([MIT OR Apache-2.0 \(PdfCraft 0.22.0 code\). Bundled assets and project branding carry separate terms.](https://github.com/storytold/pdfcraft/blob/v0.22.0/README.md#license-and-credits)) |
 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | repository | desktop, product-management, ux-design | - | 2026-12-26 |
 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | tool | desktop | licensing-check | 2026-11-29 ([GPL-3.0.](https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/main/LICENSE)) |
-| Android/TV: [blockads-android](https://github.com/pass-with-high-score/blockads-android) | repository | desktop, mobile-app | - | - ([GPL-3.0.](https://github.com/pass-with-high-score/blockads-android/blob/ebfc3a0db31c248ed5f9557c1dda00c962b81d4c/LICENSE)) |
-| Android/TV: [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | repository | desktop, mobile-app | - | - |
-| Android/TV: [FreeMyTvWebOS](https://github.com/danielthejoker18/FreeMyTvWebOS) | repository | desktop, mobile-app | - | - ([MIT.](https://github.com/danielthejoker18/FreeMyTvWebOS/blob/7c5bc0645eeb849eea08d0925901ef3759151469/LICENSE)) |
+| Android/TV: [blockads-android](https://github.com/pass-with-high-score/blockads-android) | repository | desktop, mobile-app | - | 2026-12-26 ([GPL-3.0.](https://github.com/pass-with-high-score/blockads-android/blob/ebfc3a0db31c248ed5f9557c1dda00c962b81d4c/LICENSE)) |
+| Android/TV: [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | repository | desktop, mobile-app | - | 2026-12-26 |
+| Android/TV: [FreeMyTvWebOS](https://github.com/danielthejoker18/FreeMyTvWebOS) | repository | desktop, mobile-app | - | 2026-12-26 ([MIT.](https://github.com/danielthejoker18/FreeMyTvWebOS/blob/7c5bc0645eeb849eea08d0925901ef3759151469/LICENSE)) |
 | Android/TV: [ImageToolbox](https://github.com/T8RIN/ImageToolbox) | repository | desktop, mobile-app | - | 2026-11-29 ([Apache-2.0.](https://github.com/T8RIN/ImageToolbox/blob/4.2.0/LICENSE)) |
 | Browser: [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) | list | desktop, mobile-app, browser-extension | - | 2026-12-19 |
 | Cited by awesome-claude-code, awesome-claude-code-toolkit: [Shpigford/chops](https://github.com/Shpigford/chops) | repository | desktop, ai-automation | - | 2026-12-07 |
@@ -995,28 +990,28 @@ Areas: `desktop`, `mobile-app`
 | Cited by awesome-userscripts: [xxxily/h5player](https://github.com/xxxily/h5player) | repository | desktop, mobile-app | licensing-check | 2026-12-07 ([GPL-3.0.](https://github.com/xxxily/h5player/blob/e5a7d2b33b950e014f041ff74c44cb615392a3e5/LICENSE)) |
 | Cited by claude-code-best-practice, trimstray/the-book-of-secret-knowledge (+1): [tmux/tmux](https://github.com/tmux/tmux) | repository | devops, desktop | - | 2026-12-07 ([ISC.](https://github.com/tmux/tmux/blob/9a73c584c1f6526b79b19108339deb1fe7da234f/COPYING)) |
 | Cited by trimstray/the-book-of-secret-knowledge: [junegunn/fzf](https://github.com/junegunn/fzf) | repository | devops, desktop | - | 2026-12-07 ([MIT.](https://github.com/junegunn/fzf/blob/4ed1e6e8ce1d92845c2639cd7a6c7d8246f46238/LICENSE)) |
-| Downloads/media: [yoinks](https://github.com/pablostanley/yoinks) | repository | desktop, mobile-app | licensing-check, tos-check | - ([MIT.](https://github.com/pablostanley/yoinks/blob/6f03720813c22f907d3fb9ba98567f2169446b82/LICENSE)) |
+| Downloads/media: [yoinks](https://github.com/pablostanley/yoinks) | repository | desktop, mobile-app | licensing-check, tos-check | 2026-12-26 ([MIT.](https://github.com/pablostanley/yoinks/blob/6f03720813c22f907d3fb9ba98567f2169446b82/LICENSE)) |
 | General utilities: [0xCodez/DuoDesk](https://github.com/0xCodez/DuoDesk) | repository | desktop | experimental | 2026-11-29 ([GPL-3.0.](https://github.com/0xCodez/DuoDesk/blob/main/LICENSE)) |
 | General utilities: [localsend/localsend](https://github.com/localsend/localsend) | repository | desktop | - | 2026-11-29 ([Apache-2.0.](https://github.com/localsend/localsend/blob/v1.19.0/LICENSE)) |
 | General utilities: [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | repository | operations, security | - | 2026-11-29 ([EUPL-1.2 for Pi-hole Core, with historical pre-3.0 commits excluded.](https://github.com/pi-hole/pi-hole/blob/master/LICENSE)) |
 | Media and file utilities: [immich-app/immich](https://github.com/immich-app/immich) | repository | operations | - | 2026-11-29 ([AGPL-3.0 for Immich 3.4.2.](https://github.com/immich-app/immich/blob/v3.4.2/LICENSE)) |
 | Media and file utilities: [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | repository | operations | - | 2026-11-29 ([MIT for repository content outside the designated directories. The engine and specified proprietary, SaaS, desktop, cloud and processor directories carry separate terms.](https://github.com/Stirling-Tools/Stirling-PDF/blob/v3.5.0/LICENSE)) |
 | Messaging: [lucasapolinarioo/zapfast-plus](https://github.com/lucasapolinarioo/zapfast-plus) | repository | desktop, operations | tos-check, experimental | 2026-12-02 ([MIT.](https://github.com/lucasapolinarioo/zapfast-plus/blob/2bbf5bdfb8ed16b4ff881d5564892429f6dd87d3/LICENSE)) |
-| Messaging: [WA-AKG](https://github.com/mrifqidaffaaditya/WA-AKG) | repository | desktop, mobile-app, api-integration | - | - ([MIT.](https://github.com/mrifqidaffaaditya/WA-AKG/blob/67acb95dd3a82e39ba870b24754ca6f2ca28e7ab/LICENSE)) |
+| Messaging: [WA-AKG](https://github.com/mrifqidaffaaditya/WA-AKG) | repository | desktop, mobile-app, api-integration | - | 2026-12-26 ([MIT.](https://github.com/mrifqidaffaaditya/WA-AKG/blob/67acb95dd3a82e39ba870b24754ca6f2ca28e7ab/LICENSE)) |
 | Messaging: [zapfast](https://github.com/crmne/zapfast) | repository | desktop, mobile-app, api-integration | - | 2026-11-29 ([MIT.](https://github.com/crmne/zapfast/blob/main/LICENSE)) |
-| Windows setup: [HeiDoc Windows/Office ISO downloader](https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool) | site | desktop | tos-check | - |
-| Windows setup: [Microsoft Activation Scripts](https://github.com/massgravel/microsoft-activation-scripts) | repository | desktop | licensing-check, tos-check | - ([GPL-3.0.](https://github.com/massgravel/Microsoft-Activation-Scripts/blob/6cfd6f455ffb4983ce567231d800f08c44c39f00/LICENSE)) |
-| Windows setup: [Offline NT Password & Registry Editor](https://pogostick.net/~pnh/ntpasswd/) | site | desktop | authorized-only | - |
+| Windows setup: [HeiDoc Windows/Office ISO downloader](https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool) | site | desktop | tos-check | 2026-12-26 |
+| Windows setup: [Microsoft Activation Scripts](https://github.com/massgravel/microsoft-activation-scripts) | repository | desktop | licensing-check, tos-check | 2026-12-26 ([GPL-3.0.](https://github.com/massgravel/Microsoft-Activation-Scripts/blob/6cfd6f455ffb4983ce567231d800f08c44c39f00/LICENSE)) |
+| Windows setup: [Offline NT Password & Registry Editor](https://pogostick.net/~pnh/ntpasswd/) | site | desktop | authorized-only | 2026-12-26 |
 | Windows setup: [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | repository | desktop | experimental | 2026-11-29 ([MIT.](https://github.com/Raphire/Win11Debloat/blob/master/LICENSE)) |
 | Windows setup: [Schneegans unattend generator](https://schneegans.de/windows/unattend-generator/) | site | desktop | - | 2026-11-29 ([MIT for the upstream answer-file generation library.](https://github.com/cschneegans/unattend-generator/blob/master/LICENSE.txt)) |
 | Windows setup: [winstall](https://winstall.app/) | site | desktop | - | 2026-11-29 ([GNU GPL version 3 for the web app source.](https://github.com/SplashtopInc/winstall/blob/master/LICENSE)) |
 | Windows/PC: [alztrk/opentaskbar](https://github.com/alztrk/opentaskbar) | repository | desktop | - | 2026-11-29 ([MIT.](https://github.com/alztrk/opentaskbar/blob/master/LICENSE)) |
-| Windows/PC: [DosukaSOL/PushFPS](https://github.com/DosukaSOL/PushFPS) | repository | desktop | - | - ([GPL-3.0.](https://github.com/DosukaSOL/PushFPS/blob/000afab4337ab47670c179cd492a6d4820a7ae0e/LICENSE)) |
+| Windows/PC: [DosukaSOL/PushFPS](https://github.com/DosukaSOL/PushFPS) | repository | desktop | - | 2026-12-26 ([GPL-3.0.](https://github.com/DosukaSOL/PushFPS/blob/000afab4337ab47670c179cd492a6d4820a7ae0e/LICENSE)) |
 | Windows/PC: [g-helper](https://github.com/seerge/g-helper) | repository | desktop, mobile-app | - | 2026-11-29 ([GPL-3.0 for G-Helper 0.291.](https://github.com/seerge/g-helper/blob/v0.291/LICENSE)) |
-| Windows/PC: [gpu-unlock](https://github.com/Zagitta/gpu-unlock) | repository | desktop, mobile-app | experimental | - |
+| Windows/PC: [gpu-unlock](https://github.com/Zagitta/gpu-unlock) | repository | desktop, mobile-app | experimental | 2026-12-26 |
 | Windows/PC: [hatchzip](https://github.com/xevrion/hatchzip) | repository | desktop, mobile-app | - | 2026-11-29 ([MIT OR Apache-2.0 for the project.](https://github.com/xevrion/hatchzip/blob/v0.1.11/Cargo.toml)) |
 | Windows/PC: [Magpie](https://github.com/Blinue/Magpie) | repository | desktop, mobile-app | - | 2026-11-29 ([GPL-3.0.](https://github.com/Blinue/Magpie/blob/v0.13.0/LICENSE)) |
-| Windows/PC: [MFG-SUPER-MOTION](https://github.com/NODIX-TECH/MFG-SUPER-MOTION) | repository | desktop, mobile-app | experimental | - |
+| Windows/PC: [MFG-SUPER-MOTION](https://github.com/NODIX-TECH/MFG-SUPER-MOTION) | repository | desktop, mobile-app | experimental | 2026-12-26 |
 | Windows/PC: [photocraft](https://github.com/storytold/photocraft) | repository | desktop, mobile-app | - | 2026-11-29 ([MIT OR Apache-2.0 for project code and original assets, with separate terms for third-party assets.](https://github.com/storytold/photocraft/blob/v0.23.1/ATTRIBUTION.md)) |
 | webOS TV development: [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) | list | frontend, devops | - | 2026-12-19 ([CC0-1.0.](https://github.com/tolgakurtuluss/awesome-webos/blob/1b9f4a378c4d9fb802a353b8154b0d3442e518cb/LICENSE)) |
 | webOS TV development: [Enact](https://github.com/enactjs/enact) | repository | frontend | - | 2026-11-29 ([Apache-2.0.](https://github.com/enactjs/enact/blob/master/LICENSE)) |
@@ -1068,11 +1063,11 @@ Areas: `game-modding`, `game-port`
 | 3D and game-engine agents: [blender/blender](https://github.com/blender/blender) | repository | game-modding, ai-automation | - | 2026-11-29 ([GPL-3.0-or-later \(official Blender 4.5.17 distribution\)](https://github.com/blender/blender/blob/v4.5.17/release/license/license.md)) |
 | 3D and game-engine agents: [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | repository | game-modding, ai-automation | - | 2026-11-29 ([MIT.](https://github.com/CoplayDev/unity-mcp/blob/19b66ecef4ac3a9be22a7a62ea21accb975c39e7/LICENSE)) |
 | 3D and game-engine agents: [DLR-RM/BlenderProc](https://github.com/DLR-RM/BlenderProc) | repository | game-modding, ai-automation | - | 2026-11-29 ([GNU GPL v3 \(BlenderProc 2.8.0 repository code\)](https://github.com/DLR-RM/BlenderProc/blob/v.2.8.0/LICENSE)) |
-| 3D and game-engine agents: [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | repository | game-modding, ai-automation | - | - ([Apache-2.0.](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE)) |
+| 3D and game-engine agents: [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | repository | game-modding, ai-automation | - | 2026-12-26 ([Apache-2.0.](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE)) |
 | 3D and game-engine agents: [Hyant4/Roblox-Blender-Animation-Skill](https://github.com/Hyant4/Roblox-Blender-Animation-Skill) | repository | game-modding, content-creation, ai-automation | - | 2026-12-02 |
 | 3D and game-engine agents: [JannisX11/blockbench](https://github.com/JannisX11/blockbench) | repository | game-modding, ux-design | - | 2026-11-29 ([GPL-3.0.](https://github.com/JannisX11/blockbench/blob/v5.2.3/LICENSE.MD)) |
-| Additional ports/runtimes: [cuesta4/shadPS4](https://github.com/cuesta4/shadPS4) | repository | game-modding, game-port | experimental | - ([GPL-2.0.](https://github.com/cuesta4/shadPS4/blob/a019a27610a5a36ecf159e9ee06fd6c0a3a8324e/LICENSE)) |
-| Additional ports/runtimes: [Supermedo/bloodborne_pc](https://github.com/Supermedo/bloodborne_pc) | repository | game-modding, game-port | experimental | - ([GPL-2.0.](https://github.com/Supermedo/bloodborne_pc/blob/17b8264ff178d46a90024a046293d16e35865fb6/LICENSE)) |
+| Additional ports/runtimes: [cuesta4/shadPS4](https://github.com/cuesta4/shadPS4) | repository | game-modding, game-port | experimental | 2026-12-26 ([GPL-2.0.](https://github.com/cuesta4/shadPS4/blob/a019a27610a5a36ecf159e9ee06fd6c0a3a8324e/LICENSE)) |
+| Additional ports/runtimes: [Supermedo/bloodborne_pc](https://github.com/Supermedo/bloodborne_pc) | repository | game-modding, game-port | experimental | 2026-12-26 ([GPL-2.0.](https://github.com/Supermedo/bloodborne_pc/blob/17b8264ff178d46a90024a046293d16e35865fb6/LICENSE)) |
 | Cited by Awesome-REA: [N64Recomp/N64Recomp](https://github.com/N64Recomp/N64Recomp) | tool | recompilation, game-port, reverse-engineering | - | 2026-12-08 ([MIT.](https://github.com/N64Recomp/N64Recomp/blob/598ce2080004a5672d604dceadbda436045307b7/LICENSE)) |
 | Cited by Calinou/awesome-gamedev, ellisonleao/magictools: [ikpil/DotRecast](https://github.com/ikpil/DotRecast) | repository | game-port, game-modding | - | 2026-12-19 ([Zlib.](https://github.com/ikpil/DotRecast/blob/6fce4ac0d59f4d4efdf9de0a9e5beae5784bca12/LICENSE.txt)) |
 | Cited by Calinou/awesome-gamedev, ellisonleao/magictools: [RodZill4/material-maker](https://github.com/RodZill4/material-maker) | tool | content-creation, game-modding, desktop | - | 2026-12-19 ([MIT.](https://github.com/RodZill4/material-maker/blob/8ab66fa760e241a125cfcacf54a204778d349f51/LICENSE.md)) |
@@ -1083,9 +1078,9 @@ Areas: `game-modding`, `game-port`
 | Cited by ellisonleao/magictools: [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) | repository | game-port, desktop | licensing-check | 2026-12-19 ([GPL-3.0.](https://github.com/OpenRA/OpenRA/blob/dd91713297f7219728a4ba9c9618a85de1091c43/COPYING)) |
 | Cited by ellisonleao/magictools, Yuan-ManX/ai-game-devtools: [Hugo-Dz/spritefusion-pixel-snapper](https://github.com/Hugo-Dz/spritefusion-pixel-snapper) | tool | content-creation, game-modding | - | 2026-12-19 ([MIT.](https://github.com/Hugo-Dz/spritefusion-pixel-snapper/blob/02f9315d73d3219274d17767b36d9a231a6b1f4b/LICENSE)) |
 | Cited by ellisonleao/magictools, Yuan-ManX/ai-game-devtools: [IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP) | repository | game-port, ai-automation, api-integration | - | 2026-12-19 ([Apache-2.0.](https://github.com/IvanMurzak/Unity-MCP/blob/24b9bbd810c822295f64349f0c29024b8bb4edf5/LICENSE)) |
-| Launchers/catalogs (verify content licensing): [Hydra Launcher](https://github.com/hydralauncher/hydra) | repository | game-modding, game-port | licensing-check | - ([MIT.](https://github.com/hydralauncher/hydra/blob/b275c4a25cd1f46ed47a524d342865eb04705def/LICENSE)) |
-| Mods and community: [Mundo Guitar Hero](https://mundoguitarhero.blogspot.com) | guide | game-modding, game-port | - | - |
-| Mods and community: [Ocarina of Time controller UI mod](https://gamebanana.com/mods/737074) | site | game-modding, game-port | licensing-check | - |
+| Launchers/catalogs (verify content licensing): [Hydra Launcher](https://github.com/hydralauncher/hydra) | repository | game-modding, game-port | licensing-check | 2026-12-26 ([MIT.](https://github.com/hydralauncher/hydra/blob/b275c4a25cd1f46ed47a524d342865eb04705def/LICENSE)) |
+| Mods and community: [Mundo Guitar Hero](https://mundoguitarhero.blogspot.com) | guide | game-modding, game-port | - | 2026-12-26 |
+| Mods and community: [Ocarina of Time controller UI mod](https://gamebanana.com/mods/737074) | site | game-modding, game-port | licensing-check | 2026-12-26 |
 
 ## Guides and threads
 
@@ -1093,18 +1088,18 @@ Areas: `reverse-engineering`
 
 | Reference | Kind | Areas | Risk | Reviewed |
 |---|---|---|---|---|
-| [Apple device model IDs](https://gist.github.com/adamawolf/3048717) | guide | mobile-app, reverse-engineering | - | - |
+| [Apple device model IDs](https://gist.github.com/adamawolf/3048717) | guide | mobile-app, reverse-engineering | - | 2026-12-26 |
 | [Archive: How to reverse anything \(thread\)](https://x.com/ArchiveExplorer/status/2116917748076834852) | guide | reverse-engineering | licensing-check | 2026-11-23 |
-| [Claude Code para Reverse Engineering](https://x.com/Gyome1_/status/2111774069783720195) | guide | reverse-engineering | - | - |
+| [Claude Code para Reverse Engineering](https://x.com/Gyome1_/status/2111774069783720195) | guide | reverse-engineering | - | 2026-12-26 |
 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | guide | backend, cloud-infrastructure | - | 2026-12-19 |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | list | backend, frontend, data-engineering | - | 2026-12-05 ([CC-BY-4.0.](https://github.com/EbookFoundation/free-programming-books/blob/e65eaaacd194f34c6c9f6b4d7260d9889002ba05/LICENSE)) |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | course | fullstack, frontend, backend | - | 2026-12-05 ([BSD-3-Clause.](https://github.com/freeCodeCamp/freeCodeCamp/blob/394dbaae8414e945331909e5dffa9e5feeed39ab/LICENSE.md)) |
-| [GitHub topic: android-reverse-engineering](https://github.com/topics/android-reverse-engineering) | list | reverse-engineering | - | - |
+| [GitHub topic: android-reverse-engineering](https://github.com/topics/android-reverse-engineering) | list | reverse-engineering | - | 2026-12-26 |
 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | guide | backend, data-engineering | - | 2026-12-05 ([CC-BY-SA-4.0.](https://github.com/jwasham/coding-interview-university/blob/2399df2f688ba9fafe11c399cc067d7270921bb1/LICENSE.txt)) |
 | [Movez: motion design studio with Opus 5.5 \(thread\)](https://x.com/0xMovez/status/2104216919033192746) | guide | content-creation | - | 2026-11-23 |
 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | guide | frontend, backend, devops | - | 2026-12-05 |
 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | list | fullstack, backend, frontend | - | 2026-12-19 ([MIT.](https://github.com/practical-tutorials/project-based-learning/blob/d40de8cd9f63920dae51a1331fa517003457af20/LICENSE.md)) |
-| [Reverse Engineering com Opus](https://x.com/0xMovez/status/2109604520770548146) | guide | reverse-engineering | - | - |
+| [Reverse Engineering com Opus](https://x.com/0xMovez/status/2109604520770548146) | guide | reverse-engineering | - | 2026-12-26 |
 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | repository | data-engineering, backend | - | 2026-12-04 ([MIT.](https://github.com/Universidade-Livre/ciencia-da-computacao/blob/b995c118fdb3929412004ee041a25c77cb0aa997/LICENSE)) |
 | Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [discourse/discourse](https://github.com/discourse/discourse) | course | cloud-infrastructure, backend | licensing-check | 2026-12-07 ([GPL-2.0.](https://github.com/discourse/discourse/blob/69b400fcd2b3bac0fe9ea143eeaeb1e732888465/LICENSE.txt)) |
 | Cited by build-your-own-x: [pomber/didact](https://github.com/pomber/didact) | guide | ai-automation, frontend | - | 2026-12-07 |
@@ -1128,7 +1123,7 @@ Areas: `operations`
 | [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | repository | devops, cloud-infrastructure, backend | - | 2026-12-26 |
 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | repository | data-analytics, backend | - | 2026-12-26 ([MIT.](https://github.com/duckdb/duckdb/blob/0a7e8df597f639b8e9d582962b9ae329a76e38e9/LICENSE)) |
 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) | list | api-integration | - | 2026-12-19 |
-| [gerenciador-viagens](https://github.com/AntonioMontanha/gerenciador-viagens) | repository | operations | - | - |
+| [gerenciador-viagens](https://github.com/AntonioMontanha/gerenciador-viagens) | repository | operations | - | 2026-12-26 |
 | [gethomepage/homepage](https://github.com/gethomepage/homepage) | repository | devops, cloud-infrastructure, frontend | licensing-check | 2026-12-26 ([GPL-3.0.](https://github.com/gethomepage/homepage/blob/e987201e22672c08901efeb6dc692918e30a60fe/LICENSE)) |
 | [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) | tool | browser-extension | tos-check, experimental | 2026-11-23 ([MIT.](https://github.com/havenicec/google-qr-sms-helper/blob/5ea1fd6d148004ba1b739a018155241fa9f8c98c/LICENSE)) |
 | [heyform/heyform](https://github.com/heyform/heyform) | repository | frontend, marketing, operations | licensing-check | 2026-12-26 ([AGPL-3.0.](https://github.com/heyform/heyform/blob/56970f932587d35c9b59a939d242446afc36c79b/LICENSE)) |
@@ -1139,7 +1134,7 @@ Areas: `operations`
 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | repository | reverse-engineering, security | experimental | 2026-12-26 ([AGPL-3.0.](https://github.com/jonathanmuller/NoModem/blob/9d2c0de44b8a285ef93622aacff0a7deec94aa25/LICENSE)) |
 | [kimai/kimai](https://github.com/kimai/kimai) | repository | operations, product-management | licensing-check | 2026-12-26 ([AGPL-3.0.](https://github.com/kimai/kimai/blob/55a9382660bf42cf78fecc3c46d08cc57d74e46a/LICENSE)) |
 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | repository | devops, cloud-infrastructure, operations | - | 2026-12-26 ([MIT.](https://github.com/louislam/uptime-kuma/blob/90ad84f78c9f4ae9a00b0dc38cc90496694e6b73/LICENSE)) |
-| [louvorja/desktop](https://github.com/louvorja/desktop) | repository | operations | - | - |
+| [louvorja/desktop](https://github.com/louvorja/desktop) | repository | operations | - | 2026-12-26 |
 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta) | repository | ecommerce, marketing, fullstack | tos-check | 2026-11-28 ([MIT.](https://github.com/matheusmongarde/pega-oferta/blob/ee30574608d90252b7a7db56efda8698c2dad7ea/LICENSE)) |
 | [nocodb/nocodb](https://github.com/nocodb/nocodb) | repository | backend, data-analytics, operations | licensing-check | 2026-12-26 |
 | [node-red/node-red](https://github.com/node-red/node-red) | repository | operations, api-integration | - | 2026-12-26 ([Apache-2.0.](https://github.com/node-red/node-red/blob/3d7a7c4b7432a52189bce4fc53fbdd8b8e281252/LICENSE)) |
@@ -1188,7 +1183,7 @@ Areas: `operations`
 | Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [firezone/firezone](https://github.com/firezone/firezone) | repository | cloud-infrastructure, devops | - | 2026-12-07 ([Apache-2.0.](https://github.com/firezone/firezone/blob/5f611f3ddddacf949d07fb25bf331bc55015685e/LICENSE)) |
 | Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) | repository | api-integration, backend, cloud-infrastructure | - | 2026-12-07 ([BSD-3-Clause.](https://github.com/Flagsmith/flagsmith/blob/b02af9a95d791b9af5a0db79b210f6c2620e594f/LICENSE.md)) |
 | Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [formbricks/formbricks](https://github.com/formbricks/formbricks) | repository | cloud-infrastructure, frontend | - | 2026-12-07 |
-| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [frappe/erpnext](https://github.com/frappe/erpnext) | repository | cloud-infrastructure, backend, sales | licensing-check | 2026-12-07 |
+| Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [frappe/erpnext](https://github.com/frappe/erpnext) | repository | cloud-infrastructure, backend, sales | licensing-check | 2026-12-26 ([GPL-3.0](https://github.com/frappe/erpnext/blob/d5f4810f81b1250d229af5ae7dd1edcd03afe748/license.txt)) |
 | Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [getlago/lago](https://github.com/getlago/lago) | repository | cloud-infrastructure, data-analytics | licensing-check | 2026-12-07 ([AGPL-3.0.](https://github.com/getlago/lago/blob/d7355d425efe78911726ce095cd05d1629d9d4b6/LICENSE)) |
 | Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | repository | cloud-infrastructure, backend, frontend | - | 2026-12-07 ([MIT.](https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/LICENSE)) |
 | Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives: [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) | repository | cloud-infrastructure, fullstack | - | 2026-12-07 ([Apache-2.0.](https://github.com/jitsi/jitsi-meet/blob/aa2f42712df84b1361078f321306b8e1e883d4e8/LICENSE)) |
@@ -1264,14 +1259,14 @@ Areas: `operations`
 | Cited by vinta/awesome-python, awesome-quant: [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels) | repository | backend | financial-risk | 2026-12-07 ([BSD-3-Clause.](https://github.com/statsmodels/statsmodels/blob/570b8bff3abe2a99e885f07310a00f19d8beabf2/LICENSE.txt)) |
 | Cited by vinta/awesome-python, awesome-quant: [sympy/sympy](https://github.com/sympy/sympy) | repository | backend | financial-risk | 2026-12-07 |
 | General utilities: [Cambridge Dictionary](https://dictionary.cambridge.org/) | site | content-creation | - | - |
-| General utilities: [Escola Virtual Gov](https://www.escolavirtual.gov.br/) | site | content-creation | - | - |
-| General utilities: [Gerador de chassi](https://geradornv.com.br/gerador-chassi/) | site | qa-testing | - | - |
-| General utilities: [Google Translate](https://translate.google.com/) | site | content-creation | - | - |
-| General utilities: [Grammarly](https://www.grammarly.com/grammar-check) | site | content-creation | - | - |
-| General utilities: [Invertexto \(text tools, temp mail\)](https://www.invertexto.com/) | site | qa-testing | - | - |
-| General utilities: [Mathway](https://www.mathway.com/) | site | content-creation | - | - |
-| General utilities: [Reverso Context](https://context.reverso.net/traducao/) | site | content-creation | - | - |
-| General utilities: [Temp Mail](https://etempmail.com/) | site | qa-testing | tos-check | - |
+| General utilities: [Escola Virtual Gov](https://www.escolavirtual.gov.br/) | site | content-creation | - | 2026-12-26 |
+| General utilities: [Gerador de chassi](https://geradornv.com.br/gerador-chassi/) | site | qa-testing | - | 2026-12-26 |
+| General utilities: [Google Translate](https://translate.google.com/) | site | content-creation | - | 2026-12-26 |
+| General utilities: [Grammarly](https://www.grammarly.com/grammar-check) | site | content-creation | - | 2026-12-26 |
+| General utilities: [Invertexto \(text tools, temp mail\)](https://www.invertexto.com/) | site | qa-testing | - | 2026-12-26 |
+| General utilities: [Mathway](https://www.mathway.com/) | site | content-creation | - | 2026-12-26 |
+| General utilities: [Reverso Context](https://context.reverso.net/traducao/) | site | content-creation | - | 2026-12-26 |
+| General utilities: [Temp Mail](https://etempmail.com/) | site | qa-testing | tos-check | 2026-12-26 |
 
 ## Reverse-engineering tools
 
@@ -1281,7 +1276,7 @@ Areas: `reverse-engineering`, `decompilation`
 |---|---|---|---|---|
 | [binwalk](https://github.com/ReFirmLabs/binwalk) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([MIT.](https://github.com/ReFirmLabs/binwalk/blob/v3.1.0/LICENSE)) |
 | [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) | repository | reverse-engineering, security | authorized-only | 2026-11-23 ([MIT.](https://github.com/bx33661/Wireshark-MCP/blob/ab80b9ae76e722f1cd37a290dbd8385a638e699c/LICENSE)) |
-| [Frida](https://github.com/frida/frida) | tool | reverse-engineering, decompilation | - | - |
+| [Frida](https://github.com/frida/frida) | tool | reverse-engineering, decompilation | - | 2026-12-26 |
 | [Gaffx/volatility-mcp](https://github.com/Gaffx/volatility-mcp) | repository | reverse-engineering, security | authorized-only | 2026-11-23 ([Apache-2.0.](https://github.com/Gaffx/volatility-mcp/blob/8c9aafcf530f73834ff014e36df09996f97688ef/LICENSE)) |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([Apache-2.0 for project source.](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.1.4_build/LICENSE)) |
 | [ImHex](https://github.com/WerWolv/ImHex) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([GNU GPL version 2.](https://github.com/WerWolv/ImHex/blob/v1.38.1/LICENSE)) |
@@ -1291,7 +1286,7 @@ Areas: `reverse-engineering`, `decompilation`
 | [rison1337/x64dbgMCP](https://github.com/rison1337/x64dbgMCP) | repository | reverse-engineering, security | authorized-only | 2026-11-23 ([GPL-3.0.](https://github.com/rison1337/x64dbgMCP/blob/a093282ea1dae067b43509675fe40c1896a4e7a3/LICENSE)) |
 | [sai2fast/zword](https://github.com/sai2fast/zword) | repository | reverse-engineering, decompilation, ai-automation | experimental | 2026-12-26 ([Apache-2.0.](https://github.com/sai2fast/zword/blob/913f9cd1616eaf5c0772249135f147866ea02f65/LICENSE)) |
 | [symgraph/GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP) | repository | reverse-engineering, decompilation | authorized-only | 2026-11-23 ([MIT.](https://github.com/symgraph/GhidrAssistMCP/blob/9c8d8256e3f99e0aae8067a4f09eec40838d0a4d/LICENSE)) |
-| [x64dbg](https://github.com/x64dbg/x64dbg) | tool | reverse-engineering, decompilation | - | - |
+| [x64dbg](https://github.com/x64dbg/x64dbg) | tool | reverse-engineering, decompilation | - | 2026-12-26 |
 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | repository | reverse-engineering, security, ai-automation | authorized-only | 2026-12-26 ([MIT.](https://github.com/zhaoxuya520/reverse-skill/blob/b972ad0e90f26d8f044828f004da22a4a585da12/LICENSE)) |
 | Cited by SubmitGame/awesome-decomp-games, yibie/awesome-rea: [zeldaret/oot](https://github.com/zeldaret/oot) | repository | decompilation, reverse-engineering | licensing-check | 2026-12-08 |
 | Cited by awesome-reverse-engineer-anything, Awesome-REA: [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games) | list | reverse-engineering, decompilation, recompilation | - | 2026-12-19 ([CC0-1.0.](https://github.com/SubmitGame/awesome-decomp-games/blob/19eb496c8bf862227b4b033d021385f3f10804f0/LICENSE)) |
@@ -1306,11 +1301,11 @@ Areas: `reverse-engineering`, `decompilation`
 | Identify: [capa](https://github.com/mandiant/capa) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([Apache-2.0.](https://github.com/mandiant/capa/blob/v10.0.0/LICENSE.txt)) |
 | Identify: [Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([MIT for the application repository.](https://github.com/horsicq/Detect-It-Easy/blob/master/LICENSE)) |
 | Identify: [LIEF](https://github.com/lief-project/LIEF) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([Apache-2.0 for the open-source LIEF project.](https://github.com/lief-project/LIEF/blob/main/LICENSE)) |
-| REA ecosystem: [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | repository | reverse-engineering, decompilation, ai-automation | authorized-only, experimental | - ([MIT.](https://github.com/1llu50ry/Decompile/blob/e40f12bd97f1ec062f46a052167c4549dc050a22/LICENSE)) |
-| Read the logic: [angr](https://github.com/angr/angr) | tool | reverse-engineering, decompilation | - | - ([BSD-2-Clause.](https://github.com/angr/angr/blob/93d016e520aa03428e56e889ade56f4138d3fbf9/LICENSE)) |
+| REA ecosystem: [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile) | repository | reverse-engineering, decompilation, ai-automation | authorized-only, experimental | 2026-12-26 ([MIT.](https://github.com/1llu50ry/Decompile/blob/e40f12bd97f1ec062f46a052167c4549dc050a22/LICENSE)) |
+| Read the logic: [angr](https://github.com/angr/angr) | tool | reverse-engineering, decompilation | - | 2026-12-26 ([BSD-2-Clause.](https://github.com/angr/angr/blob/93d016e520aa03428e56e889ade56f4138d3fbf9/LICENSE)) |
 | Read the logic: [Cutter](https://github.com/rizinorg/cutter) | tool | reverse-engineering, decompilation | - | 2026-11-29 ([GNU GPL version 3.](https://github.com/rizinorg/cutter/blob/dev/COPYING)) |
-| Read the logic: [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | tool | reverse-engineering, decompilation | - | - ([MIT.](https://github.com/mrexodia/ida-pro-mcp/blob/127f4da7aaad8a5eceee98b28a82f7387d22cb4f/LICENSE)) |
-| Read the logic: [radare2](https://github.com/radareorg/radare2) | tool | reverse-engineering, decompilation | - | - |
+| Read the logic: [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | tool | reverse-engineering, decompilation | - | 2026-12-26 ([MIT.](https://github.com/mrexodia/ida-pro-mcp/blob/127f4da7aaad8a5eceee98b28a82f7387d22cb4f/LICENSE)) |
+| Read the logic: [radare2](https://github.com/radareorg/radare2) | tool | reverse-engineering, decompilation | - | 2026-12-26 |
 
 ## Managed and Android analysis
 
@@ -1319,7 +1314,7 @@ Areas: `reverse-engineering`, `mobile-app`
 | Reference | Kind | Areas | Risk | Reviewed |
 |---|---|---|---|---|
 | [aistra0528/Hail](https://github.com/aistra0528/Hail) | repository | mobile-app | authorized-only | 2026-12-19 ([GPL-3.0.](https://github.com/aistra0528/Hail/blob/f53e7bb255c2f51fbd8e5e46591907d89453c5db/LICENSE)) |
-| [apk.sh](https://github.com/ax/apk.sh) | tool | reverse-engineering, mobile-app | - | - ([GPL-3.0.](https://github.com/ax/apk.sh/blob/2a1ed25e861dacfb4fec1aef7b099813abff24ed/LICENSE)) |
+| [apk.sh](https://github.com/ax/apk.sh) | tool | reverse-engineering, mobile-app | - | 2026-12-26 ([GPL-3.0.](https://github.com/ax/apk.sh/blob/2a1ed25e861dacfb4fec1aef7b099813abff24ed/LICENSE)) |
 | [APKEditor](https://github.com/REAndroid/APKEditor) | tool | reverse-engineering, mobile-app | - | 2026-11-29 ([Apache-2.0.](https://github.com/REAndroid/APKEditor/blob/master/LICENSE)) |
 | [Apktool](https://github.com/iBotPeaches/Apktool) | tool | reverse-engineering, mobile-app | - | 2026-11-29 ([Apache-2.0.](https://github.com/iBotPeaches/Apktool/blob/main/LICENSE.md)) |
 | [ILSpy](https://github.com/icsharpcode/ILSpy) | tool | reverse-engineering, mobile-app | - | 2026-11-29 ([MIT.](https://github.com/icsharpcode/ILSpy/blob/v11.0/LICENSE)) |
@@ -1331,8 +1326,8 @@ Areas: `reverse-engineering`, `mobile-app`
 | [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | repository | mobile-app, desktop | authorized-only | 2026-12-19 ([GPL-3.0.](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/blob/61fda8ba7b07aff0fb1351e705455ae3961fb868/LICENSE)) |
 | [zinja-coder/apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server) | repository | reverse-engineering, mobile-app | authorized-only | 2026-11-23 ([Apache-2.0.](https://github.com/zinja-coder/apktool-mcp-server/blob/12bb33134af905923a0a58643dcc35fd694ad6f6/LICENSE)) |
 | [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | repository | reverse-engineering, decompilation, mobile-app | authorized-only | 2026-11-23 ([Apache-2.0.](https://github.com/zinja-coder/jadx-ai-mcp/blob/e2275bfb47afbc9e6b7022a19e78456b1ff7f078/LICENSE)) |
-| Android/TV: [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) | repository | mobile-app, desktop | experimental | - ([MIT.](https://github.com/RoutineMiku/apkstart/blob/16790ddc426b9f94111a2a8f84f24671bdc70481/LICENSE)) |
-| Watch it run: [objection](https://github.com/sensepost/objection) | tool | reverse-engineering, mobile-app | - | - ([GPL-3.0.](https://github.com/sensepost/objection/blob/3ef6f9bdcd64c6181a1b01eb11104b7204ec6308/LICENSE)) |
+| Android/TV: [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) | repository | mobile-app, desktop | experimental | 2026-12-26 ([MIT.](https://github.com/RoutineMiku/apkstart/blob/16790ddc426b9f94111a2a8f84f24671bdc70481/LICENSE)) |
+| Watch it run: [objection](https://github.com/sensepost/objection) | tool | reverse-engineering, mobile-app | - | 2026-12-26 ([GPL-3.0.](https://github.com/sensepost/objection/blob/3ef6f9bdcd64c6181a1b01eb11104b7204ec6308/LICENSE)) |
 
 ## Web, Electron and API analysis
 
@@ -1351,24 +1346,24 @@ Areas: `reverse-engineering`, `api-integration`, `security`
 | [mitmproxy2swagger](https://github.com/alufers/mitmproxy2swagger) | tool | reverse-engineering, api-integration, security | - | 2026-11-29 ([MIT as declared by the package manifest.](https://github.com/alufers/mitmproxy2swagger/blob/master/pyproject.toml)) |
 | [NaiboWang/EasySpider](https://github.com/NaiboWang/EasySpider) | repository | data-engineering, qa-testing | tos-check | 2026-11-29 ([AGPL-3.0.](https://github.com/NaiboWang/EasySpider/blob/master/LICENSE)) |
 | [plausible/analytics](https://github.com/plausible/analytics) | repository | data-analytics, marketing | - | 2026-11-29 ([AGPL-3.0 for the Plausible Analytics application.](https://github.com/plausible/analytics/blob/master/LICENSE.md)) |
-| [Scrapling](https://github.com/D4Vinci/Scrapling) | tool | reverse-engineering, api-integration, security | - | - ([BSD-3-Clause.](https://github.com/D4Vinci/Scrapling/blob/6a884032968ca97fb503d9628848454e59b06f10/LICENSE)) |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | tool | reverse-engineering, api-integration, security | - | 2026-12-26 ([BSD-3-Clause.](https://github.com/D4Vinci/Scrapling/blob/6a884032968ca97fb503d9628848454e59b06f10/LICENSE)) |
 | [scrapy/scrapy](https://github.com/scrapy/scrapy) | repository | data-engineering, backend | tos-check | 2026-11-29 ([BSD-3-Clause.](https://github.com/scrapy/scrapy/blob/master/LICENSE)) |
 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | repository | ai-automation, data-engineering | tos-check | 2026-11-29 ([Apache-2.0 with an attribution clause in the repository license.](https://github.com/unclecode/crawl4ai/blob/main/LICENSE)) |
 | [webcrack](https://github.com/j4k0xb/webcrack) | tool | reverse-engineering, api-integration, security | - | 2026-11-29 ([MIT.](https://github.com/j4k0xb/webcrack/blob/master/LICENSE)) |
-| Dev utilities: [ARM converter](https://armconverter.com/) | site | reverse-engineering | - | - |
-| Dev utilities: [Base64 decode](https://www.base64decode.org/) | site | api-integration, frontend | - | - |
-| Dev utilities: [CodeSandbox](https://codesandbox.io/) | site | api-integration, frontend | - | - |
-| Dev utilities: [ConvertCSV](https://www.convertcsv.com/) | site | api-integration, frontend | - | - |
+| Dev utilities: [ARM converter](https://armconverter.com/) | site | reverse-engineering | - | 2026-12-26 |
+| Dev utilities: [Base64 decode](https://www.base64decode.org/) | site | api-integration, frontend | - | 2026-12-26 |
+| Dev utilities: [CodeSandbox](https://codesandbox.io/) | site | api-integration, frontend | - | 2026-12-26 |
+| Dev utilities: [ConvertCSV](https://www.convertcsv.com/) | site | api-integration, frontend | - | 2026-12-26 |
 | Dev utilities: [corvo-technology/corvo-nfse](https://github.com/corvo-technology/corvo-nfse) | repository | api-integration, backend, ai-automation | licensing-check | 2026-12-02 ([AGPL-3.0.](https://github.com/corvo-technology/corvo-nfse/blob/11d3782543d04597c68258e8f34e3e6423b20418/LICENSE)) |
 | Dev utilities: [CSS Diner](https://flukeout.github.io/) | site | api-integration, frontend | - | 2026-11-29 ([MPL-2.0 for the project source.](https://github.com/flukeout/css-diner/blob/develop/LICENSE)) |
-| Dev utilities: [Diffchecker](https://www.diffchecker.com/) | site | api-integration, frontend | - | - |
+| Dev utilities: [Diffchecker](https://www.diffchecker.com/) | site | api-integration, frontend | - | 2026-12-26 |
 | Dev utilities: [gabrielbuzziv/emissor-nfse-nacional](https://github.com/gabrielbuzziv/emissor-nfse-nacional) | repository | api-integration | - | 2026-11-29 ([MIT.](https://github.com/gabrielbuzziv/emissor-nfse-nacional/blob/c3f54e87ba9f52e4b28e62a8955149ecb63ee851/LICENSE)) |
-| Dev utilities: [JSON Formatter](https://jsonformatter.org/) | site | api-integration, frontend | - | - |
+| Dev utilities: [JSON Formatter](https://jsonformatter.org/) | site | api-integration, frontend | - | 2026-12-26 |
 | Dev utilities: [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web) | site | api-integration, frontend | - | 2026-11-29 ([The documentation defaults to CC-BY-SA-2.5-or-later. Code samples added on or after August 20, 2010 use CC0.](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license)) |
 | Dev utilities: [PrimeNG](https://primeng.org/) | site | api-integration, frontend | - | 2026-11-29 ([MIT for PrimeNG community releases. LTS releases have separate commercial terms.](https://github.com/primefaces/primeng/blob/20.0.0/LICENSE.md)) |
-| Dev utilities: [Replit](https://replit.com/) | site | api-integration, frontend | - | - |
+| Dev utilities: [Replit](https://replit.com/) | site | api-integration, frontend | - | 2026-12-26 |
 | Dev utilities: [Swagger Editor](https://editor.swagger.io/) | site | api-integration, frontend | - | 2026-11-29 ([Apache-2.0.](https://github.com/swagger-api/swagger-editor/blob/main/LICENSES/Apache-2.0.txt)) |
-| Dev utilities: [XPath cheatsheet](https://devhints.io/xpath) | site | api-integration, frontend | - | - |
+| Dev utilities: [XPath cheatsheet](https://devhints.io/xpath) | site | api-integration, frontend | - | 2026-12-26 |
 | Follow the traffic: [Wireshark](https://github.com/wireshark/wireshark) | tool | reverse-engineering, api-integration, security | - | 2026-11-29 ([GNU GPL version 2 or later.](https://www.wireshark.org/docs/wsdg_html_chunked/ChSrcContribute.html)) |
 
 ## Shader and PC gaming tools
@@ -1377,25 +1372,25 @@ Areas: `game-port`
 
 | Reference | Kind | Areas | Risk | Reviewed |
 |---|---|---|---|---|
-| [bluewake](https://github.com/chrissotraidis/bluewake) | repository | game-port, reverse-engineering | licensing-check, experimental | - ([GPL-3.0.](https://github.com/chrissotraidis/bluewake/blob/2932551785a3b72274b59d0b14237f53f53c6cc1/LICENSE)) |
+| [bluewake](https://github.com/chrissotraidis/bluewake) | repository | game-port, reverse-engineering | licensing-check, experimental | 2026-12-26 ([GPL-3.0.](https://github.com/chrissotraidis/bluewake/blob/2932551785a3b72274b59d0b14237f53f53c6cc1/LICENSE)) |
 | [dazacode/vilauncher](https://github.com/dazacode/vilauncher) | repository | desktop, game-port | licensing-check, experimental | 2026-11-28 ([GPL-3.0.](https://github.com/dazacode/vilauncher/blob/81d7970aa5b47c02f90bb9147439af03220e6ead/LICENSE)) |
-| [PS-Game-Patch](https://github.com/illusionyy/PS-Game-Patch) | repository | game-modding | licensing-check | - |
-| [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) | tool | game-port | - | - ([GPL-3.0.](https://github.com/BlueHeisenberg/SCSKiller/blob/05205ef1f6c3914b1f1245d133ebc710e2d30b52/LICENSE)) |
-| [shadPS4 \(AYOUB1080p fork\)](https://github.com/weshayoub92/shadPS4-AYOUB1080p) | repository | game-port | licensing-check, experimental | - ([GPL-2.0.](https://github.com/weshayoub92/shadPS4-AYOUB1080p/blob/153a5aa7f6b6be0e547d46719b793cb5145571d7/LICENSE)) |
+| [PS-Game-Patch](https://github.com/illusionyy/PS-Game-Patch) | repository | game-modding | licensing-check | 2026-12-26 |
+| [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) | tool | game-port | - | 2026-12-26 ([GPL-3.0.](https://github.com/BlueHeisenberg/SCSKiller/blob/05205ef1f6c3914b1f1245d133ebc710e2d30b52/LICENSE)) |
+| [shadPS4 \(AYOUB1080p fork\)](https://github.com/weshayoub92/shadPS4-AYOUB1080p) | repository | game-port | licensing-check, experimental | 2026-12-26 ([GPL-2.0.](https://github.com/weshayoub92/shadPS4-AYOUB1080p/blob/153a5aa7f6b6be0e547d46719b793cb5145571d7/LICENSE)) |
 | [villevu/UnhobbleX](https://github.com/villevu/UnhobbleX) | repository | game-modding, game-port | - | 2026-12-23 ([MIT.](https://github.com/villevu/UnhobbleX/blob/f2f243af942ccedb8e16d4abae4d7a5fee52fd08/LICENSE)) |
-| Additional ports/runtimes: [adriadam10/mkw-recomp](https://github.com/adriadam10/mkw-recomp) | repository | game-port, decompilation | licensing-check, experimental | - ([MIT.](https://github.com/adriadam10/mkw-recomp/blob/67e853355ab15a0ebd6c1fa66503fb2db5e67a80/LICENSE)) |
-| Additional ports/runtimes: [Frizti/Fritchii](https://github.com/Frizti/Fritchii) | repository | game-port | licensing-check, experimental | - ([GPL-3.0.](https://github.com/Frizti/Fritchii/blob/f66ea633db6058efe31a9611718019e5bd1667eb/LICENSE.txt)) |
-| Additional ports/runtimes: [imnotsharingmyname/pcportastrobot](https://github.com/imnotsharingmyname/pcportastrobot) | repository | game-port | licensing-check, experimental | - |
+| Additional ports/runtimes: [adriadam10/mkw-recomp](https://github.com/adriadam10/mkw-recomp) | repository | game-port, decompilation | licensing-check, experimental | 2026-12-26 ([MIT.](https://github.com/adriadam10/mkw-recomp/blob/67e853355ab15a0ebd6c1fa66503fb2db5e67a80/LICENSE)) |
+| Additional ports/runtimes: [Frizti/Fritchii](https://github.com/Frizti/Fritchii) | repository | game-port | licensing-check, experimental | 2026-12-26 ([GPL-3.0.](https://github.com/Frizti/Fritchii/blob/f66ea633db6058efe31a9611718019e5bd1667eb/LICENSE.txt)) |
+| Additional ports/runtimes: [imnotsharingmyname/pcportastrobot](https://github.com/imnotsharingmyname/pcportastrobot) | repository | game-port | licensing-check, experimental | 2026-12-26 |
 | Additional ports/runtimes: [Senaxx/KytyPS5](https://github.com/Senaxx/KytyPS5) | repository | game-port, reverse-engineering | experimental, licensing-check | 2026-12-02 ([GPL-2.0.](https://github.com/Senaxx/KytyPS5/blob/ec6c3f18460d6b101bce61b51ca04dfef22ddaba/LICENSE)) |
 | Cited by Awesome-REA: [baldurk/renderdoc](https://github.com/baldurk/renderdoc) | repository | reverse-engineering, game-port | - | 2026-12-07 ([MIT.](https://github.com/baldurk/renderdoc/blob/4eccbe87176c44bad9b7eabdb1df26ce5b91f8d7/LICENSE.md)) |
 | Cited by Calinou/awesome-gamedev, ellisonleao/magictools: [bkaradzic/bgfx](https://github.com/bkaradzic/bgfx) | repository | game-port, desktop | - | 2026-12-19 ([BSD-2-Clause.](https://github.com/bkaradzic/bgfx/blob/480b30456b652d39d5bff0e2cdba07755f3bb910/LICENSE)) |
 | Cited by Calinou/awesome-gamedev, ellisonleao/magictools: [ocornut/imgui](https://github.com/ocornut/imgui) | repository | game-port, desktop, game-modding | - | 2026-12-19 ([MIT.](https://github.com/ocornut/imgui/blob/4ae4a14e113feba6235430a2399253a18da67a60/LICENSE.txt)) |
-| Console homebrew: [Can I Root My TV?](https://cani.rootmy.tv/) | site | game-modding, game-port | authorized-only | - |
-| Console homebrew: [evoX Pegasus Store](https://nexgen999.github.io/evoX-CoreOS-WebUI/pegasus-store_en.html) | site | game-modding, game-port | experimental | - |
+| Console homebrew: [Can I Root My TV?](https://cani.rootmy.tv/) | site | game-modding, game-port | authorized-only | 2026-12-26 |
+| Console homebrew: [evoX Pegasus Store](https://nexgen999.github.io/evoX-CoreOS-WebUI/pegasus-store_en.html) | site | game-modding, game-port | experimental | 2026-12-26 |
 | Console homebrew: [Prospero Patches](https://prosperopatches.com/) | site | game-modding, game-port | licensing-check | - |
 | Console homebrew: [PS3 updates \(aldostools\)](https://ps3.aldostools.org/updates.html) | site | game-modding, game-port | licensing-check | - |
 | Launchers/catalogs (verify content licensing): [elripalda/RecompLauncher](https://github.com/elripalda/RecompLauncher) | repository | game-port, recompilation | licensing-check | 2026-12-19 ([GPL-3.0.](https://github.com/elripalda/RecompLauncher/blob/87a643135dd8b728278515a7f212109e6c9d1b91/LICENSE)) |
-| Launchers/catalogs (verify content licensing): [OpenPortsGames — Android ports](https://openportsgames.com/en/android/) | site | game-port, mobile-app | licensing-check | - |
+| Launchers/catalogs (verify content licensing): [OpenPortsGames — Android ports](https://openportsgames.com/en/android/) | site | game-port, mobile-app | licensing-check | 2026-12-26 |
 
 ## Reverse engineering learning path
 
@@ -1403,40 +1398,40 @@ Areas: `reverse-engineering`, `decompilation`
 
 | Reference | Kind | Areas | Risk | Reviewed |
 |---|---|---|---|---|
-| Books: [Practical Binary Analysis](https://nostarch.com/binaryanalysis/) | book | reverse-engineering, decompilation | - | - |
-| Books: [Practical Malware Analysis](https://nostarch.com/malware) | book | reverse-engineering, decompilation, security | - | - |
+| Books: [Practical Binary Analysis](https://nostarch.com/binaryanalysis/) | book | reverse-engineering, decompilation | - | 2026-12-26 |
+| Books: [Practical Malware Analysis](https://nostarch.com/malware) | book | reverse-engineering, decompilation, security | - | 2026-12-26 |
 | Books: [Reverse Engineering for Beginners](https://go.yurichev.com) | book | reverse-engineering, decompilation | - | - |
 | Books: [Reversing: Secrets of Reverse Engineering](https://www.wiley.com/en-us/Reversing:+Secrets+of+Reverse+Engineering-p-9780764574818) | book | reverse-engineering, decompilation | - | - |
-| Books: [The Android Malware Handbook](https://nostarch.com/androidmalwarehandbook) | book | reverse-engineering, mobile-app | - | - |
-| Books: [The Ghidra Book, 2nd Edition](https://nostarch.com/ghidra-book-2e) | book | reverse-engineering, decompilation | - | - |
-| Courses: [Malware Unicorn RE101](https://malwareunicorn.org/workshops/re101) | course | reverse-engineering, decompilation, security | - | - |
-| Courses: [mytechnotalent Reverse-Engineering tutorial](https://github.com/mytechnotalent/Reverse-Engineering) | course | reverse-engineering, decompilation | - | - ([Apache-2.0.](https://github.com/mytechnotalent/Reverse-Engineering/blob/ff2d7d9c4f9ac4abc39d8d2aec32b03cb33df945/LICENSE)) |
-| Courses: [Nightmare](https://github.com/guyinatuxedo/nightmare) | course | reverse-engineering, decompilation, security | - | - |
-| Courses: [OpenSecurityTraining2 x86-64 assembly](https://p.ost2.fyi) | course | reverse-engineering, decompilation | - | - |
-| Courses: [OWASP Mobile Application Security](https://mas.owasp.org) | course | reverse-engineering, mobile-app, security | - | - |
-| Courses: [pwn.college reverse engineering](https://pwn.college/intro-re-pwn~5933fc84/reversing/) | course | reverse-engineering, decompilation | - | - |
-| Courses: [pwn.college Reversing Hell](https://pwn.college/reversing-hell/) | course | reverse-engineering, decompilation | - | - |
-| Courses: [RPISEC Modern Binary Exploitation](https://github.com/RPISEC/MBE) | course | reverse-engineering, decompilation, security | - | - ([BSD-2-Clause.](https://github.com/RPISEC/MBE/blob/200debfff3adf7beeff5e597e9ca9493b779a77e/LICENSE)) |
+| Books: [The Android Malware Handbook](https://nostarch.com/androidmalwarehandbook) | book | reverse-engineering, mobile-app | - | 2026-12-26 |
+| Books: [The Ghidra Book, 2nd Edition](https://nostarch.com/ghidra-book-2e) | book | reverse-engineering, decompilation | - | 2026-12-26 |
+| Courses: [Malware Unicorn RE101](https://malwareunicorn.org/workshops/re101) | course | reverse-engineering, decompilation, security | - | 2026-12-26 |
+| Courses: [mytechnotalent Reverse-Engineering tutorial](https://github.com/mytechnotalent/Reverse-Engineering) | course | reverse-engineering, decompilation | - | 2026-12-26 ([Apache-2.0.](https://github.com/mytechnotalent/Reverse-Engineering/blob/ff2d7d9c4f9ac4abc39d8d2aec32b03cb33df945/LICENSE)) |
+| Courses: [Nightmare](https://github.com/guyinatuxedo/nightmare) | course | reverse-engineering, decompilation, security | - | 2026-12-26 |
+| Courses: [OpenSecurityTraining2 x86-64 assembly](https://p.ost2.fyi) | course | reverse-engineering, decompilation | - | 2026-12-26 |
+| Courses: [OWASP Mobile Application Security](https://mas.owasp.org) | course | reverse-engineering, mobile-app, security | - | 2026-12-26 |
+| Courses: [pwn.college reverse engineering](https://pwn.college/intro-re-pwn~5933fc84/reversing/) | course | reverse-engineering, decompilation | - | 2026-12-26 |
+| Courses: [pwn.college Reversing Hell](https://pwn.college/reversing-hell/) | course | reverse-engineering, decompilation | - | 2026-12-26 |
+| Courses: [RPISEC Modern Binary Exploitation](https://github.com/RPISEC/MBE) | course | reverse-engineering, decompilation, security | - | 2026-12-26 ([BSD-2-Clause.](https://github.com/RPISEC/MBE/blob/200debfff3adf7beeff5e597e9ca9493b779a77e/LICENSE)) |
 | Lists: [awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) | list | reverse-engineering, decompilation | - | 2026-12-19 ([MIT.](https://github.com/alexgaoth/awesome-reverse-engineered/blob/405dae10017aa3b8548cc0cf33082a79ed6e20d3/LICENSE)) |
 | Lists: [awesome-reverse-engineering \(morluto\)](https://github.com/morluto/awesome-reverse-engineering) | list | reverse-engineering, decompilation | - | 2026-12-19 ([CC0-1.0.](https://github.com/morluto/awesome-reverse-engineering/blob/785ac4d78a18dda0aa2722dc1ccdd457552938b6/LICENSE)) |
 | Lists: [awesome-reversing](https://github.com/tylerha97/awesome-reversing) | list | reverse-engineering, decompilation | - | 2026-12-19 |
 | Lists: [rea-gems](https://github.com/sqwu/rea-gems) | list | reverse-engineering, decompilation | - | 2026-12-19 |
 | Lists: [reverse-engineering \(wtsxDev\)](https://github.com/wtsxDev/reverse-engineering) | list | reverse-engineering, decompilation | - | 2026-12-19 |
 | Lists: [reverseengineering-reading-list](https://github.com/onethawt/reverseengineering-reading-list) | list | reverse-engineering, decompilation | - | 2026-12-19 |
-| Method: [Does reverse engineering need a bigger model?](https://rea.tools/blog/reverse-engineering-models/) | guide | reverse-engineering, decompilation | - | - |
-| Method: [FilmCraft AGENTS.md \(clean-room contributor rules\)](https://github.com/storytold/filmcraft/blob/main/AGENTS.md) | guide | reverse-engineering, decompilation, ai-automation | - | - |
-| Method: [REA Field Kit \(targets, prompts, roadmap\)](https://rea-library.vercel.app) | site | reverse-engineering, decompilation | - | - |
-| Method: [Touhou reconstruction with agents \(oracle lessons\)](https://rea.tools/blog/touhou-reconstruction/) | guide | reverse-engineering, decompilation, qa-testing | - | - |
-| Papers: [AutoDecompiler](https://arxiv.org/abs/2606.16162) | paper | reverse-engineering, decompilation | - | - |
-| Papers: [Automatically Attacking Software RE Agents](https://arxiv.org/abs/2605.30667) | paper | reverse-engineering, decompilation, security, ai-automation | - | - |
-| Papers: [Decomperson \(USENIX Security 2022\)](https://www.usenix.org/conference/usenixsecurity22/presentation/burk) | paper | reverse-engineering, decompilation | - | - |
-| Papers: [DIRTY \(USENIX Security 2022\)](https://www.usenix.org/system/files/sec22-chen-qibin.pdf) | paper | reverse-engineering, decompilation | - | - |
-| Papers: [LLM4Decompile](https://arxiv.org/abs/2403.05286) | paper | reverse-engineering, decompilation | - | - |
-| Papers: [SALT4Decompile](https://arxiv.org/abs/2509.14646) | paper | reverse-engineering, decompilation | - | - |
-| Start here: [REA first investigation \(Notes export\)](https://rea.tools/first-investigation/) | guide | reverse-engineering, decompilation | - | - |
-| Start here: [REA MCP prompts](https://github.com/morluto/rea/blob/main/docs/mcp-prompts.md) | guide | reverse-engineering, decompilation | - | - |
-| Start here: [REA official site and guides](https://rea.tools) | site | reverse-engineering, decompilation | - | - |
-| Start here: [REA showcases \(Notion, DX-Ball, Aegis APK, TH04\)](https://rea.tools/showcase/) | guide | reverse-engineering, decompilation | - | - |
+| Method: [Does reverse engineering need a bigger model?](https://rea.tools/blog/reverse-engineering-models/) | guide | reverse-engineering, decompilation | - | 2026-12-26 |
+| Method: [FilmCraft AGENTS.md \(clean-room contributor rules\)](https://github.com/storytold/filmcraft/blob/main/AGENTS.md) | guide | reverse-engineering, decompilation, ai-automation | - | 2026-12-26 |
+| Method: [REA Field Kit \(targets, prompts, roadmap\)](https://rea-library.vercel.app) | site | reverse-engineering, decompilation | - | 2026-12-26 |
+| Method: [Touhou reconstruction with agents \(oracle lessons\)](https://rea.tools/blog/touhou-reconstruction/) | guide | reverse-engineering, decompilation, qa-testing | - | 2026-12-26 |
+| Papers: [AutoDecompiler](https://arxiv.org/abs/2606.16162) | paper | reverse-engineering, decompilation | - | 2026-12-26 |
+| Papers: [Automatically Attacking Software RE Agents](https://arxiv.org/abs/2605.30667) | paper | reverse-engineering, decompilation, security, ai-automation | - | 2026-12-26 |
+| Papers: [Decomperson \(USENIX Security 2022\)](https://www.usenix.org/conference/usenixsecurity22/presentation/burk) | paper | reverse-engineering, decompilation | - | 2026-12-26 |
+| Papers: [DIRTY \(USENIX Security 2022\)](https://www.usenix.org/system/files/sec22-chen-qibin.pdf) | paper | reverse-engineering, decompilation | - | 2026-12-26 |
+| Papers: [LLM4Decompile](https://arxiv.org/abs/2403.05286) | paper | reverse-engineering, decompilation | - | 2026-12-26 |
+| Papers: [SALT4Decompile](https://arxiv.org/abs/2509.14646) | paper | reverse-engineering, decompilation | - | 2026-12-26 |
+| Start here: [REA first investigation \(Notes export\)](https://rea.tools/first-investigation/) | guide | reverse-engineering, decompilation | - | 2026-12-26 |
+| Start here: [REA guide](https://github.com/morluto/rea/blob/main/docs/rea-guide.md) | guide | reverse-engineering, decompilation | - | 2026-12-26 |
+| Start here: [REA official site and guides](https://rea.tools) | site | reverse-engineering, decompilation | - | 2026-12-26 |
+| Start here: [REA showcases \(Notion, DX-Ball, Aegis APK, TH04\)](https://rea.tools/showcase/) | guide | reverse-engineering, decompilation | - | 2026-12-26 |
 
 ## Rebuild and teardown stack
 
@@ -1444,8 +1439,8 @@ Areas: `content-creation`, `frontend`, `ux-design`
 
 | Reference | Kind | Areas | Risk | Reviewed |
 |---|---|---|---|---|
-| [apex-compute/ANR](https://github.com/apex-compute/ANR) | repository | ai-automation | experimental | - |
-| [apex-compute/unified-engine](https://github.com/apex-compute/unified-engine) | repository | ai-automation | experimental | - ([MIT.](https://github.com/apex-compute/unified-engine/blob/0efd5eb2f135c8096833f0b3b7b56645df4226f3/LICENSE)) |
+| [apex-compute/ANR](https://github.com/apex-compute/ANR) | repository | ai-automation | experimental | 2026-12-26 |
+| [apex-compute/unified-engine](https://github.com/apex-compute/unified-engine) | repository | ai-automation | experimental | 2026-12-26 ([MIT.](https://github.com/apex-compute/unified-engine/blob/0efd5eb2f135c8096833f0b3b7b56645df4226f3/LICENSE)) |
 | [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) | repository | frontend, game-port | - | 2026-11-29 ([Apache-2.0 \(engine code\)](https://github.com/BabylonJS/Babylon.js/blob/master/license.md)) |
 | [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS) | repository | frontend | - | 2026-11-29 ([MIT \(TweenJS 1.0.0 library code\).](https://github.com/CreateJS/TweenJS/blob/1.0.0/LICENSE.txt)) |
 | [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui) | repository | frontend, ux-design | licensing-check | 2026-12-19 |
@@ -1473,7 +1468,7 @@ Areas: `content-creation`, `frontend`, `ux-design`
 | [Stuk/jszip](https://github.com/Stuk/jszip) | repository | frontend, backend | - | 2026-12-19 ([Dual-licensed MIT or GPL-3.0.](https://github.com/Stuk/jszip/blob/609d95f4098a11507160cd101e0b181cfad6a582/LICENSE.markdown)) |
 | [subframe7536/maple-font](https://github.com/subframe7536/maple-font) | repository | ux-design, desktop | - | 2026-12-19 ([OFL-1.1.](https://github.com/subframe7536/maple-font/blob/ca6ddbae9fddddb5ab906352ee35752ac8e9f420/OFL.txt)) |
 | [ui-layouts/uilayouts](https://github.com/ui-layouts/uilayouts) | repository | frontend, ux-design | - | 2026-12-19 ([MIT.](https://github.com/ui-layouts/uilayouts/blob/9fc82686b4252048201f9276728634daa8f9a8a0/LICENSE)) |
-| [vercel/next.js](https://github.com/vercel/next.js) | repository | frontend, fullstack | - | 2026-12-26 |
+| [vercel/next.js](https://github.com/vercel/next.js) | repository | frontend, fullstack | - | 2026-12-26 ([MIT](https://github.com/vercel/next.js/blob/6b45d4e075661ba72415f836a6a68661d3e64b7a/license.md)) |
 | [vite-pwa/vite-plugin-pwa](https://github.com/vite-pwa/vite-plugin-pwa) | repository | frontend, mobile-app | - | 2026-12-19 ([MIT.](https://github.com/vite-pwa/vite-plugin-pwa/blob/e23e1a52d70d94274b5456ed85ac2e122c750377/LICENSE)) |
 | [withastro/astro](https://github.com/withastro/astro) | repository | frontend, content-creation | - | 2026-12-26 |
 | Cited by awesome-selfhosted/awesome-selfhosted, vinta/awesome-python: [wagtail/wagtail](https://github.com/wagtail/wagtail) | repository | cloud-infrastructure, backend, ux-design | - | 2026-12-07 ([BSD-3-Clause.](https://github.com/wagtail/wagtail/blob/07d8dae17b797db236c4789685b2dc470fd7745b/LICENSE)) |
@@ -1520,7 +1515,6 @@ These requirements come from upstream documentation. Local runtime verification 
 - AgriciDaniel/claude-seo — Upstream documentation checked 2026-12-08 — The README mentions Windows, macOS and Linux; refers to Claude Code and MCP clients; shows installation through prebuilt releases. Not tested by Workbench. ([source](https://github.com/AgriciDaniel/claude-seo/blob/b209a0976b2bf5b1363c537c2505a53c2680316f/README.md))
 - ahujasid/mcp-for-blender — Upstream documentation checked 2026-11-29 — The mcp-for-blender Python package declares Python 3.10 or newer. ([source](https://github.com/ahujasid/mcp-for-blender/blob/61054367896ada03694f71591fdbacedb05a5e76/pyproject.toml))
 - ai-agents-for-beginners — Upstream documentation checked 2026-11-29 — The course setup specifies Python 3.12 or newer and a Microsoft Foundry project with a deployed model for its Python notebooks. ([source](https://github.com/microsoft/ai-agents-for-beginners/blob/3bee2ddf8e7aab27b17ef9e1d4a3f2c541a1913e/00-course-setup/README.md#requirements))
-- ai-jailbreaks — Upstream documentation checked 2026-12-08 — The README refers to OpenCode. Not tested by Workbench. ([source](https://github.com/Alejandros17487/ai-jailbreaks/blob/0efe706cb90d7f3e5ed2e8b2be7bcf91f7e74d52/README.md))
 - ai-memory — Upstream documentation checked 2026-11-29 — The ai-memory source build declares Rust 1.95 as its minimum compiler version. ([source](https://github.com/akitaonrails/ai-memory/blob/10acfdf10f48b0e787ebb74f9fab0d04dc53624e/Cargo.toml))
 - aicodedecode/awesome-muse-skills — Upstream documentation checked 2026-12-19 — The README shows installation through prebuilt releases. Not tested by Workbench. ([source](https://github.com/aicodedecode/awesome-muse-skills/blob/20fe7398860b6f6c4eecabe104e29ae61ebda327/README.md))
 - Aider-AI/aider — Upstream documentation checked 2026-12-26 — The README mentions Python, Rust; shows installation through pip. Not tested by Workbench. ([source](https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md))
@@ -2037,7 +2031,6 @@ These requirements come from upstream documentation. Local runtime verification 
 - kajisho5/ffmpeg-skill — Upstream documentation checked 2026-12-08 — The README mentions Windows, macOS, Linux, Android and iOS; refers to Claude Code, Codex, Gemini CLI, Cursor and MCP clients; shows installation through pip, npm/npx and prebuilt releases. Not tested by Workbench. ([source](https://github.com/kajisho5/ffmpeg-skill/blob/f282621d55f25e8ded02afb369e7b996918b6854/README.md))
 - kamilstanuch/Autocrop-vertical — Upstream documentation checked 2026-12-08 — The README mentions macOS; shows installation through pip. Not tested by Workbench. ([source](https://github.com/kamilstanuch/Autocrop-vertical/blob/e02663944597b89b63c7fbfda3ed7166954f5724/README.md))
 - kanaka/mal — Upstream documentation checked 2026-12-08 — The README mentions Windows and Linux; shows installation through npm/npx. Not tested by Workbench. ([source](https://github.com/kanaka/mal/blob/2bbfaa54cca4908efc90b4173b1406e260788e8a/README.md))
-- kaomei/stickman-video-director — Upstream documentation checked 2026-12-08 — The README mentions Android and iOS; refers to Claude Code, Codex and MCP clients; shows installation through prebuilt releases. Not tested by Workbench. ([source](https://github.com/kaomei/stickman-video-director/blob/c1f4dc68acae595e3858e1a70303513b7ba74339/README.md))
 - katspaugh/wavesurfer.js — Upstream documentation checked 2026-12-19 — The README shows installation through npm/npx. Not tested by Workbench. ([source](https://github.com/katspaugh/wavesurfer.js/blob/cd6b5aacb8257adaf735b8e89068f8651f888a13/README.md))
 - kbwo/ccmanager — Upstream documentation checked 2026-12-08 — The README mentions Windows; refers to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot and OpenCode; shows installation through npm/npx. Not tested by Workbench. ([source](https://github.com/kbwo/ccmanager/blob/b0948dd25b41511d67c2b0db386082d21a9fdfbd/README.md))
 - KDE/kdenlive — Upstream documentation checked 2026-12-26 — The README shows installation through prebuilt releases. Not tested by Workbench. ([source](https://github.com/KDE/kdenlive/blob/68bcd111f4dde55f66c35e12cce1ecdece52dd52/README.md))

@@ -146,7 +146,7 @@ flowchart LR
 
 ### 4. Curated References, Private Resource Hub & Offline Search
 `forge-workbench sync`, `curate`, `references`, `catalog stats | check | expand | evidence`, `search`, `report --html`, `favorite`, `recommend`
-- Routes across **27** capability areas, ranks saved resources for your `--goal` with project feedback, and includes **1340** curated public references with risk labels, upstream compatibility evidence, and pinned license sources.
+- Routes across **27** capability areas, ranks saved resources for your `--goal` with project feedback, and includes **1335** curated public references with risk labels, upstream compatibility evidence, and pinned license sources.
 - Indexes GitHub stars (`gh` CLI), Chromium bookmarks, Netscape HTML exports, local registered docs (`docs add`), skills, and handoffs in **SQLite FTS5** (upgradable to hybrid vector + BM25 RRF via `.[semantic]`).
 - Generates a self-contained offline HTML catalog explorer (`report --html`) and manages personal shortcuts (`favorite add | list | open`) independent of public GitHub stars.
 
@@ -200,7 +200,7 @@ Global option: `--home PATH` (overrides `~/.forge-workbench`) precedes any subco
 | `docs add \| list \| remove` | Register explicit local files/directories for offline indexing in `search --source docs` |
 | `sync` / `curate` / `attach` / `report` | Read-only ingestion (`gh` stars, Chromium/HTML bookmarks with `last_seen`/`active_sources` tracking), candidate triage (`--draft-decisions`/`--accept`/`--reject`/`--decisions`), project attachment, and offline HTML view (`report --html`) |
 | `favorite add \| remove \| list \| open` | Manage private shortcuts for projects, resources, and capabilities, separate from public GitHub stars |
-| `references` / `catalog` | Filter 1340 curated public references (`--area`, `--category`, `--risk`, `--unreviewed`, `--include-local`), export/prune high-risk entries to private `~/.forge-workbench/local-references.json` (`--export-local [--prune]`), regenerate `docs/REFERENCES.md` (`--write`/`--check`), inspect catalog analytics (`catalog stats`), run batched GraphQL freshness checks (`catalog check [--markdown] [--apply-renames]`), expand lists (`catalog expand`), or draft evidence (`catalog evidence`) |
+| `references` / `catalog` | Filter 1335 curated public references (`--area`, `--category`, `--risk`, `--unreviewed`, `--include-local`), export/prune high-risk entries to private `~/.forge-workbench/local-references.json` (`--export-local [--prune]`), regenerate `docs/REFERENCES.md` (`--write`/`--check`), inspect catalog analytics (`catalog stats`), run batched GraphQL freshness checks (`catalog check [--markdown] [--apply-renames]`), expand lists (`catalog expand`), or draft evidence (`catalog evidence`) |
 | `skills lint \| eval \| score \| import` | Lint skills (`--strict`), generate Promptfoo evals, compute 0–100 quality scorecard (`score`), or import local skills with provenance |
 | `mcp plan \| serve` | Preview per-agent MCP config (`--apply` writes manifest-owned Claude `.mcp.json`), or run the 11-tool local read-only MCP stdio server |
 | `inspect` / `spec check` / `cleanroom init` | Binary/app identification, behavior-only spec leak detection, and two-room clean-room scaffolding |

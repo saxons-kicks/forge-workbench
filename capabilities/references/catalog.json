@@ -176,7 +176,7 @@
       ],
       "risk": [],
       "group": "Skill collections",
-      "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial",
+      "description": "Collection of 410+ agent skills, plugins, and custom commands for Claude Code, Codex, Gemini CLI, Cursor, and other coding agents across engineering, marketing, product, and compliance.",
       "reviewed": "2026-11-29",
       "compatibility": {
         "claim": "The collection documents support for Claude Code, Codex, Gemini CLI and other coding agents.",
@@ -742,7 +742,8 @@
         "claim": "The README mentions Node.js; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "keygraphhq-shannon": {
       "title": "Shannon",
@@ -764,7 +765,8 @@
         "claim": "The README mentions Windows, macOS and Linux; refers to Claude Code, Codex and Cursor; shows installation through npm/npx and Docker. Not tested by Workbench.",
         "source": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "zakirkun-guardian-cli": {
       "title": "guardian-cli",
@@ -784,7 +786,8 @@
         "claim": "The README mentions Windows, macOS, Linux and Android; shows installation through pip and Go. Not tested by Workbench.",
         "source": "https://github.com/zakirkun/guardian-cli/blob/51864a81f484e2826dccd2f60fd181a040585962/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "sagarbiswas-multihat-the-blackhat-roadmap": {
       "title": "The-BlackHAT-roadmap",
@@ -797,7 +800,7 @@
       ],
       "risk": [],
       "group": "Learning path",
-      "description": "The complete hacking & penetration testing roadmap. From beginner to elite. 44,982 lines, 150+ Diagram across the roadmap: OPSEC, web security, Active Directory, binary exploitation, EDR evasion, and 0-day research. 300+ tools, 200+ MITRE techniques, C & Rust payloads, lab guides, books, courses, bl",
+      "description": "Comprehensive penetration testing and security roadmap covering OPSEC, web security, Active Directory, binary exploitation, EDR evasion, and 0-day research with 150+ diagrams and 300+ tools.",
       "license": "MIT.",
       "license_source": "https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap/blob/433fa2c1a0017db892510775dbceb061b6c6fdf4/LICENSE",
       "compatibility": {
@@ -825,7 +828,8 @@
         "claim": "The README mentions Linux and Android; refers to MCP clients; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/morluto/rea/blob/333a74def601bcac8dce31bac50ea0da069967b6/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "aicodeking-leanrea": {
       "title": "leanrea",
@@ -845,7 +849,8 @@
         "claim": "The README mentions macOS and Android; refers to Claude Code, Codex, Gemini CLI, Cursor, OpenCode and MCP clients; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/aicodeking/leanrea/blob/09ba4aa0217f82cd880f855a60b877f59f39b22b/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "joasasantos-rea-prompts": {
       "title": "REA-Prompts",
@@ -865,7 +870,8 @@
         "claim": "The README mentions Windows, macOS, Linux and Android; refers to Claude Code, Codex and Cursor; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/JoasASantos/REA-Prompts/blob/9756618f25af1920c8965f8969820eed22247936/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "pablodiazjorge-rea-lab": {
       "title": "rea-lab",
@@ -885,7 +891,8 @@
         "claim": "The README mentions Windows; refers to Claude Code, Codex, Gemini CLI, Cursor and MCP clients. Not tested by Workbench.",
         "source": "https://github.com/pablodiazjorge/rea-lab/blob/857660602d9eb2bb4f123d77b048298c7fc30434/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "reacher-z-awesome-rea": {
       "title": "Awesome-REA",
@@ -947,7 +954,8 @@
         "claim": "The README mentions Windows and macOS; refers to Claude Code and Cursor. Not tested by Workbench.",
         "source": "https://github.com/michaelshimeles/rec-rs/blob/3969027b70589bb0254566daa242fb9d93d10ed9/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "n0zom1z0-dx-ball": {
       "title": "dx-ball",
@@ -967,7 +975,8 @@
         "claim": "The README mentions Windows and Linux; refers to Codex. Not tested by Workbench.",
         "source": "https://github.com/N0zoM1z0/dx-ball/blob/d58af823627219c141c60b8f328acb01960e0ad8/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "rehan-remade-universal-modder": {
       "title": "universal-modder",
@@ -987,7 +996,8 @@
         "claim": "The README mentions Windows and Linux; refers to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode and MCP clients; shows installation through pip and npm/npx. Not tested by Workbench.",
         "source": "https://github.com/rehan-remade/universal-modder/blob/a34eae75732d7fd5e7810abde188063e72829525/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "i12bp8-decomp-wtf": {
       "title": "decomp.wtf",
@@ -1008,7 +1018,8 @@
         "claim": "The README mentions Windows, macOS and Linux; refers to Claude Code, Codex, Gemini CLI, Cursor, OpenCode and MCP clients. Not tested by Workbench.",
         "source": "https://github.com/i12bp8/decomp.wtf/blob/575b4a30ed481ff5497dfb9ce4f599368a95a04a/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "mlabonne-llm-course": {
       "title": "llm-course",
@@ -1187,12 +1198,13 @@
       ],
       "risk": [],
       "group": "Video/media",
-      "description": "🏆 Self Hosted Gen AI desktop app. Free alternative to Higgsfield, OpenArt, Freepik....",
+      "description": "Self-hosted generative AI desktop app for image and video workflows.",
       "compatibility": {
         "claim": "The README mentions Windows, macOS and Linux; refers to Codex; shows installation through pip, npm/npx and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/SegFault42/HeliosGen/blob/99dd5b12c05d5e883e03e9c9ea5a8e88120bf273/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "juneyaooo-rea-video": {
       "title": "rea-video",
@@ -1212,7 +1224,8 @@
         "claim": "The README mentions Linux; refers to Claude Code and Codex; shows installation through pip and npm/npx. Not tested by Workbench.",
         "source": "https://github.com/JuneYaooo/rea-video/blob/c02a5b71758c57a59cab84f9803d0121a201591e/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "charlie947-motion-graphics-skills": {
       "title": "motion-graphics-skills",
@@ -1295,7 +1308,8 @@
         "claim": "The README refers to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot and MCP clients; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/ScrapeCreators/social-media-research-skills/blob/64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "appllama-appllama-skills": {
       "title": "appllama-skills",
@@ -1559,7 +1573,8 @@
         "claim": "The README mentions Windows, macOS and Linux. Not tested by Workbench.",
         "source": "https://github.com/vinnypessoni/api-clientes-exemplo-microservico/blob/93a49a24dec912e87dc0e4129827f0c6ad15b1e8/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "z4nzu-hackingtool": {
       "title": "hackingtool",
@@ -1580,7 +1595,8 @@
         "claim": "The README mentions Windows, macOS and Linux; shows installation through pip, Docker and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/Z4nzu/hackingtool/blob/c3a858990f1f772e5c59f10c51f1a7aeb888ef23/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "assetnote-php2shell-scanner": {
       "title": "php2shell-scanner",
@@ -1601,7 +1617,8 @@
         "claim": "The README mentions Python; shows installation through pip and Docker. Not tested by Workbench.",
         "source": "https://github.com/assetnote/php2shell-scanner/blob/052b56ef4f9bf674aa31ac645068144747bade3d/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "woshimaniubi8-cve-2026-43499-root-kernelsu": {
       "title": "CVE-2026-43499-root-KernelSU",
@@ -1622,7 +1639,8 @@
         "claim": "The README mentions Linux and Android. Not tested by Workbench.",
         "source": "https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU/blob/3d6ef60df3e95e5385ef5ec5470e47af5d00899c/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "togg53192-cmd-jailbreaks": {
       "title": "togg53192-cmd/jailbreaks",
@@ -1641,26 +1659,8 @@
         "claim": "The README refers to OpenCode. Not tested by Workbench.",
         "source": "https://github.com/togg53192-cmd/jailbreaks/blob/a62a6ca25a5d3233a98e6b4ec86c743e8b04b712/README.md",
         "checked": "2026-12-08"
-      }
-    },
-    "alejandros17487-ai-jailbreaks": {
-      "title": "ai-jailbreaks",
-      "url": "https://github.com/Alejandros17487/ai-jailbreaks",
-      "category": "red-team",
-      "kind": "repository",
-      "areas": [
-        "security"
-      ],
-      "risk": [
-        "authorized-only"
-      ],
-      "group": "LLM safety/jailbreak corpora (red-teaming evaluation)",
-      "description": "AI jailbreaks: 35 paste-ready AI jailbreak prompts for 25+ frontier and open-weight models - system prompts, AGENTS.md specs, and Ollama Modelfiles. Built for AI security research and red-team testing.",
-      "compatibility": {
-        "claim": "The README refers to OpenCode. Not tested by Workbench.",
-        "source": "https://github.com/Alejandros17487/ai-jailbreaks/blob/0efe706cb90d7f3e5ed2e8b2be7bcf91f7e74d52/README.md",
-        "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "v1ktorrr0x-antigravity-filter-bypass": {
       "title": "antigravity-filter-bypass",
@@ -1681,7 +1681,8 @@
         "claim": "The README mentions Windows and Linux. Not tested by Workbench.",
         "source": "https://github.com/v1ktorrr0x/antigravity-filter-bypass/blob/56ac40d7592e26da2179bd4842f894e423204480/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "alishahryar1-free-claude-code": {
       "title": "free-claude-code",
@@ -1699,7 +1700,8 @@
         "claim": "The README mentions Windows, macOS and Linux; refers to Claude Code, Codex, Gemini CLI, GitHub Copilot and OpenCode; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/Alishahryar1/free-claude-code/blob/c75de5aef096828c8f7bf93b3155c9942cb279a0/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "tashfeenahmed-freellmapi": {
       "title": "freellmapi",
@@ -1719,7 +1721,8 @@
         "claim": "The README mentions Windows, macOS, Linux and Android; refers to Claude Code, Codex, Gemini CLI, Cursor, OpenCode and MCP clients; shows installation through npm/npx, Docker and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/tashfeenahmed/freellmapi/blob/e780babf2d66a3cd84e82f1800f795cfff4cd27e/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "cheaper-inference-omniroute": {
       "title": "OmniRoute",
@@ -1732,14 +1735,15 @@
       "risk": [
         "tos-check"
       ],
-      "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop",
+      "description": "MIT-licensed AI gateway routing multiple LLM providers and models behind one endpoint for Claude Code, Codex, Cursor, OpenCode, Cline, and Copilot with quota-aware fallback and MCP support.",
       "license": "MIT.",
       "license_source": "https://github.com/cheaper-inference/OmniRoute/blob/a7bd957367d9cd0b344155c788e11e05af996c91/LICENSE",
       "compatibility": {
         "claim": "The README mentions Windows, macOS, Linux, Android and iOS; refers to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode and MCP clients; shows installation through npm/npx, Docker and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/cheaper-inference/OmniRoute/blob/a7bd957367d9cd0b344155c788e11e05af996c91/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "zenmux-ai": {
       "title": "ZenMux",
@@ -1751,7 +1755,8 @@
       ],
       "risk": [
         "tos-check"
-      ]
+      ],
+      "reviewed": "2026-12-26"
     },
     "vyceai-com": {
       "title": "Vyce AI",
@@ -1763,7 +1768,8 @@
       ],
       "risk": [
         "tos-check"
-      ]
+      ],
+      "reviewed": "2026-12-26"
     },
     "purpledoubled-locally-uncensored": {
       "title": "locally-uncensored",
@@ -1783,7 +1789,8 @@
         "claim": "The README mentions Windows, macOS, Linux, Android and iOS; refers to MCP clients; shows installation through npm/npx and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/PurpleDoubleD/locally-uncensored/blob/188f5a6619cdc83ebaded994869e35c136ba7e13/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "seerge-g-helper": {
       "title": "g-helper",
@@ -1845,7 +1852,8 @@
         "claim": "The README mentions Windows and Linux. Not tested by Workbench.",
         "source": "https://github.com/Zagitta/gpu-unlock/blob/7eb51bccae0a0b7e599e084d971170e9a1e82d0c/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "nodix-tech-mfg-super-motion": {
       "title": "MFG-SUPER-MOTION",
@@ -1865,7 +1873,8 @@
         "claim": "The README mentions NVIDIA CUDA GPUs. Not tested by Workbench.",
         "source": "https://github.com/NODIX-TECH/MFG-SUPER-MOTION/blob/20cc5c05abd70ef86300599ca8e4b0d9de3d3707/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "xevrion-hatchzip": {
       "title": "hatchzip",
@@ -1930,7 +1939,8 @@
         "claim": "The README mentions Python and Node.js; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/pablostanley/yoinks/blob/6f03720813c22f907d3fb9ba98567f2169446b82/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "t8rin-imagetoolbox": {
       "title": "ImageToolbox",
@@ -1971,7 +1981,8 @@
         "claim": "The README mentions Android; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/pass-with-high-score/blockads-android/blob/ebfc3a0db31c248ed5f9557c1dda00c962b81d4c/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "gathin23-cleanyourtv": {
       "title": "cleanyourtv",
@@ -1989,7 +2000,8 @@
         "claim": "The README mentions Windows, macOS, Linux and Android; refers to Claude Code, Codex and Gemini CLI; shows installation through pip. Not tested by Workbench.",
         "source": "https://github.com/Gathin23/cleanyourtv/blob/65397b9bf05da6f33154af22911903c77cd23034/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "danielthejoker18-freemytvwebos": {
       "title": "FreeMyTvWebOS",
@@ -2009,7 +2021,8 @@
         "claim": "The README mentions Windows, macOS and Android; refers to Cursor; shows installation through pip and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/danielthejoker18/FreeMyTvWebOS/blob/7c5bc0645eeb849eea08d0925901ef3759151469/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "crmne-zapfast": {
       "title": "zapfast",
@@ -2052,7 +2065,8 @@
         "claim": "The README mentions Node.js; shows installation through npm/npx, Docker and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/mrifqidaffaaditya/WA-AKG/blob/67acb95dd3a82e39ba870b24754ca6f2ca28e7ab/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "awesome-scripts-awesome-userscripts": {
       "title": "awesome-userscripts",
@@ -2094,7 +2108,8 @@
         "claim": "The README mentions Windows, macOS and Linux; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/hydralauncher/hydra/blob/b275c4a25cd1f46ed47a524d342865eb04705def/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "gamebanana-com-mods-737074": {
       "title": "Ocarina of Time controller UI mod",
@@ -2108,7 +2123,8 @@
       "risk": [
         "licensing-check"
       ],
-      "group": "Mods and community"
+      "group": "Mods and community",
+      "reviewed": "2026-12-26"
     },
     "mundoguitarhero-blogspot-com": {
       "title": "Mundo Guitar Hero",
@@ -2120,7 +2136,8 @@
         "game-port"
       ],
       "risk": [],
-      "group": "Mods and community"
+      "group": "Mods and community",
+      "reviewed": "2026-12-26"
     },
     "supermedo-bloodborne-pc": {
       "title": "Supermedo/bloodborne_pc",
@@ -2142,7 +2159,8 @@
         "claim": "The README mentions Windows and Linux; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/Supermedo/bloodborne_pc/blob/17b8264ff178d46a90024a046293d16e35865fb6/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "cuesta4-shadps4": {
       "title": "cuesta4/shadPS4",
@@ -2164,7 +2182,8 @@
         "claim": "The README mentions Windows; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/cuesta4/shadPS4/blob/a019a27610a5a36ecf159e9ee06fd6c0a3a8324e/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "x-com-gyome1-status-2111774069783720195": {
       "title": "Claude Code para Reverse Engineering",
@@ -2174,7 +2193,8 @@
       "areas": [
         "reverse-engineering"
       ],
-      "risk": []
+      "risk": [],
+      "reviewed": "2026-12-26"
     },
     "x-com-0xmovez-status-2109604520770548146": {
       "title": "Reverse Engineering com Opus",
@@ -2184,7 +2204,8 @@
       "areas": [
         "reverse-engineering"
       ],
-      "risk": []
+      "risk": [],
+      "reviewed": "2026-12-26"
     },
     "topics-android-reverse-engineering": {
       "title": "GitHub topic: android-reverse-engineering",
@@ -2194,7 +2215,8 @@
       "areas": [
         "reverse-engineering"
       ],
-      "risk": []
+      "risk": [],
+      "reviewed": "2026-12-26"
     },
     "louvorja-desktop": {
       "title": "louvorja/desktop",
@@ -2209,7 +2231,8 @@
         "claim": "The README mentions Windows. Not tested by Workbench.",
         "source": "https://github.com/louvorja/desktop/blob/f3e68ebd3fe2364a2ac5218edc4c12d35f973311/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "antoniomontanha-gerenciador-viagens": {
       "title": "gerenciador-viagens",
@@ -2219,7 +2242,8 @@
       "areas": [
         "operations"
       ],
-      "risk": []
+      "risk": [],
+      "reviewed": "2026-12-26"
     },
     "nationalsecurityagency-ghidra": {
       "title": "Ghidra",
@@ -2276,7 +2300,8 @@
         "claim": "The README mentions Windows; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/x64dbg/x64dbg/blob/e77968e1d34efdda59ca50260a4d1dcfdfbca5fa/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "frida-frida": {
       "title": "Frida",
@@ -2293,7 +2318,8 @@
         "claim": "The README mentions Python and Node.js; shows installation through pip, npm/npx and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/frida/frida/blob/092525e0cacade471d68a336eaa30ffdacf38e6d/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "kaitai-io-kaitai-struct": {
       "title": "Kaitai Struct",
@@ -2412,7 +2438,8 @@
         "claim": "The README mentions Android. Not tested by Workbench.",
         "source": "https://github.com/ax/apk.sh/blob/2a1ed25e861dacfb4fec1aef7b099813abff24ed/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "reandroid-apkeditor": {
       "title": "APKEditor",
@@ -2536,7 +2563,8 @@
         "claim": "The README refers to Claude Code, Codex, Cursor and MCP clients; shows installation through pip and Docker. Not tested by Workbench.",
         "source": "https://github.com/D4Vinci/Scrapling/blob/6a884032968ca97fb503d9628848454e59b06f10/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "blueheisenberg-scskiller": {
       "title": "SCSKiller",
@@ -2554,7 +2582,8 @@
         "claim": "The README mentions Windows; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/BlueHeisenberg/SCSKiller/blob/05205ef1f6c3914b1f1245d133ebc710e2d30b52/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "horsicq-detect-it-easy": {
       "title": "Detect-It-Easy",
@@ -2637,7 +2666,8 @@
         "claim": "The README mentions Python; shows installation through pip. Not tested by Workbench.",
         "source": "https://github.com/angr/angr/blob/93d016e520aa03428e56e889ade56f4138d3fbf9/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "radareorg-radare2": {
       "title": "radare2",
@@ -2655,7 +2685,8 @@
         "claim": "The README mentions Windows, macOS, Linux, Android and iOS; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/radareorg/radare2/blob/5a3a7fa838e79ae2d70933f246086dbe7679273b/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "rizinorg-cutter": {
       "title": "Cutter",
@@ -2696,7 +2727,8 @@
         "claim": "The README mentions Windows, macOS and Linux; refers to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode and MCP clients; shows installation through pip and npm/npx. Not tested by Workbench.",
         "source": "https://github.com/mrexodia/ida-pro-mcp/blob/127f4da7aaad8a5eceee98b28a82f7387d22cb4f/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "sensepost-objection": {
       "title": "objection",
@@ -2716,7 +2748,8 @@
         "claim": "The README mentions Android and iOS; shows installation through pip. Not tested by Workbench.",
         "source": "https://github.com/sensepost/objection/blob/3ef6f9bdcd64c6181a1b01eb11104b7204ec6308/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "wireshark-wireshark": {
       "title": "Wireshark",
@@ -2750,7 +2783,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Start here"
+      "group": "Start here",
+      "reviewed": "2026-12-26"
     },
     "rea-tools-first-investigation": {
       "title": "REA first investigation (Notes export)",
@@ -2762,7 +2796,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Start here"
+      "group": "Start here",
+      "reviewed": "2026-12-26"
     },
     "rea-tools-showcase": {
       "title": "REA showcases (Notion, DX-Ball, Aegis APK, TH04)",
@@ -2774,11 +2809,12 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Start here"
+      "group": "Start here",
+      "reviewed": "2026-12-26"
     },
     "morluto-rea-blob-main-docs-mcp-prompts-md": {
-      "title": "REA MCP prompts",
-      "url": "https://github.com/morluto/rea/blob/main/docs/mcp-prompts.md",
+      "title": "REA guide",
+      "url": "https://github.com/morluto/rea/blob/main/docs/rea-guide.md",
       "category": "re-learning",
       "kind": "guide",
       "areas": [
@@ -2786,7 +2822,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Start here"
+      "group": "Start here",
+      "reviewed": "2026-12-26"
     },
     "rea-tools-blog-touhou-reconstruction": {
       "title": "Touhou reconstruction with agents (oracle lessons)",
@@ -2799,7 +2836,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "Method"
+      "group": "Method",
+      "reviewed": "2026-12-26"
     },
     "rea-tools-blog-reverse-engineering-models": {
       "title": "Does reverse engineering need a bigger model?",
@@ -2811,7 +2849,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Method"
+      "group": "Method",
+      "reviewed": "2026-12-26"
     },
     "rea-library-vercel-app": {
       "title": "REA Field Kit (targets, prompts, roadmap)",
@@ -2823,7 +2862,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Method"
+      "group": "Method",
+      "reviewed": "2026-12-26"
     },
     "storytold-filmcraft-blob-main-agents-md": {
       "title": "FilmCraft AGENTS.md (clean-room contributor rules)",
@@ -2836,7 +2876,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Method"
+      "group": "Method",
+      "reviewed": "2026-12-26"
     },
     "storytold-lightcraft": {
       "title": "LightCraft",
@@ -2978,7 +3019,8 @@
         "claim": "The README mentions Windows and Linux. Not tested by Workbench.",
         "source": "https://github.com/mytechnotalent/Reverse-Engineering/blob/ff2d7d9c4f9ac4abc39d8d2aec32b03cb33df945/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "wtsxdev-reverse-engineering": {
       "title": "reverse-engineering (wtsxDev)",
@@ -3048,7 +3090,8 @@
         "security"
       ],
       "risk": [],
-      "group": "Courses"
+      "group": "Courses",
+      "reviewed": "2026-12-26"
     },
     "rpisec-mbe": {
       "title": "RPISEC Modern Binary Exploitation",
@@ -3069,7 +3112,8 @@
         "claim": "The README mentions Windows and Linux; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/RPISEC/MBE/blob/200debfff3adf7beeff5e597e9ca9493b779a77e/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "pwn-college-intro-re-pwn-5933fc84-reversing": {
       "title": "pwn.college reverse engineering",
@@ -3081,7 +3125,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Courses"
+      "group": "Courses",
+      "reviewed": "2026-12-26"
     },
     "pwn-college-reversing-hell": {
       "title": "pwn.college Reversing Hell",
@@ -3093,7 +3138,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Courses"
+      "group": "Courses",
+      "reviewed": "2026-12-26"
     },
     "p-ost2-fyi": {
       "title": "OpenSecurityTraining2 x86-64 assembly",
@@ -3105,7 +3151,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Courses"
+      "group": "Courses",
+      "reviewed": "2026-12-26"
     },
     "malwareunicorn-org-workshops-re101": {
       "title": "Malware Unicorn RE101",
@@ -3118,7 +3165,8 @@
         "security"
       ],
       "risk": [],
-      "group": "Courses"
+      "group": "Courses",
+      "reviewed": "2026-12-26"
     },
     "mas-owasp-org": {
       "title": "OWASP Mobile Application Security",
@@ -3131,7 +3179,8 @@
         "security"
       ],
       "risk": [],
-      "group": "Courses"
+      "group": "Courses",
+      "reviewed": "2026-12-26"
     },
     "nostarch-com-ghidra-book-2e": {
       "title": "The Ghidra Book, 2nd Edition",
@@ -3143,7 +3192,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Books"
+      "group": "Books",
+      "reviewed": "2026-12-26"
     },
     "go-yurichev-com": {
       "title": "Reverse Engineering for Beginners",
@@ -3167,7 +3217,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Books"
+      "group": "Books",
+      "reviewed": "2026-12-26"
     },
     "nostarch-com-malware": {
       "title": "Practical Malware Analysis",
@@ -3180,7 +3231,8 @@
         "security"
       ],
       "risk": [],
-      "group": "Books"
+      "group": "Books",
+      "reviewed": "2026-12-26"
     },
     "nostarch-com-androidmalwarehandbook": {
       "title": "The Android Malware Handbook",
@@ -3192,7 +3244,8 @@
         "mobile-app"
       ],
       "risk": [],
-      "group": "Books"
+      "group": "Books",
+      "reviewed": "2026-12-26"
     },
     "www-wiley-com-en-us-reversing-secrets-of-reverse-engineering-p-9": {
       "title": "Reversing: Secrets of Reverse Engineering",
@@ -3216,7 +3269,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Papers"
+      "group": "Papers",
+      "reviewed": "2026-12-26"
     },
     "arxiv-org-abs-2606-16162": {
       "title": "AutoDecompiler",
@@ -3228,7 +3282,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Papers"
+      "group": "Papers",
+      "reviewed": "2026-12-26"
     },
     "arxiv-org-abs-2509-14646": {
       "title": "SALT4Decompile",
@@ -3240,7 +3295,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Papers"
+      "group": "Papers",
+      "reviewed": "2026-12-26"
     },
     "www-usenix-org-conference-usenixsecurity22-presentation-burk": {
       "title": "Decomperson (USENIX Security 2022)",
@@ -3252,7 +3308,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Papers"
+      "group": "Papers",
+      "reviewed": "2026-12-26"
     },
     "www-usenix-org-system-files-sec22-chen-qibin-pdf": {
       "title": "DIRTY (USENIX Security 2022)",
@@ -3264,7 +3321,8 @@
         "decompilation"
       ],
       "risk": [],
-      "group": "Papers"
+      "group": "Papers",
+      "reviewed": "2026-12-26"
     },
     "arxiv-org-abs-2605-30667": {
       "title": "Automatically Attacking Software RE Agents",
@@ -3278,7 +3336,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Papers"
+      "group": "Papers",
+      "reviewed": "2026-12-26"
     },
     "abi-screenshot-to-code": {
       "title": "screenshot-to-code",
@@ -3490,7 +3549,8 @@
         "claim": "The README mentions Windows, macOS, Linux, Android and iOS; refers to MCP clients; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/qybaihe/bla/blob/0426d0c88d8530918f405f4f4aeab18e2455671f/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "open-free-llm-api-awesome-freellm-apis": {
       "title": "awesome-freellm-apis",
@@ -3527,7 +3587,8 @@
       "risk": [
         "experimental"
       ],
-      "group": "Free LLM API lists"
+      "group": "Free LLM API lists",
+      "reviewed": "2026-12-26"
     },
     "sherlock-project-sherlock": {
       "title": "sherlock",
@@ -3543,7 +3604,8 @@
       "group": "OSINT",
       "description": "Hunt down social media accounts by username across social networks",
       "license": "MIT.",
-      "license_source": "https://github.com/sherlock-project/sherlock/blob/8d04b636979db6f0895c16e2526e7e21f0184526/LICENSE"
+      "license_source": "https://github.com/sherlock-project/sherlock/blob/8d04b636979db6f0895c16e2526e7e21f0184526/LICENSE",
+      "reviewed": "2026-12-26"
     },
     "hackvault-xss-polyglot": {
       "title": "Ultimate XSS Polyglot (HackVault)",
@@ -3557,7 +3619,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "Web payload references"
+      "group": "Web payload references",
+      "reviewed": "2026-12-26"
     },
     "illusionyy-ps-game-patch": {
       "title": "PS-Game-Patch",
@@ -3570,7 +3633,8 @@
       "risk": [
         "licensing-check"
       ],
-      "description": "Custom Game Patches for PlayStation 4 and PlayStation 5 Games"
+      "description": "Custom Game Patches for PlayStation 4 and PlayStation 5 Games",
+      "reviewed": "2026-12-26"
     },
     "weshayoub92-shadps4-ayoub1080p": {
       "title": "shadPS4 (AYOUB1080p fork)",
@@ -3591,7 +3655,8 @@
         "claim": "The README mentions Windows, macOS and Linux; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/weshayoub92/shadPS4-AYOUB1080p/blob/153a5aa7f6b6be0e547d46719b793cb5145571d7/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "chrissotraidis-bluewake": {
       "title": "bluewake",
@@ -3613,7 +3678,8 @@
         "claim": "The README mentions Windows, macOS, Linux, Android and iOS; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/chrissotraidis/bluewake/blob/2932551785a3b72274b59d0b14237f53f53c6cc1/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "twigpine-openclaude": {
       "title": "openclaude",
@@ -3632,7 +3698,8 @@
         "claim": "The README mentions Windows, macOS, Linux and Android; refers to Claude Code, Codex, GitHub Copilot, OpenCode and MCP clients; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/Twigpine/openclaude/blob/be214d9480400f18c1ea19efa6e1349d0ef495d9/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "nirdiamant-agents-towards-production": {
       "title": "agents-towards-production",
@@ -3662,7 +3729,8 @@
         "mobile-app",
         "reverse-engineering"
       ],
-      "risk": []
+      "risk": [],
+      "reviewed": "2026-12-26"
     },
     "felipeadeildo-clonechat": {
       "title": "clonechat",
@@ -3682,7 +3750,8 @@
         "claim": "The README mentions Python. Not tested by Workbench.",
         "source": "https://github.com/felipeadeildo/clonechat/blob/26525c974163aa8a0ee87371347e198a6957bc76/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "microsoft-activation-scripts": {
       "title": "Microsoft Activation Scripts",
@@ -3704,7 +3773,8 @@
         "claim": "The README mentions Windows. Not tested by Workbench.",
         "source": "https://github.com/massgravel/Microsoft-Activation-Scripts/blob/6cfd6f455ffb4983ce567231d800f08c44c39f00/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "asn-lookup": {
       "title": "ASN Lookup",
@@ -3728,7 +3798,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "crt-sh": {
       "title": "crt.sh",
@@ -3750,7 +3821,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "dns-issue-bulk-lookup": {
       "title": "DNS Issue bulk lookup",
@@ -3761,7 +3833,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "dnsdumpster": {
       "title": "DNSDumpster",
@@ -3774,7 +3847,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "domaintools-whois": {
       "title": "DomainTools Whois",
@@ -3785,7 +3859,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "iana-root-zone-db": {
       "title": "IANA Root Zone DB",
@@ -3796,18 +3871,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
-    },
-    "meta-ct-search": {
-      "title": "Meta CT search",
-      "url": "https://developers.facebook.com/tools/ct/search/",
-      "category": "red-team",
-      "kind": "site",
-      "areas": [
-        "security"
-      ],
-      "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "netcraft-dns": {
       "title": "Netcraft DNS",
@@ -3818,7 +3883,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "osint-framework": {
       "title": "OSINT Framework",
@@ -3831,7 +3897,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "registro-br-whois": {
       "title": "Registro.br Whois",
@@ -3842,7 +3909,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "reversewhois": {
       "title": "ReverseWhois",
@@ -3855,7 +3923,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "securitytrails": {
       "title": "SecurityTrails",
@@ -3881,7 +3950,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "url-to-domain": {
       "title": "URL to Domain",
@@ -3892,7 +3962,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "viewdns": {
       "title": "ViewDNS",
@@ -3903,7 +3974,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "who-is": {
       "title": "Who.is",
@@ -3914,7 +3986,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "whoisxml-api": {
       "title": "WhoisXML API",
@@ -3925,7 +3998,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "whoxy": {
       "title": "Whoxy",
@@ -3936,7 +4010,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "zoomeye": {
       "title": "ZoomEye",
@@ -3949,7 +4024,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "arquivo-pt": {
       "title": "Arquivo.pt",
@@ -3960,7 +4036,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "wayback-machine": {
       "title": "Wayback Machine",
@@ -3971,7 +4048,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "have-i-been-pwned": {
       "title": "Have I Been Pwned",
@@ -3982,7 +4060,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "nmap": {
       "title": "Nmap",
@@ -3995,7 +4074,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "portswigger-xss-cheat-sheet": {
       "title": "PortSwigger XSS cheat sheet",
@@ -4008,7 +4088,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "virustotal": {
       "title": "VirusTotal",
@@ -4019,7 +4100,8 @@
         "security"
       ],
       "risk": [],
-      "group": "OSINT and recon"
+      "group": "OSINT and recon",
+      "reviewed": "2026-12-26"
     },
     "achecker": {
       "title": "AChecker",
@@ -4068,7 +4150,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "QA tools"
+      "group": "QA tools",
+      "reviewed": "2026-12-26"
     },
     "apache-jmeter": {
       "title": "Apache JMeter",
@@ -4106,7 +4189,8 @@
         "checked": "2026-11-29"
       },
       "license": "Apache-2.0 (official Appium Inspector 2026.11.6 repository code)",
-      "license_source": "https://github.com/appium/appium-inspector/blob/v2026.11.6/LICENSE"
+      "license_source": "https://github.com/appium/appium-inspector/blob/v2026.11.6/LICENSE",
+      "description": "A GUI inspector for mobile apps and more, powered by a (separately installed) Appium server"
     },
     "ases-acessibilidade": {
       "title": "ASES acessibilidade",
@@ -4117,7 +4201,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "QA tools"
+      "group": "QA tools",
+      "reviewed": "2026-12-26"
     },
     "automation-panda": {
       "title": "Automation Panda",
@@ -4128,7 +4213,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "QA tools"
+      "group": "QA tools",
+      "reviewed": "2026-12-26"
     },
     "broken-link-checker": {
       "title": "Broken Link Checker",
@@ -4139,7 +4225,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "QA tools"
+      "group": "QA tools",
+      "reviewed": "2026-12-26"
     },
     "browserstack": {
       "title": "BrowserStack",
@@ -4169,7 +4256,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "QA tools"
+      "group": "QA tools",
+      "reviewed": "2026-12-26"
     },
     "lambdatest": {
       "title": "LambdaTest",
@@ -4258,7 +4346,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "QA tools"
+      "group": "QA tools",
+      "reviewed": "2026-12-26"
     },
     "sonarqube": {
       "title": "SonarQube",
@@ -4288,7 +4377,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "QA tools"
+      "group": "QA tools",
+      "reviewed": "2026-12-26"
     },
     "xdecision": {
       "title": "xDecision",
@@ -4299,7 +4389,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "QA tools"
+      "group": "QA tools",
+      "reviewed": "2026-12-26"
     },
     "4devs-test-data": {
       "title": "4Devs test data",
@@ -4310,7 +4401,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "QA tools"
+      "group": "QA tools",
+      "reviewed": "2026-12-26"
     },
     "arm-converter": {
       "title": "ARM converter",
@@ -4321,7 +4413,8 @@
         "reverse-engineering"
       ],
       "risk": [],
-      "group": "Dev utilities"
+      "group": "Dev utilities",
+      "reviewed": "2026-12-26"
     },
     "base64-decode": {
       "title": "Base64 decode",
@@ -4333,7 +4426,8 @@
         "frontend"
       ],
       "risk": [],
-      "group": "Dev utilities"
+      "group": "Dev utilities",
+      "reviewed": "2026-12-26"
     },
     "convertcsv": {
       "title": "ConvertCSV",
@@ -4345,7 +4439,8 @@
         "frontend"
       ],
       "risk": [],
-      "group": "Dev utilities"
+      "group": "Dev utilities",
+      "reviewed": "2026-12-26"
     },
     "diffchecker": {
       "title": "Diffchecker",
@@ -4357,7 +4452,8 @@
         "frontend"
       ],
       "risk": [],
-      "group": "Dev utilities"
+      "group": "Dev utilities",
+      "reviewed": "2026-12-26"
     },
     "json-formatter": {
       "title": "JSON Formatter",
@@ -4369,7 +4465,8 @@
         "frontend"
       ],
       "risk": [],
-      "group": "Dev utilities"
+      "group": "Dev utilities",
+      "reviewed": "2026-12-26"
     },
     "mdn-web-docs": {
       "title": "MDN Web Docs",
@@ -4441,7 +4538,8 @@
         "frontend"
       ],
       "risk": [],
-      "group": "Dev utilities"
+      "group": "Dev utilities",
+      "reviewed": "2026-12-26"
     },
     "codesandbox": {
       "title": "CodeSandbox",
@@ -4453,7 +4551,8 @@
         "frontend"
       ],
       "risk": [],
-      "group": "Dev utilities"
+      "group": "Dev utilities",
+      "reviewed": "2026-12-26"
     },
     "css-diner": {
       "title": "CSS Diner",
@@ -4485,7 +4584,8 @@
         "frontend"
       ],
       "risk": [],
-      "group": "Dev utilities"
+      "group": "Dev utilities",
+      "reviewed": "2026-12-26"
     },
     "deepseek-chat": {
       "title": "DeepSeek Chat",
@@ -4496,7 +4596,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Chat UIs and routers"
+      "group": "Chat UIs and routers",
+      "reviewed": "2026-12-26"
     },
     "grok": {
       "title": "Grok",
@@ -4507,7 +4608,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Chat UIs and routers"
+      "group": "Chat UIs and routers",
+      "reviewed": "2026-12-26"
     },
     "google-gemini": {
       "title": "Google Gemini",
@@ -4518,7 +4620,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Chat UIs and routers"
+      "group": "Chat UIs and routers",
+      "reviewed": "2026-12-26"
     },
     "chatgpt": {
       "title": "ChatGPT",
@@ -4529,7 +4632,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Chat UIs and routers"
+      "group": "Chat UIs and routers",
+      "reviewed": "2026-12-26"
     },
     "microsoft-365-copilot-chat": {
       "title": "Microsoft 365 Copilot Chat",
@@ -4540,7 +4644,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Chat UIs and routers"
+      "group": "Chat UIs and routers",
+      "reviewed": "2026-12-26"
     },
     "deploy-com-models": {
       "title": "Deploy.com models",
@@ -4553,21 +4658,8 @@
       "risk": [
         "experimental"
       ],
-      "group": "Chat UIs and routers"
-    },
-    "larprouter": {
-      "title": "LarpRouter",
-      "url": "https://larprouter.com/",
-      "category": "llm-gateways",
-      "kind": "site",
-      "areas": [
-        "ai-automation"
-      ],
-      "risk": [
-        "tos-check",
-        "experimental"
-      ],
-      "group": "Chat UIs and routers"
+      "group": "Chat UIs and routers",
+      "reviewed": "2026-12-26"
     },
     "evox-pegasus-store": {
       "title": "evoX Pegasus Store",
@@ -4581,7 +4673,8 @@
       "risk": [
         "experimental"
       ],
-      "group": "Console homebrew"
+      "group": "Console homebrew",
+      "reviewed": "2026-12-26"
     },
     "can-i-root-my-tv": {
       "title": "Can I Root My TV?",
@@ -4595,7 +4688,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "Console homebrew"
+      "group": "Console homebrew",
+      "reviewed": "2026-12-26"
     },
     "prospero-patches": {
       "title": "Prospero Patches",
@@ -4674,7 +4768,8 @@
       "risk": [
         "tos-check"
       ],
-      "group": "Windows setup"
+      "group": "Windows setup",
+      "reviewed": "2026-12-26"
     },
     "offline-nt-password-registry-editor": {
       "title": "Offline NT Password & Registry Editor",
@@ -4687,7 +4782,8 @@
       "risk": [
         "authorized-only"
       ],
-      "group": "Windows setup"
+      "group": "Windows setup",
+      "reviewed": "2026-12-26"
     },
     "anyconv": {
       "title": "AnyConv",
@@ -4698,7 +4794,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "clipconverter": {
       "title": "ClipConverter",
@@ -4711,7 +4808,8 @@
       "risk": [
         "tos-check"
       ],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "mp3cut": {
       "title": "MP3Cut",
@@ -4722,7 +4820,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "y2meta": {
       "title": "Y2meta",
@@ -4735,7 +4834,8 @@
       "risk": [
         "tos-check"
       ],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "scribd-downloader": {
       "title": "Scribd Downloader",
@@ -4748,20 +4848,8 @@
       "risk": [
         "tos-check"
       ],
-      "group": "Media and file utilities"
-    },
-    "slidesaver": {
-      "title": "SlideSaver",
-      "url": "https://slidesaver.app/",
-      "category": "content-media",
-      "kind": "site",
-      "areas": [
-        "content-creation"
-      ],
-      "risk": [
-        "tos-check"
-      ],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "remove-bg": {
       "title": "Remove.bg",
@@ -4772,7 +4860,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "smallpdf": {
       "title": "Smallpdf",
@@ -4783,7 +4872,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "imagy-poster-print": {
       "title": "Imagy poster print",
@@ -4794,7 +4884,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "rasterbator": {
       "title": "Rasterbator",
@@ -4805,7 +4896,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "myinstants": {
       "title": "Myinstants",
@@ -4816,7 +4908,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "watch2gether": {
       "title": "Watch2Gether",
@@ -4827,7 +4920,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "Media and file utilities"
+      "group": "Media and file utilities",
+      "reviewed": "2026-12-26"
     },
     "cambridge-dictionary": {
       "title": "Cambridge Dictionary",
@@ -4849,7 +4943,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "General utilities"
+      "group": "General utilities",
+      "reviewed": "2026-12-26"
     },
     "grammarly": {
       "title": "Grammarly",
@@ -4860,7 +4955,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "General utilities"
+      "group": "General utilities",
+      "reviewed": "2026-12-26"
     },
     "reverso-context": {
       "title": "Reverso Context",
@@ -4871,7 +4967,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "General utilities"
+      "group": "General utilities",
+      "reviewed": "2026-12-26"
     },
     "mathway": {
       "title": "Mathway",
@@ -4882,7 +4979,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "General utilities"
+      "group": "General utilities",
+      "reviewed": "2026-12-26"
     },
     "escola-virtual-gov": {
       "title": "Escola Virtual Gov",
@@ -4893,7 +4991,8 @@
         "content-creation"
       ],
       "risk": [],
-      "group": "General utilities"
+      "group": "General utilities",
+      "reviewed": "2026-12-26"
     },
     "invertexto-text-tools-temp-mail": {
       "title": "Invertexto (text tools, temp mail)",
@@ -4904,7 +5003,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "General utilities"
+      "group": "General utilities",
+      "reviewed": "2026-12-26"
     },
     "temp-mail": {
       "title": "Temp Mail",
@@ -4917,7 +5017,8 @@
       "risk": [
         "tos-check"
       ],
-      "group": "General utilities"
+      "group": "General utilities",
+      "reviewed": "2026-12-26"
     },
     "gerador-de-chassi": {
       "title": "Gerador de chassi",
@@ -4928,7 +5029,8 @@
         "qa-testing"
       ],
       "risk": [],
-      "group": "General utilities"
+      "group": "General utilities",
+      "reviewed": "2026-12-26"
     },
     "mkw-recomp": {
       "title": "adriadam10/mkw-recomp",
@@ -4951,7 +5053,8 @@
         "claim": "The README mentions Windows and Linux; refers to Claude Code; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/adriadam10/mkw-recomp/blob/67e853355ab15a0ebd6c1fa66503fb2db5e67a80/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "recomp-launcher": {
       "title": "elripalda/RecompLauncher",
@@ -4988,7 +5091,8 @@
       "risk": [
         "licensing-check"
       ],
-      "group": "Launchers/catalogs (verify content licensing)"
+      "group": "Launchers/catalogs (verify content licensing)",
+      "reviewed": "2026-12-26"
     },
     "apex-anr": {
       "title": "apex-compute/ANR",
@@ -5006,7 +5110,8 @@
         "claim": "The README mentions Windows and Linux; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/apex-compute/ANR/blob/57a139a10e719641a039029dd060e685b60cb18e/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "apex-unified-engine": {
       "title": "apex-compute/unified-engine",
@@ -5025,7 +5130,8 @@
         "claim": "The README mentions Windows and Linux; shows installation through pip and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/apex-compute/unified-engine/blob/0efd5eb2f135c8096833f0b3b7b56645df4226f3/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "artex-en": {
       "title": "BaaRai/ARTEX (English, AGPL-3.0)",
@@ -5047,7 +5153,8 @@
         "claim": "The README mentions Windows, macOS and Linux; refers to Cursor and MCP clients; shows installation through Docker and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/BaaRai/ARTEX/blob/76f8125601451e5b5d2f74dfe63107075ef455ad/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "failsafe-artex": {
       "title": "failsafe-security/artex",
@@ -5069,7 +5176,8 @@
         "claim": "The README refers to MCP clients; shows installation through Docker and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/failsafe-security/artex/blob/388b1a38c17750215baae8286a6851474b25d116/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "pentestcode": {
       "title": "s0ld13rr/pentestcode",
@@ -5092,7 +5200,8 @@
         "claim": "The README mentions macOS and Linux; refers to OpenCode; shows installation through npm/npx and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/s0ld13rr/pentestcode/blob/6565a0cd60e3c807dcc1863b1bccbebd45c45d2c/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "promptfoo": {
       "title": "promptfoo/promptfoo",
@@ -5248,7 +5357,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Video/media"
+      "group": "Video/media",
+      "reviewed": "2026-12-26"
     },
     "immich": {
       "title": "immich-app/immich",
@@ -5311,7 +5421,8 @@
         "claim": "The README mentions Chrome or Firefox extensions. Not tested by Workbench.",
         "source": "https://github.com/iv-org/invidious/blob/6660fd4f5744ce7768fddfc4920a4dd3c08d5fdd/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "newpipe": {
       "title": "TeamNewPipe/NewPipe",
@@ -5327,7 +5438,8 @@
       "group": "Android/TV",
       "description": "A libre lightweight streaming front-end for Android.",
       "license": "GPL-3.0.",
-      "license_source": "https://github.com/TeamNewPipe/NewPipe/blob/a3e8fdeb0857f5854963a9ece9c3f099d78fc088/LICENSE"
+      "license_source": "https://github.com/TeamNewPipe/NewPipe/blob/a3e8fdeb0857f5854963a9ece9c3f099d78fc088/LICENSE",
+      "reviewed": "2026-12-26"
     },
     "libreget": {
       "title": "OpenSelena/libreget",
@@ -5349,7 +5461,8 @@
         "claim": "The README mentions Windows, macOS and Linux; refers to Claude Code, Codex, Cursor, OpenCode and MCP clients; shows installation through npm/npx and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/OpenSelena/libreget/blob/a8aacc771a0ea28a92687b978efc6b3b8552b849/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "localsend": {
       "title": "localsend/localsend",
@@ -5434,7 +5547,8 @@
         "claim": "The README mentions Windows and Android; shows installation through npm/npx and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/RoutineMiku/apkstart/blob/16790ddc426b9f94111a2a8f84f24671bdc70481/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "reverse-engineer-marketing": {
       "title": "dansugc/reverse-engineer-marketing",
@@ -5456,7 +5570,8 @@
         "claim": "The README refers to Claude Code, Codex, Cursor and MCP clients; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "emissor-nfse-nacional": {
       "title": "gabrielbuzziv/emissor-nfse-nacional",
@@ -5493,7 +5608,8 @@
       "group": "Additional ports/runtimes",
       "description": "Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat",
       "license": "GPL-3.0.",
-      "license_source": "https://github.com/Frizti/Fritchii/blob/f66ea633db6058efe31a9611718019e5bd1667eb/LICENSE.txt"
+      "license_source": "https://github.com/Frizti/Fritchii/blob/f66ea633db6058efe31a9611718019e5bd1667eb/LICENSE.txt",
+      "reviewed": "2026-12-26"
     },
     "veyra-nrvideo": {
       "title": "Likely7/Veyra-NRVideo",
@@ -5507,14 +5623,15 @@
         "experimental"
       ],
       "group": "Video/media",
-      "description": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experie",
+      "description": "Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources with AI super-resolution and frame generation.",
       "license": "GPL-3.0.",
       "license_source": "https://github.com/Likely7/Veyra-NRVideo/blob/4be50a12a51dbb874a9f973ce7451ea610d8d710/LICENSE",
       "compatibility": {
         "claim": "The README mentions Windows; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/Likely7/Veyra-NRVideo/blob/4be50a12a51dbb874a9f973ce7451ea610d8d710/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "comfyui": {
       "title": "Comfy-Org/ComfyUI",
@@ -5888,7 +6005,8 @@
         "claim": "The README refers to Claude Code, Codex, Cursor, OpenCode and MCP clients; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/remotion-dev/skills/blob/95b307d6c8b2de01548b5c8f8a1e396c18c83bbd/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "heygen-com-hyperframes": {
       "title": "heygen-com/hyperframes",
@@ -6057,7 +6175,8 @@
         "claim": "The README mentions Windows, macOS and Linux; shows installation through pip, npm/npx and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/JayWebtech/autoshorts/blob/082819e895b5a8949829410db546ec1da319420d/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "minightdev-autoshorts": {
       "title": "MinightDev/Autoshorts",
@@ -6077,7 +6196,8 @@
         "claim": "The README mentions NVIDIA CUDA GPUs; shows installation through npm/npx. Not tested by Workbench.",
         "source": "https://github.com/MinightDev/Autoshorts/blob/cab3494b881bdde3da055c8e0bca6948cab4b636/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "kamilstanuch-autocrop-vertical": {
       "title": "kamilstanuch/Autocrop-vertical",
@@ -6097,7 +6217,8 @@
         "claim": "The README mentions macOS; shows installation through pip. Not tested by Workbench.",
         "source": "https://github.com/kamilstanuch/Autocrop-vertical/blob/e02663944597b89b63c7fbfda3ed7166954f5724/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "mutonby-openshorts": {
       "title": "mutonby/openshorts",
@@ -6460,7 +6581,8 @@
       "group": "Audio and speech",
       "description": "Instant voice cloning by MIT and MyShell. Audio foundation model.",
       "license": "MIT.",
-      "license_source": "https://github.com/myshell-ai/OpenVoice/blob/74a1d147b17a8c3092dd5430504bd83ef6c7eb23/LICENSE"
+      "license_source": "https://github.com/myshell-ai/OpenVoice/blob/74a1d147b17a8c3092dd5430504bd83ef6c7eb23/LICENSE",
+      "reviewed": "2026-12-26"
     },
     "rvc-project-retrieval-based-voice-conversion-webui": {
       "title": "RVC — retrieval-based voice conversion WebUI",
@@ -6481,7 +6603,8 @@
         "claim": "The README mentions Windows and Linux; shows installation through pip. Not tested by Workbench.",
         "source": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/81eed5e8f68b6bed1789f682fe78cdd324495afc/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "ffmpeg-ffmpeg": {
       "title": "FFmpeg/FFmpeg",
@@ -6705,7 +6828,8 @@
         "claim": "The README mentions Android and iOS; refers to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot and MCP clients; shows installation through npm/npx and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "0xcodez-duodesk": {
       "title": "0xCodez/DuoDesk",
@@ -6739,7 +6863,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Motion and video generation"
+      "group": "Motion and video generation",
+      "reviewed": "2026-12-26"
     },
     "y0urdumble-status-2115164938884862375": {
       "title": "Building a 2.5D motion studio with Opus 5 (X thread)",
@@ -6751,7 +6876,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Motion and video generation"
+      "group": "Motion and video generation",
+      "reviewed": "2026-12-26"
     },
     "m4lkxx-status-2116504147465757161": {
       "title": "Motion engineering: what Opus 5.5 gets wrong (X thread)",
@@ -6763,7 +6889,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Motion and video generation"
+      "group": "Motion and video generation",
+      "reviewed": "2026-12-26"
     },
     "yurshevv-status-2115880049379364982": {
       "title": "10 Claude Code plugins to install on day one (X thread)",
@@ -6774,7 +6901,8 @@
         "ai-automation"
       ],
       "risk": [],
-      "group": "Curated lists"
+      "group": "Curated lists",
+      "reviewed": "2026-12-26"
     },
     "ashima-webgl-noise": {
       "title": "ashima/webgl-noise",
@@ -7067,7 +7195,8 @@
         "claim": "The README refers to Cursor. Not tested by Workbench.",
         "source": "https://github.com/elder-plinius/CL4R1T4S/blob/93a584765460c2fb0ad58380bba476f2149df138/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "imnotsharingmyname-pcportastrobot": {
       "title": "imnotsharingmyname/pcportastrobot",
@@ -7086,7 +7215,8 @@
         "claim": "The README mentions Windows and Linux; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/imnotsharingmyname/pcportastrobot/blob/c523566ed8bc86b80658a82b49112f6ee7ebcb1a/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "1llu50ry-decompile": {
       "title": "1llu50ry/Decompile",
@@ -7110,7 +7240,8 @@
         "claim": "The README mentions Windows, macOS, Linux, Android and iOS; refers to Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot and MCP clients; shows installation through npm/npx, Docker and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/1llu50ry/Decompile/blob/e40f12bd97f1ec062f46a052167c4549dc050a22/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "zhuyansen-awesome-claude-video-skills": {
       "title": "zhuyansen/awesome-claude-video-skills",
@@ -7183,7 +7314,8 @@
       "risk": [
         "experimental"
       ],
-      "group": "Short-form clipping"
+      "group": "Short-form clipping",
+      "reviewed": "2026-12-26"
     },
     "langchain-ai-langchain": {
       "title": "langchain-ai/langchain",
@@ -7221,14 +7353,15 @@
       ],
       "group": "Harnesses",
       "description": "📲 An agent for sourcing, curating, and scheduling social media posts with human-in-the-loop.",
-      "reviewed": "2026-11-29",
+      "reviewed": "2026-12-26",
       "compatibility": {
         "claim": "The Social Media Agent Python package declares Python 3.11 or newer.",
         "source": "https://github.com/langchain-ai/social-media-agent/blob/3fa82d88507a375b768dbdf1fcb895b40b0bf1f1/pyproject.toml",
         "checked": "2026-11-29"
       },
       "license": "MIT.",
-      "license_source": "https://github.com/langchain-ai/social-media-agent/blob/3fa82d88507a375b768dbdf1fcb895b40b0bf1f1/LICENSE"
+      "license_source": "https://github.com/langchain-ai/social-media-agent/blob/3fa82d88507a375b768dbdf1fcb895b40b0bf1f1/LICENSE",
+      "archived": true
     },
     "oxylabs-web-api-mcp": {
       "title": "oxylabs/web-api-mcp",
@@ -7250,7 +7383,8 @@
         "claim": "The README mentions macOS; refers to Claude Code, Codex, Cursor and MCP clients; shows installation through pip and Docker. Not tested by Workbench.",
         "source": "https://github.com/oxylabs/web-api-mcp/blob/8792c5a3f652bf826c52fc8f94ef96088512ee0b/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "learningcircuit-local-deep-research": {
       "title": "LearningCircuit/local-deep-research",
@@ -7289,7 +7423,8 @@
         "claim": "The README mentions Windows, macOS and Linux; shows installation through prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/DosukaSOL/PushFPS/blob/000afab4337ab47670c179cd492a6d4820a7ae0e/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "alztrk-opentaskbar": {
       "title": "alztrk/opentaskbar",
@@ -7322,7 +7457,7 @@
       ],
       "risk": [],
       "group": "Media and file utilities",
-      "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning,",
+      "description": "Open-source ETL library for partitioning and transforming complex documents (PDF, HTML, Office) into clean structured formats for language models.",
       "reviewed": "2026-11-28",
       "compatibility": {
         "claim": "For local PDF processing, upstream lists the pdf extra and recommends Poppler and Tesseract for PDF and image compatibility.",
@@ -7545,7 +7680,8 @@
         "claim": "The README mentions Windows and Linux; refers to Claude Code. Not tested by Workbench.",
         "source": "https://github.com/davixavier-coder/skill-clips/blob/489b00e31994b7b57c50f17e506ac101176e5612/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "krillinai-opencreator": {
       "title": "krillinai/OpenCreator",
@@ -7567,7 +7703,8 @@
         "claim": "The README mentions Windows and macOS; refers to Codex and MCP clients; shows installation through npm/npx and prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/krillinai/OpenCreator/blob/27776a28fe33deec428a5a87625039eced2ddd05/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "reviewed": "2026-12-26"
     },
     "souzatharsis-podcastfy": {
       "title": "souzatharsis/podcastfy",
@@ -11511,27 +11648,6 @@
         "checked": "2026-12-19"
       }
     },
-    "kaomei-stickman-video-director": {
-      "title": "kaomei/stickman-video-director",
-      "url": "https://github.com/kaomei/stickman-video-director",
-      "category": "agent-tooling",
-      "kind": "repository",
-      "areas": [
-        "content-creation",
-        "ai-automation"
-      ],
-      "risk": [],
-      "reviewed": "2026-12-02",
-      "group": "Motion and video generation",
-      "description": "MIT-licensed AI agent skill for Claude Code and Codex to turn scripts into animated stickman videos with voiceover, captions, and SFX.",
-      "license": "MIT.",
-      "license_source": "https://github.com/kaomei/stickman-video-director/blob/c1f4dc68acae595e3858e1a70303513b7ba74339/LICENSE",
-      "compatibility": {
-        "claim": "The README mentions Android and iOS; refers to Claude Code, Codex and MCP clients; shows installation through prebuilt releases. Not tested by Workbench.",
-        "source": "https://github.com/kaomei/stickman-video-director/blob/c1f4dc68acae595e3858e1a70303513b7ba74339/README.md",
-        "checked": "2026-12-08"
-      }
-    },
     "konlu-story-studio": {
       "title": "konlu/story-studio",
       "url": "https://github.com/konlu/story-studio",
@@ -14669,7 +14785,7 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-26",
       "group": "Cited by awesome-selfhosted/awesome-selfhosted, awesome-oss-alternatives",
       "description": "Free and Open Source Enterprise Resource Planning (ERP)",
       "cited_by": [
@@ -14680,7 +14796,9 @@
         "claim": "The README mentions Python; shows installation through Docker. Not tested by Workbench.",
         "source": "https://github.com/frappe/erpnext/blob/60bf98aec5b78b03db9e857b34f2d466c7017abf/README.md",
         "checked": "2026-12-08"
-      }
+      },
+      "license": "GPL-3.0",
+      "license_source": "https://github.com/frappe/erpnext/blob/d5f4810f81b1250d229af5ae7dd1edcd03afe748/license.txt"
     },
     "posthog-posthog": {
       "title": "PostHog/posthog",
@@ -16885,11 +17003,12 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-26",
       "group": "Cited by build-your-own-x",
       "cited_by": [
         "codecrafters-io-build-your-own-x"
-      ]
+      ],
+      "archived": true
     },
     "virustotal-yara": {
       "title": "VirusTotal/yara",
@@ -19031,13 +19150,16 @@
         "decompilation"
       ],
       "risk": [],
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-26",
       "group": "Cited by awesome-reverse-engineering (morluto), Awesome-REA",
       "description": "Scots Army Knife for electronics",
       "cited_by": [
         "morluto-awesome-reverse-engineering",
         "reacher-z-awesome-rea"
-      ]
+      ],
+      "archived": true,
+      "license": "0BSD",
+      "license_source": "https://github.com/GlasgowEmbedded/glasgow/blob/dea426cd629db21d567ed5848f4a2f2320ba2c26/LICENSE-0BSD.txt"
     },
     "artemnovitckii-claude-animation-skills": {
       "title": "artemnovitckii/claude-animation-skills",
@@ -22159,7 +22281,7 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-26",
       "license": "MIT.",
       "description": "Agent skill turning scripts into animated stickman videos with voiceover, captions and SFX.",
       "license_source": "https://github.com/doorlessai/stickman-video-director/blob/4c7e8c091991fc2d403b3a748ba16e6aca305898/LICENSE"
@@ -24053,13 +24175,15 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-19",
+      "reviewed": "2026-12-26",
       "description": "C++ and Python library for audio and music analysis, DSP, MIR feature extraction and synthesis (AGPL-3.0).",
       "compatibility": {
         "claim": "The README mentions Windows, macOS, Linux; mentions Python, Docker; shows installation through pip, prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/MTG/essentia/blob/df27f949d7827a43b4afc216fd5c788454b0f8a4/README.md",
         "checked": "2026-12-19"
-      }
+      },
+      "license": "AGPL-3.0",
+      "license_source": "https://github.com/MTG/essentia/blob/df27f949d7827a43b4afc216fd5c788454b0f8a4/COPYING.txt"
     },
     "mtytel-vital": {
       "title": "mtytel/vital",
@@ -24482,7 +24606,7 @@
       "risk": [
         "licensing-check"
       ],
-      "reviewed": "2026-12-19",
+      "reviewed": "2026-12-26",
       "group": "Cited by Yuan-ManX/ai-game-devtools",
       "description": "DeepSeek-V3 MoE language model architecture, inference scripts and documentation.",
       "cited_by": [
@@ -24492,7 +24616,9 @@
         "claim": "The README mentions Windows, Linux; mentions Python, Node.js; shows installation through pip, prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/deepseek-ai/DeepSeek-V3/blob/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/README.md",
         "checked": "2026-12-19"
-      }
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/deepseek-ai/DeepSeek-V3/blob/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/LICENSE-CODE"
     },
     "openhands-openhands": {
       "title": "OpenHands/OpenHands",
@@ -25009,12 +25135,14 @@
         "backend"
       ],
       "risk": [],
-      "reviewed": "2026-12-19",
+      "reviewed": "2026-12-26",
       "group": "Cited by VoltAgent/awesome-codex-subagents",
       "description": "Open-source TypeScript AI agent engineering framework and observability platform.",
       "cited_by": [
         "voltagent-awesome-codex-subagents"
-      ]
+      ],
+      "license": "MIT",
+      "license_source": "https://github.com/VoltAgent/voltagent/blob/856c0a415566993b8cd8032e8266ef459be7c6cc/LICENCE"
     },
     "mrnerf-awesome-3d-gaussian-splatting": {
       "title": "MrNeRF/awesome-3D-gaussian-splatting",
@@ -25917,7 +26045,7 @@
         "ai-automation"
       ],
       "risk": [],
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-26",
       "group": "Cited by runelay/awesome-agent-mcp",
       "description": "Production ready MCP server with real-time search, extract, map & crawl.",
       "cited_by": [
@@ -25927,7 +26055,9 @@
         "claim": "The README mentions Windows, macOS, Linux; mentions Node.js; shows installation through Homebrew. Not tested by Workbench.",
         "source": "https://github.com/tavily-ai/tavily-mcp/blob/96c25be5ff34aaaa80eab1fdb3e16128b818389c/README.md",
         "checked": "2026-12-23"
-      }
+      },
+      "license": "MIT",
+      "license_source": "https://github.com/tavily-ai/tavily-mcp/blob/96c25be5ff34aaaa80eab1fdb3e16128b818389c/LICENCE"
     },
     "containers-kubernetes-mcp-server": {
       "title": "containers/kubernetes-mcp-server",
@@ -27161,7 +27291,8 @@
         "claim": "The README mentions Windows, macOS, Linux; mentions Node.js, Docker; shows installation through npm/npx, Docker, prebuilt releases. Not tested by Workbench.",
         "source": "https://github.com/FlowiseAI/Flowise/blob/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb/README.md",
         "checked": "2026-12-26"
-      }
+      },
+      "archived": true
     },
     "gethomepage-homepage": {
       "title": "gethomepage/homepage",
@@ -27694,7 +27825,8 @@
         "checked": "2026-12-26"
       },
       "license": "MIT.",
-      "license_source": "https://github.com/pocketbase/pocketbase/blob/7f2773ec234b62d0b80ca47c508397cb3d0da3ea/LICENSE.md"
+      "license_source": "https://github.com/pocketbase/pocketbase/blob/7f2773ec234b62d0b80ca47c508397cb3d0da3ea/LICENSE.md",
+      "archived": true
     },
     "restic-restic": {
       "title": "restic/restic",
@@ -27788,7 +27920,9 @@
       ],
       "risk": [],
       "reviewed": "2026-12-26",
-      "description": "Full-stack React framework for production web applications."
+      "description": "Full-stack React framework for production web applications.",
+      "license": "MIT",
+      "license_source": "https://github.com/vercel/next.js/blob/6b45d4e075661ba72415f836a6a68661d3e64b7a/license.md"
     },
     "vuejs-vitepress": {
       "title": "vuejs/vitepress",
