@@ -1,6 +1,6 @@
 ---
 name: wb-behavior-teardown
-description: Specify an existing product from observed behavior alone - screenshots, controlled probes, frame-by-frame measurement and sanitized HAR captures - producing TEARDOWN.md and a numbered SPEC.md
+description: Use when specifying an existing product from observed behavior alone — screenshots, probes, frame timing and sanitized HAR captures — to produce TEARDOWN.md and SPEC.md
 ---
 
 # Behavior Teardown

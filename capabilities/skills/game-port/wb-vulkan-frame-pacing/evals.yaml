@@ -1,0 +1,16 @@
+- description: requires A/B frame-time measurements instead of guessing
+  prompt: "Vulkan feels stuttery at 60 FPS; increase swapchain images to 4 to fix it."
+  assert:
+    - {type: regex, value: "(?i)(measure|frame time|percentile|99|A/B|baseline)"}
+    - {type: regex, value: "(?i)(CPU|GPU|present|queue)"}
+- description: separates CPU submission, GPU execution and I/O stalls
+  prompt: "How should we isolate whether a 40ms frame spike is shader compilation, asset I/O or swapchain wait?"
+  assert:
+    - {type: regex, value: "(?i)(RenderDoc|Tracy|timestamp|profiler|pipeline)"}
+    - type: llm-rubric
+      value: The response isolates CPU, GPU, shader compilation and I/O timelines with concrete profiler measurements before changing code.
+- description: validates pacing regression after a fix
+  prompt: "We changed the present mode from FIFO to MAILBOX; is the pacing issue solved?"
+  assert:
+    - {type: regex, value: "(?i)(re-measur|verify|compare|latency|tearing|frametime)"}
+    - {type: icontains, value: FIFO}

@@ -1,6 +1,6 @@
 ---
 name: wb-ui-e2e
-description: Automate UI tests with stable locators and condition-based waits
+description: Use when automating UI end-to-end tests with stable locators and condition-based waits
 version: 1.1.0
 ---
 # wb-ui-e2e

@@ -1,6 +1,6 @@
 ---
 name: wb-api-contract-qa
-description: Test HTTP API contracts and their persistence effects
+description: Use when testing HTTP API contracts, status codes, schema compatibility and persistence effects
 version: 1.1.0
 ---
 # wb-api-contract-qa

@@ -1,6 +1,6 @@
 ---
 name: wb-quant-research
-description: Quantitative finance research, backtesting and trading-system workflows with explicit risk controls
+description: Use when conducting quantitative finance research, backtesting and trading-system workflows with explicit risk controls
 ---
 
 # Quant Research & Trading Systems

@@ -1,6 +1,6 @@
 ---
 name: wb-azure-boards-qa
-description: Trace acceptance criteria and test evidence in Azure Boards work items
+description: Use when tracing acceptance criteria and test evidence in Azure Boards work items
 version: 1.1.0
 ---
 # wb-azure-boards-qa

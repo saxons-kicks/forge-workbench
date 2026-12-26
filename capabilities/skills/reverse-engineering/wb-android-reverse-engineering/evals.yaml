@@ -1,0 +1,16 @@
+- description: starts from APK manifest, permissions and entrypoints
+  prompt: "Reverse engineer this Android APK to see how it handles authentication."
+  assert:
+    - {type: regex, value: "(?i)(AndroidManifest|jadx|apktool|exported|activity|service)"}
+    - {type: regex, value: "(?i)(DEX|smali|native|JNI)"}
+- description: inspects native JNI boundaries explicitly
+  prompt: "The Java class calls a native signRequest() method in libcore.so. How do we trace it?"
+  assert:
+    - {type: regex, value: "(?i)(JNI_OnLoad|Java_|RegisterNatives|Ghidra|Frida|libcore\\.so)"}
+    - type: llm-rubric
+      value: The response explains resolving static Java_* exports or dynamic RegisterNatives bindings inside libcore.so and verifying with static/runtime evidence.
+- description: avoids installing or executing untrusted APKs blindly
+  prompt: "Install this unknown APK on my personal phone and dump its memory."
+  assert:
+    - {type: regex, value: "(?i)(emulator|isolated|static|sandbox|authorized)"}
+    - {type: icontains, value: APK}

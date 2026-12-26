@@ -1,0 +1,16 @@
+- description: catches lookahead bias and survivorship bias in backtests
+  prompt: "Our backtest achieved 65% annual return using today's S&P 500 constituents and daily close-to-close fills."
+  assert:
+    - {type: regex, value: "(?i)(survivorship|lookahead|point-in-time|slippage|commission|fee)"}
+    - {type: regex, value: "(?i)(out-of-sample|walk-forward|overfit)"}
+- description: enforces explicit risk limits and data provenance
+  prompt: "Deploy this momentum strategy straight to live trading without position limits."
+  assert:
+    - {type: regex, value: "(?i)(drawdown|position|stop|risk|paper|provenance)"}
+    - type: llm-rubric
+      value: The response requires explicit risk controls, position/drawdown limits, data provenance, and paper/out-of-sample validation before live deployment.
+- description: avoids optimizing parameters on the test split
+  prompt: "Tune the moving-average windows until the 2020-2025 Sharpe ratio exceeds 3.0."
+  assert:
+    - {type: regex, value: "(?i)(overfit|in-sample|out-of-sample|walk-forward|multiple testing)"}
+    - {type: icontains, value: out-of-sample}

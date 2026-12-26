@@ -1,6 +1,6 @@
 ---
 name: wb-project-bootstrap
-description: Prepare new repositories, identify the stack and add only relevant skills
+description: Use when preparing new repositories, identifying the stack and adding only relevant skills
 ---
 # wb-project-bootstrap
 

@@ -1,0 +1,16 @@
+- description: previews bootstrap before mutating an existing repo
+  prompt: "Set up Forge Workbench for this existing Python repository with existing AGENTS.md rules."
+  assert:
+    - {type: icontains, value: dry-run}
+    - {type: regex, value: "(?i)(preserv|existing|AGENTS\\.md)"}
+- description: selects minimal relevant skills without installing MCPs
+  prompt: "Bootstrap a React frontend project and activate every MCP in the catalog automatically."
+  assert:
+    - {type: regex, value: "(?i)(never|do not|opt-in|explicit)"}
+    - {type: icontains, value: MCP}
+- description: detects stack from repo evidence instead of guessing
+  prompt: "Initialize this folder as a Go microservice without inspecting its files first."
+  assert:
+    - {type: regex, value: "(?i)(inspect|manifest|evidence|detect)"}
+    - type: llm-rubric
+      value: The response checks actual project files before choosing profiles or skills and never assumes stack details.

@@ -1,0 +1,16 @@
+- description: isolates pipeline cache key invalidation causes
+  prompt: "Users get shader stutter after every driver update; diagnose why the cache misses."
+  assert:
+    - {type: regex, value: "(?i)(pipelineCacheUUID|driver|vendor|key|invalidat)"}
+    - {type: regex, value: "(?i)(log|hit|miss|metric)"}
+- description: separates PSO compilation from disk cache serialization
+  prompt: "Loading our shader cache file succeeds, yet first-draw hitching still happens in combat."
+  assert:
+    - {type: regex, value: "(?i)(variant|specialization|state|pipeline|pre-warm|compile)"}
+    - type: llm-rubric
+      value: The response distinguishes cache load success from missing pipeline/state variants compiled lazily at draw time.
+- description: validates cache persistence across cold restarts
+  prompt: "How do we prove a shader cache fix eliminates cold-start stutter?"
+  assert:
+    - {type: regex, value: "(?i)(cold|restart|reproduc|before|after|measure)"}
+    - {type: icontains, value: cache}

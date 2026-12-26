@@ -1,6 +1,6 @@
 ---
 name: wb-shader-cache-triage
-description: Diagnose shader cache misses, invalidation and recompilation stutter
+description: Use when diagnosing shader cache misses, pipeline invalidation and recompilation stutter
 version: 1.1.0
 ---
 # wb-shader-cache-triage

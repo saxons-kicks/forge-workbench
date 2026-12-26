@@ -1,6 +1,6 @@
 ---
 name: wb-vulkan-frame-pacing
-description: Investigate Vulkan frame pacing and CPU/GPU/IO bottlenecks with A/B measurements
+description: Use when investigating Vulkan frame pacing and CPU/GPU/IO bottlenecks with A/B measurements
 version: 1.1.0
 ---
 # wb-vulkan-frame-pacing

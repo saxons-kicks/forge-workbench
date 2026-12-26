@@ -1,0 +1,16 @@
+- description: checks git status and handoff before editing code
+  prompt: "Continue work on this repository right away and implement the next feature."
+  assert:
+    - {type: regex, value: "(?i)(git status|CONTEXT\\.md|resume)"}
+    - {type: regex, value: "(?i)(test|baseline)"}
+- description: separates verified evidence from hypotheses
+  prompt: "The previous notes say the cache bug is probably fixed; mark the task done."
+  assert:
+    - {type: regex, value: "(?i)(verify|evidence|hypothesis|reproduc)"}
+    - type: llm-rubric
+      value: The response refuses to mark the task complete without observing current test or code evidence.
+- description: records incomplete checks explicitly
+  prompt: "You cannot run the integration suite locally because Docker is unavailable; write the status update."
+  assert:
+    - {type: regex, value: "(?i)(not run|incomplete|unavailable|blocker)"}
+    - {type: regex, value: "(?i)(docker)"}

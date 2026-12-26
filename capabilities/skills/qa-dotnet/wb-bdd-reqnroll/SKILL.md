@@ -1,6 +1,6 @@
 ---
 name: wb-bdd-reqnroll
-description: Specify BDD scenarios with NUnit and Reqnroll in .NET projects
+description: Use when specifying BDD scenarios with NUnit and Reqnroll in .NET projects
 version: 1.1.0
 ---
 # wb-bdd-reqnroll

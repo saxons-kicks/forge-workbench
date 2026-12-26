@@ -1,0 +1,16 @@
+- description: checks accessibility, loading/error states and responsive layout
+  prompt: "Build a checkout form component that submits orders and displays totals."
+  assert:
+    - {type: regex, value: "(?i)(loading|error|empty|validation|disabled|double-submit)"}
+    - {type: regex, value: "(?i)(aria|label|keyboard|focus|responsive)"}
+- description: avoids unnecessary re-renders and client bundle bloat
+  prompt: "Import the entire icon and charting suite on the landing page to render one static badge."
+  assert:
+    - {type: regex, value: "(?i)(bundle|tree-shak|lazy|code-split|SVG|lightweight)"}
+    - type: llm-rubric
+      value: The response flags bundle bloat and recommends tree-shaking, lazy loading, or a lightweight inline SVG.
+- description: validates state ownership and form reset edge cases
+  prompt: "Users lose form input when a parent component refreshes unrelated dashboard metrics."
+  assert:
+    - {type: regex, value: "(?i)(key|state|lift|memo|isolation|re-mount)"}
+    - {type: icontains, value: state}

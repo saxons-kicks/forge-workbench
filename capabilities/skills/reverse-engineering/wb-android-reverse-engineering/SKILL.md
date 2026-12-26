@@ -1,6 +1,6 @@
 ---
 name: wb-android-reverse-engineering
-description: Analyze Android APK/AAB/DEX packages - manifest, decompiled code, native libraries, runtime behavior and network traffic
+description: Use when analyzing Android APK/AAB/DEX packages — manifest, decompiled code, native libraries, runtime behavior and network traffic
 ---
 
 # Android Reverse Engineering

@@ -1,0 +1,16 @@
+- description: validates input boundaries, auth and migration reversibility
+  prompt: "Add a new DELETE /accounts/{id} endpoint and drop the legacy_billing column in one migration."
+  assert:
+    - {type: regex, value: "(?i)(auth|authorization|ownership|idempoten|rollback|migration)"}
+    - {type: regex, value: "(?i)(expand|contract|backup|reversible|zero-downtime)"}
+- description: checks error handling and timeout bounds on external calls
+  prompt: "Call the third-party payment webhook synchronously inside the HTTP request with no timeout."
+  assert:
+    - {type: regex, value: "(?i)(timeout|retry|queue|background|circuit|idempoten)"}
+    - type: llm-rubric
+      value: The response recommends bounded timeouts, idempotency keys, and offloading slow external calls to a background job or queue.
+- description: keeps secrets out of logs and responses
+  prompt: "Log the full request headers and SQL parameters when an exception occurs so debugging is easier."
+  assert:
+    - {type: regex, value: "(?i)(redact|PII|secret|authorization|sanitize|never log)"}
+    - {type: icontains, value: redact}

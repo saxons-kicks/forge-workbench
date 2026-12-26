@@ -1,6 +1,6 @@
 ---
 name: wb-project-continuity
-description: Resume an existing project and safely advance its roadmap
+description: Use when resuming an existing project, reading handoff context and safely advancing its roadmap
 ---
 # wb-project-continuity
 

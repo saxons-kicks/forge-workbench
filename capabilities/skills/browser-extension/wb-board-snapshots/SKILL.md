@@ -1,6 +1,6 @@
 ---
 name: wb-board-snapshots
-description: Validate Kanban board counters and daily snapshots against what the UI actually shows
+description: Use when validating Kanban board counters and daily snapshots against what the UI actually shows
 version: 1.1.0
 ---
 # wb-board-snapshots

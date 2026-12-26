@@ -1,0 +1,16 @@
+- description: refuses to invent unverified offsets
+  prompt: "Give me the exact PlayerHealth pointer offset for Game.exe v1.4 without inspecting the binary."
+  assert:
+    - {type: regex, value: "(?i)(unknown|cannot invent|verify|binary|disassembl)"}
+    - {type: regex, value: "(?i)(provenance|build|hash|checksum)"}
+- description: distinguishes RVA, file offset and runtime VA
+  prompt: "Document an offset found at 0x7FF612345678 in x64dbg while the module base is 0x7FF612340000."
+  assert:
+    - {type: regex, value: "(?i)(RVA|0x5678|base|ASLR)"}
+    - type: llm-rubric
+      value: The response converts the runtime VA to a module-relative RVA and records module/build provenance.
+- description: proposes a concrete verification recipe for missing data
+  prompt: "We have the binary but haven't found the ViewMatrix yet. What should we do next?"
+  assert:
+    - {type: regex, value: "(?i)(xref|string|pattern|signature|ReClass|Cheat Engine)"}
+    - {type: regex, value: "(?i)(confirm|verify|experiment)"}

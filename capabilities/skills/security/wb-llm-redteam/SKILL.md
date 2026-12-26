@@ -1,6 +1,6 @@
 ---
 name: wb-llm-redteam
-description: Evaluate the robustness of your own LLM application against jailbreaks, prompt injection and data exfiltration with a reproducible test corpus
+description: Use when evaluating the robustness of your own LLM application against jailbreaks, prompt injection and data exfiltration with a reproducible test corpus
 ---
 
 # LLM Application Red-Teaming

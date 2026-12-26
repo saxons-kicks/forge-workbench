@@ -1,6 +1,6 @@
 ---
 name: wb-web-api-recon
-description: Document the HTTP API behind a web, Electron or mobile client, producing an OpenAPI draft from captured traffic and bundled code
+description: Use when documenting the HTTP API behind a web, Electron or mobile client to produce an OpenAPI draft from captured traffic and bundled code
 ---
 
 # Web/API Reconnaissance

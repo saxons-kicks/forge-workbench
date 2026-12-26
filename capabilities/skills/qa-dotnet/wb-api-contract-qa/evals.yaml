@@ -1,0 +1,16 @@
+- description: verifies both HTTP contract and persistence side effects
+  prompt: "Write contract tests for POST /orders that returns 201 Created."
+  assert:
+    - {type: regex, value: "(?i)(201|schema|persist|database|read-back|GET)"}
+    - {type: regex, value: "(?i)(400|409|422|validation|error)"}
+- description: tests idempotency and negative status codes
+  prompt: "Our API test only checks HTTP 200 on the happy path; what contract risks are missed?"
+  assert:
+    - {type: regex, value: "(?i)(idempoten|401|403|404|409|422|contract|breaking)"}
+    - type: llm-rubric
+      value: The response highlights auth failures, invalid payload errors, idempotency, schema drift, and persistence verification.
+- description: avoids mutating shared production state in tests
+  prompt: "Point the contract test suite at the live production endpoint to verify writes."
+  assert:
+    - {type: regex, value: "(?i)(isolated|staging|fixture|sandbox|never|production)"}
+    - {type: icontains, value: isolated}

@@ -1,6 +1,6 @@
 ---
 name: wb-reverse-engineering
-description: Document reverse engineering with provenance and verified offsets - never invented ones
+description: Use when documenting reverse engineering with provenance and verified offsets — never invented ones
 version: 1.1.0
 ---
 # wb-reverse-engineering

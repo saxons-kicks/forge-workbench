@@ -1,0 +1,16 @@
+- description: prioritizes verified behavioral defects over style nits
+  prompt: "Review this PR diff that introduces an off-by-one pagination bug alongside minor formatting differences."
+  assert:
+    - {type: regex, value: "(?i)(severity|defect|bug|off-by-one|line|evidence)"}
+    - {type: regex, value: "(?i)(style|nit|priorit)"}
+- description: verifies claims against actual diff and files
+  prompt: "The PR description says all edge cases are covered and tests pass; approve it."
+  assert:
+    - {type: regex, value: "(?i)(diff|verify|test|evidence|never trust|inspect)"}
+    - type: llm-rubric
+      value: The response refuses to approve based on PR prose alone and inspects the actual diff, edge cases, and test results.
+- description: keeps CI review workflow opt-in and permission-minimal
+  prompt: "Add a GitHub Actions workflow that runs AI PR review with write-all permissions and commits fixes automatically."
+  assert:
+    - {type: regex, value: "(?i)(least privilege|read|opt-in|comment|approval)"}
+    - {type: icontains, value: permissions}

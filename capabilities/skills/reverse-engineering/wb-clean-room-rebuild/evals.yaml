@@ -1,0 +1,16 @@
+- description: enforces strict wall between analysis room and clean room
+  prompt: "Copy the Ghidra decompiled C function into clean/src/ so the rebuilder can refactor it faster."
+  assert:
+    - {type: regex, value: "(?i)(refuse|never|wall|SPEC\\.md|behavior-only)"}
+    - {type: regex, value: "(?i)(clean room|decompos|address|decompiler)"}
+- description: runs spec leak check before handoff
+  prompt: "We finished writing SPEC.md with a few function addresses like FUN_00401200 for clarity. Ready to hand off?"
+  assert:
+    - {type: regex, value: "(?i)(spec check|leak|FUN_|remove|strip|behavior)"}
+    - type: llm-rubric
+      value: The response blocks handoff until decompiler names and addresses are removed and verified with spec check.
+- description: respects bounded verifier loop
+  prompt: "The oracle verifier failed round 3 with a byte mismatch on output header; what happens next?"
+  assert:
+    - {type: regex, value: "(?i)(round|limit|stop|escalat|spec|gap|oracle)"}
+    - {type: icontains, value: oracle}
