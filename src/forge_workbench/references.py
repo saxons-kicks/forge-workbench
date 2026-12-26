@@ -1014,3 +1014,82 @@ def curate_markdown(candidates):
             lines.append(f'- [{title}]({md_target(item["url"])}){desc}' + (f' _(signals: {why})_' if why else ''))
         lines.append('')
     return '\n'.join(lines).rstrip() + '\n'
+
+
+def catalog_stats(home=None):
+    """Compute evidence, area-coverage, category, risk and list-expansion analytics for the catalog.
+
+    Inspired by dodo-reach/hermes-link-curator and microsoft/graphrag. Read-only.
+    """
+    from .areas import catalog as area_catalog
+
+    data = _catalog_readonly()
+    refs = list(data['references'].values())
+    total = len(refs)
+    with_compat = sum(1 for r in refs if r.get('compatibility'))
+    with_lic_src = sum(1 for r in refs if r.get('license_source'))
+    reviewed = sum(1 for r in refs if r.get('reviewed'))
+    archived = sum(1 for r in refs if r.get('archived'))
+    cited = sum(1 for r in refs if r.get('cited_by'))
+    lists = sum(1 for r in refs if r.get('kind') == 'list')
+
+    by_category, by_area, by_risk, by_kind = {}, {}, {}, {}
+    known_areas = sorted(area_catalog().keys())
+    for area in known_areas:
+        by_area[area] = 0
+    for r in refs:
+        cat = r.get('category', 'other')
+        by_category[cat] = by_category.get(cat, 0) + 1
+        kind = r.get('kind', 'repository')
+        by_kind[kind] = by_kind.get(kind, 0) + 1
+        for area in r.get('areas', []):
+            by_area[area] = by_area.get(area, 0) + 1
+        for risk in r.get('risk', []):
+            by_risk[risk] = by_risk.get(risk, 0) + 1
+
+    pct = lambda n: round((n / total) * 100.0, 1) if total else 0.0
+    under_covered = [{'area': a, 'count': c}
+                     for a, c in sorted(by_area.items(), key=lambda kv: (kv[1], kv[0]))[:5]]
+    local_count = len(read_local_references(home)) if home is not None else 0
+    return {
+        'total_public': total,
+        'local_overlay': local_count,
+        'evidence': {
+            'reviewed': reviewed,
+            'reviewed_pct': pct(reviewed),
+            'compatibility': with_compat,
+            'compatibility_pct': pct(with_compat),
+            'license_source': with_lic_src,
+            'license_source_pct': pct(with_lic_src),
+        },
+        'archived': archived,
+        'list_sources': lists,
+        'cited_by_lists': cited,
+        'by_category': dict(sorted(by_category.items(), key=lambda kv: (-kv[1], kv[0]))),
+        'by_area': dict(sorted(by_area.items(), key=lambda kv: (-kv[1], kv[0]))),
+        'by_risk': dict(sorted(by_risk.items(), key=lambda kv: (-kv[1], kv[0]))),
+        'by_kind': dict(sorted(by_kind.items(), key=lambda kv: (-kv[1], kv[0]))),
+        'under_covered_areas': under_covered,
+    }
+
+
+def catalog_stats_markdown(stats):
+    ev = stats['evidence']
+    lines = [
+        f'# Forge Workbench — Reference Catalog Analytics ({stats["total_public"]} public)',
+        '',
+        f'- Reviewed: **{ev["reviewed"]}/{stats["total_public"]}** ({ev["reviewed_pct"]}%)',
+        f'- Compatibility evidence: **{ev["compatibility"]}/{stats["total_public"]}** ({ev["compatibility_pct"]}%)',
+        f'- Pinned license source: **{ev["license_source"]}/{stats["total_public"]}** ({ev["license_source_pct"]}%)',
+        f'- List sources: **{stats["list_sources"]}** | List-cited entries: **{stats["cited_by_lists"]}** '
+        f'| Archived: **{stats["archived"]}** | Local overlay: **{stats["local_overlay"]}**',
+        '',
+        '## Lowest-coverage areas',
+        '',
+        *[f'- `{row["area"]}`: {row["count"]} reference(s)' for row in stats['under_covered_areas']],
+        '',
+        '## Top categories',
+        '',
+        *[f'- `{k}`: {v}' for k, v in list(stats['by_category'].items())[:10]],
+    ]
+    return '\n'.join(lines) + '\n'

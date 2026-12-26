@@ -274,3 +274,42 @@ def export_handoff(project, fmt, output=None):
                 path.write_text(content, encoding='utf-8')
                 written.append(str(path))
     return {'format': fmt, 'files': files, 'written': written}
+
+
+def _strip_volatile_memory_header(text):
+    return re.sub(r'^generated_at:.*$', 'generated_at: <normalized>', text, flags=re.MULTILINE)
+
+
+def diff_memory_pack(project, memory_dir):
+    """Compare an exported cross-agent ``memory`` pack against live project state (read-only).
+
+    Inspired by EverMind-AI/EverOS: detects stale, missing, or modified memory shards without
+    writing anything. Ignores only the ``generated_at`` timestamp in YAML frontmatter.
+    """
+    target = Path(memory_dir).expanduser().resolve()
+    expected = export_handoff(project, 'memory')['files']
+    missing, changed, unchanged, extra = [], [], [], []
+    if not target.is_dir():
+        missing = sorted(expected)
+    else:
+        for filename, content in sorted(expected.items()):
+            path = target / filename
+            if not path.is_file():
+                missing.append(filename)
+                continue
+            actual = path.read_text(encoding='utf-8', errors='replace')
+            if _strip_volatile_memory_header(actual) == _strip_volatile_memory_header(content):
+                unchanged.append(filename)
+            else:
+                changed.append(filename)
+        extra = sorted(p.name for p in target.iterdir()
+                       if p.is_file() and p.suffix == '.md' and p.name not in expected)
+    return {
+        'project': Path(project).expanduser().resolve().name,
+        'directory': str(target),
+        'current': not missing and not changed,
+        'missing': missing,
+        'changed': changed,
+        'unchanged': unchanged,
+        'extra': extra,
+    }

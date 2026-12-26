@@ -639,8 +639,8 @@ class CatalogDogfoodingRound2Tests(unittest.TestCase):
             project = Path(d) / 'locked'
             project.mkdir()
             (project / '.ai-workbench').mkdir()
-            with mock.patch('forge_workbench.manifest.os.rename', side_effect=PermissionError('locked')), \
-                    mock.patch('forge_workbench.manifest.time.sleep'):
+            with mock.patch('forge_workbench.project_migrate.os.rename', side_effect=PermissionError('locked')), \
+                    mock.patch('forge_workbench.project_migrate.time.sleep'):
                 with self.assertRaisesRegex(ValueError, 'another process holds an open handle'):
                     migrate_project(project)
 
@@ -813,6 +813,144 @@ class CatalogDogfoodingRound2Tests(unittest.TestCase):
                 self.assertIsInstance(payload, dict)
             # Read-only guarantee: none of the MCP tools wrote .forge-workbench/
             self.assertFalse((project / '.forge-workbench').exists())
+
+
+class CatalogDogfoodingRound3Tests(unittest.TestCase):
+    def test_ae19_eval_coverage_and_skill_score_improved(self):
+        from forge_workbench.skill_evals import eval_coverage, score_skills
+
+        cov = eval_coverage()
+        self.assertGreaterEqual(len(cov['with_evals']), 25)
+        for name in ('wb-project-bootstrap', 'wb-project-continuity', 'wb-reverse-engineering',
+                     'wb-clean-room-rebuild', 'wb-llm-redteam', 'wb-backend-services'):
+            self.assertIn(name, cov['with_evals'])
+        report = score_skills()
+        self.assertGreaterEqual(report['average_score'], 84.0)
+        self.assertGreaterEqual(report['lowest'][0]['score'], 75)
+
+    def test_ae20_handoff_gate_and_mcp_tool(self):
+        tests_dir = str(Path(__file__).resolve().parent)
+        if tests_dir not in sys.path:
+            sys.path.insert(0, tests_dir)
+        import _gitenv
+        from forge_workbench.cli import main as cli_main
+        from forge_workbench.handoff_plan import gate_markdown, handoff_gate, record_hypothesis
+        from forge_workbench.mcp_server import handle_request
+        from forge_workbench.validate import run_validation
+        from forge_workbench.workbench import bootstrap, resume
+
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            project = root / 'gate-app'
+            project.mkdir()
+            _gitenv.init_repo(project)
+            (project / 'README.md').write_text('Run `python -c "print(1)"`\n', encoding='utf-8')
+            bootstrap(project, agent='codex', profiles=['core'], home=root / 'home')
+            _gitenv.git(project, 'add', '.')
+            _gitenv.git(project, 'commit', '-qm', 'init')
+            resume(project)
+            run_validation(project, command='python -c "print(1)"', approve=True)
+
+            ready = handoff_gate(project)
+            self.assertTrue(ready['ready'], ready)
+            self.assertEqual(ready['score'], 100)
+            self.assertIn('Harness Pre-Flight Gate (PASS, 100/100)', gate_markdown(ready))
+            self.assertEqual(cli_main(['handoff', 'gate', str(project), '--strict', '--json']), 0)
+
+            # Adding an open hypothesis drops readiness to WARN (90/100)
+            record_hypothesis(project, 'H-1', text='Check cache TTL', status='open')
+            warned = handoff_gate(project)
+            self.assertFalse(warned['ready'])
+            self.assertEqual(warned['verdict'], 'WARN')
+            self.assertEqual(warned['score'], 90)
+            self.assertEqual(cli_main(['handoff', 'gate', str(project), '--strict', '--json']), 1)
+
+            # Pending managed-file transaction forces FAIL
+            (project / '.forge-workbench' / 'managed-files.transaction').mkdir()
+            failed = handoff_gate(project)
+            self.assertEqual(failed['verdict'], 'FAIL')
+            self.assertLessEqual(failed['score'], 70)
+            self.assertEqual(cli_main(['handoff', 'gate', str(project), '--json']), 1)
+
+            # MCP server exposes workbench_handoff_gate read-only
+            resp = handle_request({
+                'jsonrpc': '2.0', 'id': 11, 'method': 'tools/call',
+                'params': {'name': 'workbench_handoff_gate', 'arguments': {'project': str(project)}},
+            }, home=root / 'home')
+            self.assertFalse(resp['result'].get('isError'), resp)
+            payload = json.loads(resp['result']['content'][0]['text'])
+            self.assertEqual(payload['verdict'], 'FAIL')
+
+    def test_ae21_map_impact_analysis_cli_and_mcp(self):
+        from forge_workbench.cli import main as cli_main
+        from forge_workbench.mcp_server import handle_request
+        from forge_workbench.project_map import impact_analysis, impact_markdown, map_project
+
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'pkg').mkdir()
+            (root / 'tests').mkdir()
+            (root / 'pkg' / 'core.py').write_text('def val(): return 1\n', encoding='utf-8')
+            (root / 'pkg' / 'svc.py').write_text('from .core import val\ndef run(): return val()\n', encoding='utf-8')
+            (root / 'pkg' / 'app.py').write_text(
+                'from .svc import run\nif __name__ == "__main__": run()\n', encoding='utf-8',
+            )
+            (root / 'tests' / 'test_svc.py').write_text(
+                'from pkg.svc import run\nif __name__ == "__main__": run()\n', encoding='utf-8',
+            )
+
+            mapping = map_project(root)
+            report = impact_analysis(mapping, 'core.py')
+            self.assertEqual(report['target'], 'pkg/core.py')
+            self.assertEqual(report['community'], 'C1')
+            self.assertEqual(report['direct_dependents'], ['pkg/svc.py'])
+            self.assertEqual(report['affected_entrypoints'], ['pkg/app.py'])
+            self.assertEqual(report['affected_tests'], ['tests/test_svc.py'])
+            self.assertIn('Impact Analysis', impact_markdown(report))
+            self.assertEqual(cli_main(['map', str(root), '--impact', 'pkg/core.py', '--json']), 0)
+
+            resp = handle_request({
+                'jsonrpc': '2.0', 'id': 21, 'method': 'tools/call',
+                'params': {'name': 'workbench_map', 'arguments': {'project': str(root), 'impact': 'core.py'}},
+            }, home=root / 'home')
+            self.assertFalse(resp['result'].get('isError'), resp)
+            payload = json.loads(resp['result']['content'][0]['text'])
+            self.assertEqual(payload['target'], 'pkg/core.py')
+
+    def test_ae22_memory_pack_check_detects_staleness(self):
+        from forge_workbench.cli import main as cli_main
+        from forge_workbench.handoff_export import diff_memory_pack, export_handoff
+        from forge_workbench.handoff_plan import record_decision
+        from forge_workbench.workbench import resume
+
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            project = root / 'mem-check'
+            project.mkdir()
+            resume(project)
+            mem_dir = root / 'mem'
+            export_handoff(project, 'memory', output=mem_dir)
+
+            fresh = diff_memory_pack(project, mem_dir)
+            self.assertTrue(fresh['current'], fresh)
+            self.assertEqual(cli_main(['handoff', 'export', str(project), '--format', 'memory', '--check', str(mem_dir)]), 0)
+
+            record_decision(project, 'D-2', text='Adopt gate', rationale='Independent checks')
+            stale = diff_memory_pack(project, mem_dir)
+            self.assertFalse(stale['current'])
+            self.assertIn('decisions.md', stale['changed'])
+            self.assertEqual(cli_main(['handoff', 'export', str(project), '--format', 'memory', '--check', str(mem_dir)]), 1)
+
+    def test_ae23_catalog_stats_cli(self):
+        from forge_workbench.cli import main as cli_main
+        from forge_workbench.references import catalog_stats, catalog_stats_markdown
+
+        stats = catalog_stats()
+        self.assertGreaterEqual(stats['total_public'], 1200)
+        self.assertGreater(stats['evidence']['compatibility_pct'], 70.0)
+        self.assertTrue(stats['under_covered_areas'])
+        self.assertIn('Reference Catalog Analytics', catalog_stats_markdown(stats))
+        self.assertEqual(cli_main(['catalog', 'stats', '--json']), 0)
 
 
 if __name__ == '__main__':

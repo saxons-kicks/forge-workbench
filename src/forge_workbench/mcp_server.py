@@ -92,11 +92,12 @@ TOOLS = [
     },
     {
         'name': 'workbench_map',
-        'description': 'Build a deterministic AST and manifest map of a project (read-only).',
+        'description': 'Build a deterministic AST and manifest map of a project, or run reverse-dependency impact analysis for a target module (read-only).',
         'inputSchema': {
             'type': 'object',
             'properties': {
                 'project': {'type': 'string', 'default': '.'},
+                'impact': {'type': 'string', 'description': 'Optional module path for reverse-dependency blast-radius analysis.'},
             },
         },
     },
@@ -115,6 +116,17 @@ TOOLS = [
     {
         'name': 'workbench_handoff_verify',
         'description': 'Independent zero-trust verification of Git revision drift, validation freshness, handoff lint and security audit (read-only).',
+        'inputSchema': {
+            'type': 'object',
+            'properties': {
+                'project': {'type': 'string', 'default': '.'},
+                'plan': {'type': 'string', 'description': 'Optional plan file path for baseline revision check.'},
+            },
+        },
+    },
+    {
+        'name': 'workbench_handoff_gate',
+        'description': 'Run the pre-flight / pre-merge harness readiness gate (0-100 score, blockers, warnings; read-only).',
         'inputSchema': {
             'type': 'object',
             'properties': {
@@ -248,8 +260,11 @@ def _call_tool(name, arguments, *, home):
         return resume(Path(args.get('project') or '.'), agent=args.get('agent') or 'codex', dry_run=True,
                       max_tokens=args.get('max_tokens'))
     if name == 'workbench_map':
-        from .project_map import map_project
-        return map_project(Path(args.get('project') or '.'))
+        from .project_map import impact_analysis, map_project
+        mapping = map_project(Path(args.get('project') or '.'))
+        if args.get('impact'):
+            return impact_analysis(mapping, args['impact'])
+        return mapping
     if name == 'workbench_favorites_list':
         from .favorites import list_favorites
         return list_favorites(home, kind=args.get('kind') or None,
@@ -259,6 +274,10 @@ def _call_tool(name, arguments, *, home):
         from .handoff_plan import verify_handoff
         plan_path = Path(args['plan']) if args.get('plan') else None
         return verify_handoff(Path(args.get('project') or '.'), plan=plan_path)
+    if name == 'workbench_handoff_gate':
+        from .handoff_plan import handoff_gate
+        plan_path = Path(args['plan']) if args.get('plan') else None
+        return handoff_gate(Path(args.get('project') or '.'), plan=plan_path)
     if name == 'workbench_security_audit':
         from .security_audit import security_audit
         return security_audit(Path(args.get('project') or '.'))

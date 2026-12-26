@@ -589,3 +589,77 @@ def verify_markdown(report):
     for check in report['checks']:
         lines.append(f'- [{check["status"].upper()}] **{check["name"]}**: {check["detail"]}')
     return '\n'.join(lines) + '\n'
+
+
+def handoff_gate(project, *, plan=None):
+    """Pre-flight / pre-merge harness readiness gate (read-only).
+
+    Inspired by walkinglabs/learn-harness-engineering and forcewake/hermes-conductor:
+    combines independent verification (drift, validation freshness, lint, security) with
+    task blockers, open hypotheses and managed-file transaction health into a 0-100 score.
+    """
+    from .manifest import project_state_dir
+
+    root = Path(project).expanduser().resolve()
+    if not root.is_dir():
+        raise ValueError(f'Project not found: {root}')
+
+    verified = verify_handoff(root, plan=plan)
+    checks = list(verified['checks'])
+    _, state = _read_state(root)
+    state_dir = project_state_dir(root)
+
+    # 5. Pending interrupted managed-file transaction check
+    tx_dir = state_dir / 'managed-files.transaction'
+    if tx_dir.exists():
+        checks.append({'name': 'managed_transaction', 'status': 'fail',
+                       'detail': 'Interrupted managed-file transaction pending; run `forge-workbench managed recover`.'})
+    else:
+        checks.append({'name': 'managed_transaction', 'status': 'pass',
+                       'detail': 'No pending managed-file transactions.'})
+
+    # 6. Task blockers & active claims summary
+    tasks = state.get('tasks', []) if isinstance(state, dict) else []
+    blocked = [t['id'] for t in tasks if t.get('status') == 'blocked' or t.get('blockers')]
+    if blocked:
+        checks.append({'name': 'task_blockers', 'status': 'warn',
+                       'detail': f'{len(blocked)} blocked task(s): {", ".join(blocked[:5])}.'})
+    else:
+        checks.append({'name': 'task_blockers', 'status': 'pass',
+                       'detail': 'No blocked tasks recorded.'})
+
+    # 7. Unresolved investigation hypotheses
+    hypotheses = state.get('hypotheses', []) if isinstance(state, dict) else []
+    open_hyps = [h['id'] for h in hypotheses if h.get('status') == 'open']
+    if open_hyps:
+        checks.append({'name': 'open_hypotheses', 'status': 'warn',
+                       'detail': f'{len(open_hyps)} open hypothesis(es): {", ".join(open_hyps[:5])}.'})
+    else:
+        checks.append({'name': 'open_hypotheses', 'status': 'pass',
+                       'detail': 'No open investigation hypotheses.'})
+
+    fails = [c for c in checks if c['status'] == 'fail']
+    warns = [c for c in checks if c['status'] == 'warn']
+    score = max(0, 100 - 30 * len(fails) - 10 * len(warns))
+    verdict = 'FAIL' if fails else ('WARN' if warns else 'PASS')
+    return {
+        'project': root.name,
+        'ready': verdict == 'PASS',
+        'verdict': verdict,
+        'score': score,
+        'blockers': [f'{c["name"]}: {c["detail"]}' for c in fails],
+        'warnings': [f'{c["name"]}: {c["detail"]}' for c in warns],
+        'checks': checks,
+    }
+
+
+def gate_markdown(report):
+    lines = [
+        f'# Forge Workbench — Harness Pre-Flight Gate ({report["verdict"]}, {report["score"]}/100)',
+        '',
+        f'Project: `{report["project"]}` | Ready: **{"yes" if report["ready"] else "no"}**',
+        '',
+    ]
+    for check in report['checks']:
+        lines.append(f'- [{check["status"].upper()}] **{check["name"]}**: {check["detail"]}')
+    return '\n'.join(lines) + '\n'

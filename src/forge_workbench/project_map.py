@@ -407,6 +407,9 @@ def map_project(project):
             entrypoints.append(f'{script_name} -> {target}')
     edges = _internal_edges(modules)
     analysis = _structural_analysis(modules, edges)
+    mod_community = analysis['_mod_community']
+    for mod in modules:
+        mod['community'] = mod_community.get(mod['path'])
     summary = graphify_summary(root)
     return {
         'schema': 'aiwh-map/1',
@@ -483,18 +486,14 @@ def project_map_to_graph(mapping):
     def node_id(path):
         return re.sub(r'[^a-z0-9]+', '_', Path(path).with_suffix('').as_posix().lower()).strip('_')
 
-    community_of = {}
-    for comp in mapping.get('communities') or []:
-        for path in comp.get('modules') or []:
-            community_of[path] = comp['id']
     nodes, links, known = [], [], {}
     for mod in mapping['modules']:
         nid = node_id(mod['path'])
         known[mod['path']] = nid
         node = {'id': nid, 'label': Path(mod['path']).name, 'file_type': 'code',
                 'source_file': mod['path'], 'source_location': None}
-        if mod['path'] in community_of:
-            node['community'] = community_of[mod['path']]
+        if mod.get('community'):
+            node['community'] = mod['community']
         nodes.append(node)
         for symbol in mod.get('classes', []) + mod.get('functions', []):
             sid = f'{nid}_{re.sub(r"[^a-z0-9]+", "_", symbol.lower()).strip("_")}'
@@ -538,3 +537,112 @@ def graphify_summary(project, top=10):
     ranked = sorted(degree.items(), key=lambda kv: (-kv[1], str(kv[0])))[:top]
     return {'path': str(path), 'nodes': len(nodes), 'edges': len(links),
             'top_nodes': [{'id': k, 'label': labels.get(k, k), 'degree': v} for k, v in ranked]}
+
+
+def _is_test_path(rel_path):
+    parts = Path(rel_path).parts
+    name = Path(rel_path).name.lower()
+    return (
+        any(part.lower() in ('test', 'tests', '__tests__', 'spec') for part in parts)
+        or name.startswith('test_')
+        or name.endswith(('_test.go', '_test.py', '.test.ts', '.test.js', '.spec.ts', '.spec.js'))
+    )
+
+
+def impact_analysis(mapping, target):
+    """Reverse-dependency blast-radius analysis over a project map's internal edges.
+
+    Inspired by microsoft/graphrag, Graphify-Labs/graphify and Understand-Anything:
+    traces every module, entrypoint and test that imports ``target`` directly or transitively.
+    """
+    norm = str(target).replace('\\', '/').lstrip('./')
+    mod_paths = [m['path'] for m in mapping.get('modules', [])]
+    if norm in mod_paths:
+        resolved = norm
+    else:
+        suffix_hits = [p for p in mod_paths if p == norm or p.endswith('/' + norm)]
+        if len(suffix_hits) == 1:
+            resolved = suffix_hits[0]
+        elif len(suffix_hits) > 1:
+            raise ValueError(f'Ambiguous module target {target!r}: {", ".join(suffix_hits[:5])}')
+        else:
+            raise ValueError(f'Module {target!r} not found in project map ({len(mod_paths)} mapped modules)')
+
+    imported_by = {p: set() for p in mod_paths}
+    for edge in mapping.get('edges', []):
+        src, dst = edge['from'], edge['to']
+        if dst in imported_by and src in imported_by:
+            imported_by[dst].add(src)
+
+    # Reverse BFS from target
+    distances = {}
+    frontier = [(resolved, 0)]
+    seen = {resolved}
+    while frontier:
+        cur, dist = frontier.pop(0)
+        for parent in sorted(imported_by.get(cur, ())):
+            if parent not in seen:
+                seen.add(parent)
+                distances[parent] = dist + 1
+                frontier.append((parent, dist + 1))
+
+    direct = sorted(p for p, d in distances.items() if d == 1)
+    transitive = [{'path': p, 'hops': d} for p, d in sorted(distances.items(), key=lambda kv: (kv[1], kv[0]))]
+    affected_set = {resolved, *distances.keys()}
+    affected_tests = sorted(p for p in affected_set if _is_test_path(p) and p != resolved)
+    affected_entrypoints = []
+    for ep in mapping.get('entrypoints', []):
+        if _is_test_path(ep):
+            continue
+        if ep in affected_set:
+            affected_entrypoints.append(ep)
+        elif ' -> ' in ep:
+            mod_ref = ep.split(' -> ', 1)[1].split(':', 1)[0].replace('.', '/')
+            if any(p.endswith(mod_ref + '.py') or p.endswith(mod_ref + '/__init__.py') for p in affected_set):
+                affected_entrypoints.append(ep)
+
+    community = next((m.get('community') for m in mapping.get('modules', []) if m['path'] == resolved), None)
+
+    total_mods = max(len(mod_paths), 1)
+    blast_pct = round((len(distances) / total_mods) * 100.0, 1)
+    if len(direct) >= 5 or blast_pct >= 15.0:
+        risk = 'high'
+    elif len(distances) >= 2:
+        risk = 'medium'
+    else:
+        risk = 'low'
+
+    return {
+        'target': resolved,
+        'community': community,
+        'risk_level': risk,
+        'blast_radius_pct': blast_pct,
+        'direct_dependents': direct,
+        'transitive_dependents': transitive,
+        'affected_entrypoints': sorted(dict.fromkeys(affected_entrypoints)),
+        'affected_tests': affected_tests,
+    }
+
+
+def impact_markdown(report):
+    lines = [
+        f'# Impact Analysis — `{report["target"]}`',
+        '',
+        f'Risk level: **{report["risk_level"].upper()}** | Blast radius: **{report["blast_radius_pct"]}%** '
+        f'| Community: `{report["community"] or "unknown"}`',
+        f'Direct dependents: {len(report["direct_dependents"])} | '
+        f'Total upstream dependents: {len(report["transitive_dependents"])}',
+        '',
+        '## Direct dependents',
+        '',
+        *([f'- `{p}`' for p in report['direct_dependents']] or ['- None.']),
+        '',
+        '## Affected entrypoints',
+        '',
+        *([f'- `{p}`' for p in report['affected_entrypoints']] or ['- None.']),
+        '',
+        '## Affected tests',
+        '',
+        *([f'- `{p}`' for p in report['affected_tests']] or ['- None detected in import graph.']),
+    ]
+    return '\n'.join(lines) + '\n'

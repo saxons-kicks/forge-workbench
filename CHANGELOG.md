@@ -4,6 +4,14 @@
 
 Version `0.4.0rc2` replaces the `0.4.0rc1` identifier, which was already used by the earlier `ai-workbench` candidate.
 
+- Self-evolution round 3 (`AE-19`–`AE-24`, inspired by curated catalog references):
+  - Behavioral eval expansion (`+15` domain-grounded `evals.yaml` suites covering core, RE, security, QA, backend, frontend, game-port and quant skills — reaching `25/55` skills) and trigger-phrasing polish on 15 `metadata: 20` skills, lifting average `skills score` from `77.1` to `85.3` (inspired by `promptfoo/promptfoo`, `gepa-ai/gepa`, `NVIDIA/garak`).
+  - Pre-flight / pre-merge harness gate (`forge-workbench handoff gate [--plan FILE] [--strict] [--json]` + `workbench_handoff_gate` MCP tool) combining drift, validation freshness, blockers, open hypotheses, managed-file transaction health and security audit into a 0–100 readiness verdict (inspired by `walkinglabs/learn-harness-engineering`, `forcewake/hermes-conductor`).
+  - Reverse-dependency blast-radius impact analyzer (`forge-workbench map [PROJECT] --impact FILE [--json]` + `workbench_map` `impact` parameter) showing direct/transitive dependents, affected non-test entrypoints, affected tests, community and risk level (inspired by `microsoft/graphrag`, `Graphify-Labs/graphify`, `Understand-Anything`).
+  - Cross-agent Markdown memory staleness diff (`forge-workbench handoff export --format memory --check DIR`) with exit 0/1 drift status (inspired by `EverMind-AI/EverOS`).
+  - Offline catalog analytics (`forge-workbench catalog stats [--json]`) reporting evidence coverage percentages, under-covered areas, categories, risks and list-expansion counts (inspired by `dodo-reach/hermes-link-curator`).
+  - Modularized `src/forge_workbench/project_migrate.py` out of `manifest.py` (re-exported for full compatibility).
+
 - Self-evolution round 2 (`AE-13`–`AE-18`, inspired by curated catalog references):
   - Portable cross-agent Markdown memory pack (`forge-workbench handoff export --format memory`, `aiwh-memory/1`, inspired by `EverMind-AI/EverOS`).
   - Multi-language static project mapper (`Python`, `JS/TS`, `Go`, `Rust`, `Cargo.toml`, `go.mod`) with GraphRAG-style connected-component communities, hub degree ranking, and graph community tags in `forge-workbench map` (inspired by `microsoft/graphrag` and `Graphify-Labs/graphify`).

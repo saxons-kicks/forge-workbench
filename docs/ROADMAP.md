@@ -268,6 +268,15 @@ Fix found by D1: two documented items mentioning the same task ID made the secon
 - [x] AE-17 Deterministic skill quality scorecard (`forge-workbench skills score [--json]`) scoring frontmatter, eval coverage, conciseness, and lint hygiene across all canonical skills (gepa-ai/gepa, zou-group/textgrad).
 - [x] AE-18 Expand read-only MCP stdio server (`forge-workbench mcp serve`) with `workbench_handoff_verify`, `workbench_security_audit`, and `workbench_skills_score` tools (runelay/awesome-agent-mcp, EverMind-AI/EverOS).
 
+## Self-evolution backlog (AE-19 to AE-24: catalog dogfooding round 3)
+
+- [x] AE-19 Expand behavioral eval coverage (`+15` domain-grounded `evals.yaml` suites, reaching `25/55` skills) and sharpen trigger phrasing on the 15 `metadata: 20` skills to raise `forge-workbench skills score` average (promptfoo/promptfoo, gepa-ai/gepa, NVIDIA/garak).
+- [x] AE-20 Pre-flight / pre-merge harness gate (`forge-workbench handoff gate [--plan FILE] [--strict] [--json]` + `workbench_handoff_gate` MCP tool) combining drift, validation freshness, blockers, open hypotheses, managed-file integrity and security audit into a 0–100 readiness verdict (walkinglabs/learn-harness-engineering, forcewake/hermes-conductor).
+- [x] AE-21 Reverse-dependency blast-radius impact analyzer (`forge-workbench map [PROJECT] --impact FILE [--json]` + `workbench_map` `impact` parameter) showing direct/transitive dependents, affected entrypoints, affected tests and risk level (microsoft/graphrag, Graphify-Labs/graphify, Understand-Anything).
+- [x] AE-22 Cross-agent Markdown memory staleness diff (`forge-workbench handoff export --format memory --check DIR`) comparing an exported memory pack against live project state with exit 0/1 drift status (EverMind-AI/EverOS).
+- [x] AE-23 Curated catalog health & area-coverage analytics (`forge-workbench catalog stats [--json]`) reporting evidence percentages, per-area/category distribution, risk breakdown, list-expansion coverage and private overlay counts (dodo-reach/hermes-link-curator, microsoft/graphrag).
+- [x] AE-24 Extract `src/forge_workbench/project_migrate.py` from `manifest.py` (re-exported for full compatibility) to keep `manifest.py` focused on transactional ownership.
+
 ## Definition of done
 
 For each task:
@@ -306,7 +315,7 @@ The resume scan reports at most 60 pending checklist items (`PENDING_SCAN_LIMIT`
 
 Detailed milestone notes from `v0.3.0` through `0.4.0rc2` (including `RM-001`–`RM-029a`, `RM-013a`–`RM-013t`, and backlogs B/C/D/AE) have been archived in [HISTORY.md](HISTORY.md), along with migration reports in [archive/FORGE-MIGRATION-REPORT.md](archive/FORGE-MIGRATION-REPORT.md) and [archive/PHASE1-REPORT.md](archive/PHASE1-REPORT.md).
 
-Latest status (`0.4.0rc2`): Forge Workbench identity migration (including `.forge-workbench/`, `FORGE-WORKBENCH.md`, `<!-- FORGE-WORKBENCH:BEGIN -->` markers, automatic legacy `.ai-workbench/` fallback, and explicit `forge-workbench migrate`), pre-release publishing checks ([PUBLISHING.md](PUBLISHING.md)), real-project adapter rehearsals ([AGENTS.md](AGENTS.md)), local FTS5 search upgrades, read-only MCP stdio server (`mcp serve`), private `local-references.json` overlay, `catalog expand` / `catalog evidence`, and self-evolution round 2 (`AE-13`–`AE-18`: cross-agent `memory` export, polyglot GraphRAG `map`, zero-trust `handoff verify`, adversarial prompt/Unicode security checks, `skills score`, and expanded MCP tools) are delivered in `main`. Remaining gates before `1.0.0`: `RM-013` (remaining non-GitHub / manual reference evidence), `RM-021` (real-user pilot), and `RM-024` (final release authorization).
+Latest status (`0.4.0rc2`): Forge Workbench identity migration (including `.forge-workbench/`, `FORGE-WORKBENCH.md`, `<!-- FORGE-WORKBENCH:BEGIN -->` markers, automatic legacy `.ai-workbench/` fallback, and explicit `forge-workbench migrate` extracted in `project_migrate.py`), pre-release publishing checks ([PUBLISHING.md](PUBLISHING.md)), real-project adapter rehearsals ([AGENTS.md](AGENTS.md)), local FTS5 search upgrades, read-only MCP stdio server (`mcp serve`, 11 tools), private `local-references.json` overlay, `catalog expand` / `catalog evidence` / `catalog stats`, self-evolution round 2 (`AE-13`–`AE-18`), and round 3 (`AE-19`–`AE-24`: 25/55 eval coverage, `handoff gate`, `map --impact`, `handoff export --format memory --check`, `catalog stats`, and `project_migrate.py`) are delivered in `main`. Remaining gates before `1.0.0`: `RM-013` (remaining non-GitHub / manual reference evidence), `RM-021` (real-user pilot), and `RM-024` (final release authorization).
 
 When completing implementation work, append a short sanitized entry to [HISTORY.md](HISTORY.md) or here using: task ID; implemented behavior; checks and observed outcome; release status; blockers/risks; next task. Do not store raw private handoffs here.
 

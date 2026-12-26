@@ -7,7 +7,13 @@ import json
 def run_handoff(args):
     action = args.handoff_action
     if action == 'export':
-        from .handoff_export import export_handoff
+        from .handoff_export import diff_memory_pack, export_handoff
+        if args.check is not None:
+            if args.format != 'memory':
+                raise ValueError('--check is only supported with --format memory')
+            diff = diff_memory_pack(args.path, args.check)
+            print(json.dumps(diff, indent=2, ensure_ascii=False))
+            return 0 if diff['current'] else 1
         result = export_handoff(args.path, args.format, output=args.output)
         if args.output:
             print('\n'.join(result['written']) or 'Nothing new to write.')
@@ -36,6 +42,14 @@ def run_handoff(args):
         if result['verdict'] == 'FAIL':
             return 1
         return 1 if args.strict and result['verdict'] != 'PASS' else 0
+    if action == 'gate':
+        from .handoff_plan import gate_markdown, handoff_gate
+        result = handoff_gate(args.path, plan=args.plan)
+        print(json.dumps(result, indent=2, ensure_ascii=False) if args.json else gate_markdown(result),
+              end='\n' if args.json else '')
+        if result['verdict'] == 'FAIL':
+            return 1
+        return 1 if args.strict and not result['ready'] else 0
     if action == 'check':
         from .handoff_plan import check_drift, drift_markdown
         result = check_drift(args.path, plan=args.plan)

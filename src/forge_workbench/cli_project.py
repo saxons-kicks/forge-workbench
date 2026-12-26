@@ -57,8 +57,13 @@ def run_project_command(args, home):
         print('Preview only.' if args.dry_run else f'Saved local {project_state_dirname(args.path)}/CONTEXT.md')
         return 0
     if cmd == 'map':
-        from .project_map import map_project, project_map_markdown, save_project_map
+        from .project_map import impact_analysis, impact_markdown, map_project, project_map_markdown, save_project_map
         mapping = map_project(args.path)
+        if args.impact:
+            report = impact_analysis(mapping, args.impact)
+            print(json.dumps(report, indent=2, ensure_ascii=False) if args.json else impact_markdown(report),
+                  end='\n' if args.json else '')
+            return 0
         saved = save_project_map(args.path, mapping) if args.save else None
         if args.graph is not None:
             from .project_map import save_graph

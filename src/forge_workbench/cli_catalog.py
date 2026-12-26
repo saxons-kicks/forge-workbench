@@ -234,6 +234,12 @@ def run_catalog(args, *, home=None):
               f"(inspected {result['inspected']} of {result['missing_total']} missing evidence). "
               f"Review, then run: forge-workbench curate --review-batch {args.draft}")
         return 0
+    if args.catalog_action == 'stats':
+        from .references import catalog_stats, catalog_stats_markdown
+        stats = catalog_stats(home=home)
+        print(json.dumps(stats, indent=2, ensure_ascii=False) if args.json else catalog_stats_markdown(stats),
+              end='\n' if args.json else '')
+        return 0
     return 2
 
 
