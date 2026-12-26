@@ -1332,10 +1332,22 @@ def migrate_project(project, *, dry_run=False):
                 'operations': [vars(op) for op in operations], 'conflicts': conflicts}
 
     # Acquire lock on legacy dir briefly to ensure exclusive access, release to allow rename
-    # on Windows without sharing violations, then rename and lock the new dir.
+    # on Windows without sharing violations, then rename (with brief retry for transient AV/indexer handles)
+    # and lock the new dir.
     legacy_lock.acquire()
     legacy_lock.release()
-    os.rename(legacy_dir, new_dir)
+    for delay in (0.05, 0.1, 0.2, 0.4, None):
+        try:
+            os.rename(legacy_dir, new_dir)
+            break
+        except PermissionError as exc:
+            if delay is None:
+                raise ValueError(
+                    f'Cannot rename {legacy_dir} to {new_dir}: another process holds an open handle '
+                    f'({exc}). Close editors/terminals inspecting {LEGACY_STATE_DIR}/ and retry; '
+                    f'legacy {LEGACY_STATE_DIR}/ compatibility remains active in the meantime.'
+                ) from exc
+            time.sleep(delay)
 
     new_lock = ProjectLock(root, state_dirname=STATE_DIR)
     new_lock.acquire()

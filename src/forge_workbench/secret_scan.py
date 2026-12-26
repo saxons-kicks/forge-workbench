@@ -14,7 +14,7 @@ from dataclasses import dataclass
 REDACTED = '[REDACTED]'
 
 _KEYWORDS = (r'api[_-]?key|access[_-]?key|secret[_-]?key|private[_-]?key|auth[_-]?token|token|secret'
-             r'|password|passwd|pwd|credentials?')
+             r'|(?<!no)password|(?<!no)passwd|pwd|credentials?')
 
 _PLACEHOLDER_WORDS = {
     'changeme', 'change_me', 'change-me', 'placeholder', 'example', 'sample', 'dummy', 'redacted',
@@ -46,7 +46,7 @@ RULES = (
                require_digit=True),
     SecretRule('slack-token', re.compile(r'\b(xox[abposr]-[A-Za-z0-9-]{10,})'), group=1),
     SecretRule('github-token', re.compile(r'\b(gh[pousr]_[A-Za-z0-9_]{12,}|github_pat_[A-Za-z0-9_]{16,})'),
-               group=1),
+               group=1, require_digit=True),
     SecretRule('openai-style-key', re.compile(r'\b(sk-[A-Za-z0-9_\-]{12,})'), group=1, require_digit=True),
     SecretRule('aws-access-key', re.compile(r'\b((?:AKIA|ASIA)[0-9A-Z]{16})\b'), group=1),
     SecretRule('google-api-key', re.compile(r'\b(AIza[0-9A-Za-z_\-]{20,})'), group=1),
@@ -69,6 +69,9 @@ def _is_placeholder(value):
         return True
     if len(set(low) - set('.-_')) <= 1:
         return True                                   # xxxx, ****, 0000
+    tail = low.split('_', 1)[-1] if '_' in low else low
+    if len(tail) >= 10 and tail == 'abcdefghijklmnopqrstuvwxyz'[:len(tail)]:
+        return True                                   # synthetic alphabet placeholder (e.g. ghp_abcdefghijklmnop)
     if v.isdigit() and len(v) <= 6:
         return True                                   # counts / ports, e.g. token: 4096
     return False

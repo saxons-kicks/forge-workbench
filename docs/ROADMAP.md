@@ -259,6 +259,15 @@ Fix found by D1: two documented items mentioning the same task ID made the secon
 - [x] AE-11 Self-contained HTML slide deck export (`forge-workbench handoff export --format slides`) from `state.json` and `PROJECT_MAP` (frontend-slides, ppt-master).
 - [x] AE-12 Update `wb-video-pipeline` and `content-creation` with local CPU/8GB-VRAM multimodal workflow (video-use, claude-video, pocket-tts, ZONOS3-Mini).
 
+## Self-evolution backlog (AE-13 to AE-18: catalog dogfooding round 2)
+
+- [x] AE-13 Portable cross-agent Markdown memory pack export (`forge-workbench handoff export --format memory`) with YAML frontmatter and zero path leaks (EverMind-AI/EverOS, dodo-reach/hermes-link-curator).
+- [x] AE-14 Multi-language static project mapping (Python, JS/TS, Go, Rust + `Cargo.toml`/`go.mod`) and GraphRAG-style structural communities & hub ranking in `forge-workbench map` (microsoft/graphrag, Graphify-Labs/graphify).
+- [x] AE-15 Independent zero-trust handoff verifier (`forge-workbench handoff verify [--plan FILE] [--strict] [--json]`) cross-checking Git drift, fresh validation evidence, handoff lint, and security audit instead of trusting self-reports (forcewake/hermes-conductor).
+- [x] AE-16 Adversarial prompt-injection, covert exfiltration, and hidden Unicode bidi/zero-width checks in `forge-workbench audit --security` and `forge-workbench skills lint` (NVIDIA/garak, uphiago/recon-skills).
+- [x] AE-17 Deterministic skill quality scorecard (`forge-workbench skills score [--json]`) scoring frontmatter, eval coverage, conciseness, and lint hygiene across all canonical skills (gepa-ai/gepa, zou-group/textgrad).
+- [x] AE-18 Expand read-only MCP stdio server (`forge-workbench mcp serve`) with `workbench_handoff_verify`, `workbench_security_audit`, and `workbench_skills_score` tools (runelay/awesome-agent-mcp, EverMind-AI/EverOS).
+
 ## Definition of done
 
 For each task:
@@ -297,7 +306,7 @@ The resume scan reports at most 60 pending checklist items (`PENDING_SCAN_LIMIT`
 
 Detailed milestone notes from `v0.3.0` through `0.4.0rc2` (including `RM-001`–`RM-029a`, `RM-013a`–`RM-013t`, and backlogs B/C/D/AE) have been archived in [HISTORY.md](HISTORY.md), along with migration reports in [archive/FORGE-MIGRATION-REPORT.md](archive/FORGE-MIGRATION-REPORT.md) and [archive/PHASE1-REPORT.md](archive/PHASE1-REPORT.md).
 
-Latest status (`0.4.0rc2`): Forge Workbench identity migration (including `.forge-workbench/`, `FORGE-WORKBENCH.md`, `<!-- FORGE-WORKBENCH:BEGIN -->` markers, automatic legacy `.ai-workbench/` fallback, and explicit `forge-workbench migrate`), pre-release publishing checks ([PUBLISHING.md](PUBLISHING.md)), real-project adapter rehearsals ([AGENTS.md](AGENTS.md)), local FTS5 search upgrades, read-only MCP stdio server (`mcp serve`), private `local-references.json` overlay, and `catalog expand` / `catalog evidence` workflows are delivered in `main`. Remaining gates before `1.0.0`: `RM-013` (remaining non-GitHub / manual reference evidence), `RM-021` (real-user pilot), and `RM-024` (final release authorization).
+Latest status (`0.4.0rc2`): Forge Workbench identity migration (including `.forge-workbench/`, `FORGE-WORKBENCH.md`, `<!-- FORGE-WORKBENCH:BEGIN -->` markers, automatic legacy `.ai-workbench/` fallback, and explicit `forge-workbench migrate`), pre-release publishing checks ([PUBLISHING.md](PUBLISHING.md)), real-project adapter rehearsals ([AGENTS.md](AGENTS.md)), local FTS5 search upgrades, read-only MCP stdio server (`mcp serve`), private `local-references.json` overlay, `catalog expand` / `catalog evidence`, and self-evolution round 2 (`AE-13`–`AE-18`: cross-agent `memory` export, polyglot GraphRAG `map`, zero-trust `handoff verify`, adversarial prompt/Unicode security checks, `skills score`, and expanded MCP tools) are delivered in `main`. Remaining gates before `1.0.0`: `RM-013` (remaining non-GitHub / manual reference evidence), `RM-021` (real-user pilot), and `RM-024` (final release authorization).
 
 When completing implementation work, append a short sanitized entry to [HISTORY.md](HISTORY.md) or here using: task ID; implemented behavior; checks and observed outcome; release status; blockers/risks; next task. Do not store raw private handoffs here.
 

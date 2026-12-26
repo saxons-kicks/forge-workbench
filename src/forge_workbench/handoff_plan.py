@@ -495,3 +495,97 @@ def record_hypothesis(project, hypothesis_id, *, text=None, status='open', evide
             _write_private_state(path, state)
         return {'id': hypothesis_id, 'status': entry['status'],
                 'action': 'updated' if existing else 'added', 'written': not dry_run}
+
+
+def verify_handoff(project, *, plan=None):
+    """Independent zero-trust verification of project state, drift, validation evidence and security.
+
+    Inspired by forcewake/hermes-conductor: cross-checks observed Git revision, validation freshness,
+    handoff lint and security audit instead of trusting verbal agent self-reports. Read-only.
+    """
+    from .security_audit import security_audit
+
+    root = Path(project).expanduser().resolve()
+    if not root.is_dir():
+        raise ValueError(f'Project not found: {root}')
+
+    drift = check_drift(root, plan=plan)
+    lint = lint_handoff(root)
+    sec = security_audit(root)
+    _, state = _read_state(root)
+    validation = state.get('validation') if isinstance(state, dict) else None
+
+    checks = []
+    if drift['status'] == 'current':
+        extra = f' ({drift["uncommitted_changes"]} uncommitted)' if drift['uncommitted_changes'] else ''
+        checks.append({'name': 'revision_drift', 'status': 'pass',
+                       'detail': f'HEAD matches baseline {str(drift["current"])[:12]}{extra}.'})
+    elif drift['status'] == 'drifted':
+        checks.append({'name': 'revision_drift', 'status': 'warn',
+                       'detail': f'HEAD moved {drift["commits_since"]} commit(s) since baseline '
+                                 f'({len(drift["changed_files"])} changed files).'})
+    else:
+        checks.append({'name': 'revision_drift', 'status': 'warn',
+                       'detail': drift.get('reason') or 'Source revision could not be verified.'})
+
+    if not isinstance(validation, dict):
+        checks.append({'name': 'validation_evidence', 'status': 'warn',
+                       'detail': 'No recorded validation run; run `forge-workbench validate --approve`.'})
+    else:
+        v_status = validation.get('status')
+        v_commit = validation.get('head_commit')
+        stale = bool(
+            (drift.get('current') and v_commit and v_commit != drift['current'])
+            or validation.get('working_tree_dirty')
+            or drift.get('uncommitted_changes')
+        )
+        if v_status in ('failed', 'timed_out'):
+            checks.append({'name': 'validation_evidence', 'status': 'fail',
+                           'detail': f'Last validation {v_status} (exit={validation.get("exit_code")}).'})
+        elif v_status == 'passed' and not stale:
+            checks.append({'name': 'validation_evidence', 'status': 'pass',
+                           'detail': f'Validation passed at HEAD {str(v_commit or "")[:12]} (clean tree).'})
+        elif v_status == 'passed' and stale:
+            checks.append({'name': 'validation_evidence', 'status': 'warn',
+                           'detail': 'Last validation passed but is stale (HEAD moved or working tree dirty).'})
+        else:
+            checks.append({'name': 'validation_evidence', 'status': 'warn',
+                           'detail': f'Validation status is {v_status!r}.'})
+
+    if not lint['findings']:
+        checks.append({'name': 'handoff_lint', 'status': 'pass',
+                       'detail': f'0 findings across {lint["tasks"]} tasks and {lint["decisions"]} decisions.'})
+    else:
+        checks.append({'name': 'handoff_lint', 'status': 'warn',
+                       'detail': f'{len(lint["findings"])} handoff lint finding(s).'})
+
+    if sec['ok']:
+        checks.append({'name': 'security_audit', 'status': 'pass',
+                       'detail': f'0 security findings across {sec["files_checked"]} checked files.'})
+    else:
+        rules = sorted({f['rule'] for f in sec['findings']})
+        checks.append({'name': 'security_audit', 'status': 'fail',
+                       'detail': f'{len(sec["findings"])} security finding(s): {", ".join(rules)}.'})
+
+    statuses = {c['status'] for c in checks}
+    verdict = 'FAIL' if 'fail' in statuses else ('WARN' if 'warn' in statuses else 'PASS')
+    return {
+        'project': root.name,
+        'verdict': verdict,
+        'checks': checks,
+        'drift': drift,
+        'lint_findings': len(lint['findings']),
+        'security_findings': len(sec['findings']),
+    }
+
+
+def verify_markdown(report):
+    lines = [
+        f'# Forge Workbench — Independent Verification ({report["verdict"]})',
+        '',
+        f'Project: `{report["project"]}`',
+        '',
+    ]
+    for check in report['checks']:
+        lines.append(f'- [{check["status"].upper()}] **{check["name"]}**: {check["detail"]}')
+    return '\n'.join(lines) + '\n'

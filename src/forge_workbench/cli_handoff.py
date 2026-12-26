@@ -28,6 +28,14 @@ def run_handoff(args):
         else:
             print(text, end='')
         return 0 if plan['task'] else 1
+    if action == 'verify':
+        from .handoff_plan import verify_handoff, verify_markdown
+        result = verify_handoff(args.path, plan=args.plan)
+        print(json.dumps(result, indent=2, ensure_ascii=False) if args.json else verify_markdown(result),
+              end='\n' if args.json else '')
+        if result['verdict'] == 'FAIL':
+            return 1
+        return 1 if args.strict and result['verdict'] != 'PASS' else 0
     if action == 'check':
         from .handoff_plan import check_drift, drift_markdown
         result = check_drift(args.path, plan=args.plan)

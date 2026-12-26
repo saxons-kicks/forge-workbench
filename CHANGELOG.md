@@ -4,6 +4,16 @@
 
 Version `0.4.0rc2` replaces the `0.4.0rc1` identifier, which was already used by the earlier `ai-workbench` candidate.
 
+- Self-evolution round 2 (`AE-13`–`AE-18`, inspired by curated catalog references):
+  - Portable cross-agent Markdown memory pack (`forge-workbench handoff export --format memory`, `aiwh-memory/1`, inspired by `EverMind-AI/EverOS`).
+  - Multi-language static project mapper (`Python`, `JS/TS`, `Go`, `Rust`, `Cargo.toml`, `go.mod`) with GraphRAG-style connected-component communities, hub degree ranking, and graph community tags in `forge-workbench map` (inspired by `microsoft/graphrag` and `Graphify-Labs/graphify`).
+  - Independent zero-trust verifier (`forge-workbench handoff verify [--plan FILE] [--strict] [--json]`) cross-checking Git drift, validation freshness, handoff lint, and security audit (inspired by `forcewake/hermes-conductor`).
+  - Adversarial prompt-injection, covert exfiltration, and hidden Unicode bidi/zero-width checks in `audit --security` and `skills lint` (inspired by `NVIDIA/garak` and `uphiago/recon-skills`).
+  - Deterministic 0–100 skill quality scorecard (`forge-workbench skills score [--json]`) across metadata, conciseness, lint hygiene, and eval coverage (inspired by `gepa-ai/gepa` and `zou-group/textgrad`).
+  - Expanded read-only MCP stdio server (`mcp serve`) to 10 tools with `workbench_handoff_verify`, `workbench_security_audit`, and `workbench_skills_score`.
+- Bug fixes: eliminated `secret_scan` false positives on sudoers `NOPASSWD:` and synthetic alphabetical eval tokens (`ghp_abcdefghijklmnop`), caught `sqlite3.Error` during best-effort index refresh in `curate`, added Windows transient-handle retries + actionable error text in `forge-workbench migrate`, and closed the `:memory:` SQLite connection in `tests/test_intelligence.py`.
+- Catalog cycle (2026-12-25): +45 reviewed public references (1,292 total; 1,088 reviewed) with 44 commit-pinned compatibility/license evidence reviews and 4 private rejections.
+
 - Verified the lifecycle on clones of four of the user's Windows projects (RM-017) and verified hosted Claude Code instruction adherence and skill use (RM-017c). Details are in `docs/AGENTS.md`.
 - Search: repeated query terms are deduplicated, and FTS-only ranking weights tags (category, kind, areas) above title and body. A labeled 20-query benchmark (`tests/search_benchmark.json`) now runs in CI. Precision@5 is 0.81 in FTS mode and 0.89 in hybrid mode.
 - More repositories record README-mention compatibility for runtimes (Python, Node.js, CUDA, Java, .NET, browser extensions, Rust).

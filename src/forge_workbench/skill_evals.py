@@ -128,3 +128,135 @@ def write_promptfoo_config(path, skills=None, provider=None):
     with open(path, 'w', encoding='utf-8', newline='\n') as handle:
         handle.write(text)
     return config
+
+
+def score_skills(skills=None):
+    """Deterministic 0-100 quality scorecard across metadata, conciseness, hygiene and eval coverage.
+
+    Inspired by gepa-ai/gepa and zou-group/textgrad: gives a reproducible local signal for
+    prioritizing skill improvements without calling an external LLM.
+    """
+    from .skilltools import (DEFAULT_BUDGET_BYTES, GENERIC_DESCRIPTION, HYPE_PHRASES,
+                             _budget_override, _frontmatter_and_body, estimate_tokens, lint_skills)
+
+    available = registry()['skills']
+    names = _select(available, skills)
+    selected_map = {n: available[n] for n in names}
+    lint_res = lint_skills(selected_map)
+    findings_by_skill = {}
+    for finding in lint_res['findings']:
+        for item in finding['skill'].split(', '):
+            findings_by_skill.setdefault(item.strip(), []).append(finding['rule'])
+
+    entries = []
+    with_evals = 0
+    for name in names:
+        skill_dir = Path(selected_map[name])
+        skill_md = skill_dir / 'SKILL.md'
+        desc, body = _frontmatter_and_body(skill_md)
+        raw_bytes = skill_md.stat().st_size
+        budget = _budget_override(skill_md) or DEFAULT_BUDGET_BYTES
+        tokens = estimate_tokens(body)
+        lint_rules = findings_by_skill.get(name, [])
+
+        # 1. Metadata clarity (0-25)
+        meta_score = 0
+        if 40 <= len(desc) <= 300:
+            meta_score += 15
+        elif len(desc) >= 40:
+            meta_score += 10
+        elif len(desc) >= 20:
+            meta_score += 5
+        if not GENERIC_DESCRIPTION.search(desc):
+            meta_score += 5
+        if any(tok in desc.lower() for tok in ('use when', 'when ', 'for ', 'audit', 'review', 'debug', 'build')):
+            meta_score += 5
+
+        # 2. Conciseness & budget discipline (0-25)
+        concise_score = 0
+        if raw_bytes <= budget:
+            concise_score += 10
+        if tokens <= 1200:
+            concise_score += 10
+        elif tokens <= 2500:
+            concise_score += 5
+        if not HYPE_PHRASES.search(body):
+            concise_score += 5
+
+        # 3. Lint hygiene (0-25)
+        hygiene_score = max(0, 25 - 10 * len(lint_rules))
+
+        # 4. Behavioral eval coverage (0-25)
+        eval_score = 0
+        eval_cases = 0
+        eval_types = 0
+        try:
+            cases = load_evals(skill_dir)
+        except ValueError:
+            cases = None
+        if cases:
+            with_evals += 1
+            eval_cases = len(cases)
+            eval_types = len({chk['type'] for c in cases for chk in c.get('assert', []) if isinstance(chk, dict)})
+            eval_score += 15
+            if eval_cases >= 3:
+                eval_score += 5
+            if eval_types >= 2:
+                eval_score += 5
+
+        total = meta_score + concise_score + hygiene_score + eval_score
+        suggestions = []
+        if not cases:
+            suggestions.append('add evals.yaml regression cases')
+        elif eval_cases < 3:
+            suggestions.append('expand evals.yaml to >=3 cases')
+        if raw_bytes > budget or tokens > 1200:
+            suggestions.append('trim body or move details to references/')
+        if lint_rules:
+            suggestions.append('resolve lint findings: ' + ', '.join(sorted(set(lint_rules))))
+        if meta_score < 25:
+            suggestions.append('sharpen trigger phrasing in description')
+
+        entries.append({
+            'skill': name,
+            'score': total,
+            'breakdown': {
+                'metadata': meta_score,
+                'conciseness': concise_score,
+                'hygiene': hygiene_score,
+                'evals': eval_score,
+            },
+            'tokens': tokens,
+            'eval_cases': eval_cases,
+            'lint_findings': len(lint_rules),
+            'suggestions': suggestions,
+        })
+
+    entries.sort(key=lambda e: (e['score'], e['skill']))
+    avg = round(sum(e['score'] for e in entries) / len(entries), 1) if entries else 0.0
+    return {
+        'skills': len(entries),
+        'average_score': avg,
+        'with_evals': with_evals,
+        'lowest': [{'skill': e['skill'], 'score': e['score'], 'suggestions': e['suggestions']} for e in entries[:5]],
+        'entries': entries,
+    }
+
+
+def score_markdown(report):
+    lines = [
+        f'# Forge Workbench — Skill Quality Scorecard (avg {report["average_score"]}/100)',
+        '',
+        f'Skills scored: {report["skills"]} | With evals.yaml: {report["with_evals"]}/{report["skills"]}',
+        '',
+        '| Skill | Score | Meta | Concise | Hygiene | Evals | Tokens | Next improvement |',
+        '| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |',
+    ]
+    for e in report['entries']:
+        b = e['breakdown']
+        nxt = e['suggestions'][0] if e['suggestions'] else 'none'
+        lines.append(
+            f'| `{e["skill"]}` | {e["score"]} | {b["metadata"]} | {b["conciseness"]} | '
+            f'{b["hygiene"]} | {b["evals"]} | {e["tokens"]} | {nxt} |'
+        )
+    return '\n'.join(lines) + '\n'

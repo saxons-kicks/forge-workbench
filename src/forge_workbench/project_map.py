@@ -76,6 +76,98 @@ def _parse_python(rel: str, path: Path):
     }
 
 
+_JS_EXTS = {'.js', '.jsx', '.ts', '.tsx', '.mjs', '.cjs'}
+_JS_IMPORT_RE = re.compile(
+    r'''(?:import\s+(?:[^'"]+\s+from\s+)?|export\s+[^'"]+\s+from\s+|require\s*\(\s*)['"]([^'"]+)['"]'''
+)
+_JS_CLASS_RE = re.compile(r'^\s*(?:export\s+(?:default\s+)?)?(?:abstract\s+)?class\s+([A-Za-z_$][\w$]*)', re.MULTILINE)
+_JS_FUNC_RE = re.compile(
+    r'^\s*(?:export\s+(?:default\s+)?)?(?:async\s+)?(?:function\s+([A-Za-z_$][\w$]*)|'
+    r'(?:const|let|var)\s+([A-Za-z_$][\w$]*)\s*=\s*(?:async\s*)?(?:\([^)]*\)|[A-Za-z_$][\w$]*)\s*=>)',
+    re.MULTILINE,
+)
+_GO_TYPE_RE = re.compile(r'^\s*type\s+([A-Za-z_]\w*)\s+(?:struct|interface)\b', re.MULTILINE)
+_GO_FUNC_RE = re.compile(r'^\s*func\s+(?:\([^)]+\)\s*)?([A-Za-z_]\w*)\s*\(', re.MULTILINE)
+_GO_IMPORT_SINGLE_RE = re.compile(r'^\s*import\s+(?:[A-Za-z_.\w]*\s+)?"([^"]+)"', re.MULTILINE)
+_GO_IMPORT_BLOCK_RE = re.compile(r'import\s*\(([\s\S]*?)\)', re.MULTILINE)
+_RUST_TYPE_RE = re.compile(r'^\s*(?:pub(?:\([^)]*\))?\s+)?(?:struct|enum|trait)\s+([A-Za-z_]\w*)', re.MULTILINE)
+_RUST_FUNC_RE = re.compile(r'^\s*(?:pub(?:\([^)]*\))?\s+)?(?:async\s+)?fn\s+([A-Za-z_]\w*)', re.MULTILINE)
+_RUST_USE_RE = re.compile(r'^\s*(?:pub(?:\([^)]*\))?\s+)?(?:use\s+([^;]+);|mod\s+([A-Za-z_]\w*)\s*;)', re.MULTILINE)
+
+
+def _read_bounded_text(path: Path):
+    try:
+        if path.stat().st_size > MAX_SOURCE_BYTES:
+            return None
+        return path.read_bytes().decode('utf-8-sig', errors='replace')
+    except OSError:
+        return None
+
+
+def _parse_js_ts(rel: str, path: Path):
+    source = _read_bounded_text(path)
+    if source is None:
+        return None
+    lang = 'typescript' if path.suffix in ('.ts', '.tsx') else 'javascript'
+    classes = list(dict.fromkeys(_JS_CLASS_RE.findall(source)))[:20]
+    funcs = list(dict.fromkeys(a or b for a, b in _JS_FUNC_RE.findall(source) if a or b))[:30]
+    imports = list(dict.fromkeys(_JS_IMPORT_RE.findall(source)))[:30]
+    stem = path.stem.lower()
+    return {
+        'path': rel,
+        'language': lang,
+        'lines': len(source.splitlines()),
+        'classes': classes,
+        'functions': funcs,
+        'imports': imports,
+        'entrypoint': stem in ('main', 'index', 'app', 'cli', 'server') and len(Path(rel).parts) <= 2,
+    }
+
+
+def _parse_go(rel: str, path: Path):
+    source = _read_bounded_text(path)
+    if source is None:
+        return None
+    classes = list(dict.fromkeys(_GO_TYPE_RE.findall(source)))[:20]
+    funcs = list(dict.fromkeys(_GO_FUNC_RE.findall(source)))[:30]
+    imports = list(_GO_IMPORT_SINGLE_RE.findall(source))
+    for block in _GO_IMPORT_BLOCK_RE.findall(source):
+        imports.extend(re.findall(r'"([^"]+)"', block))
+    has_main = bool(re.search(r'^\s*package\s+main\b', source, re.MULTILINE) and 'main' in funcs)
+    return {
+        'path': rel,
+        'language': 'go',
+        'lines': len(source.splitlines()),
+        'classes': classes,
+        'functions': funcs,
+        'imports': list(dict.fromkeys(imports))[:30],
+        'entrypoint': has_main,
+    }
+
+
+def _parse_rust(rel: str, path: Path):
+    source = _read_bounded_text(path)
+    if source is None:
+        return None
+    classes = list(dict.fromkeys(_RUST_TYPE_RE.findall(source)))[:20]
+    funcs = list(dict.fromkeys(_RUST_FUNC_RE.findall(source)))[:30]
+    imports = []
+    for used, modname in _RUST_USE_RE.findall(source):
+        if used:
+            imports.append(used.split('{', 1)[0].strip().rstrip(':'))
+        elif modname:
+            imports.append(f'mod::{modname}')
+    return {
+        'path': rel,
+        'language': 'rust',
+        'lines': len(source.splitlines()),
+        'classes': classes,
+        'functions': funcs,
+        'imports': list(dict.fromkeys(imports))[:30],
+        'entrypoint': 'main' in funcs and path.name in ('main.rs', 'bin.rs'),
+    }
+
+
 def _manifest_summary(project: Path):
     manifests = {}
     pkg = project / 'package.json'
@@ -102,21 +194,46 @@ def _manifest_summary(project: Path):
             }
         except (OSError, ValueError, ImportError):
             pass
+    cargo = project / 'Cargo.toml'
+    if cargo.is_file() and not cargo.is_symlink() and cargo.stat().st_size <= MAX_SOURCE_BYTES:
+        try:
+            import tomllib
+            data = tomllib.loads(cargo.read_text(encoding='utf-8'))
+            pkg_meta = data.get('package', {})
+            manifests['Cargo.toml'] = {
+                'name': pkg_meta.get('name'),
+                'dependencies': sorted((data.get('dependencies') or {}).keys())[:30],
+            }
+        except (OSError, ValueError, ImportError):
+            pass
+    gomod = project / 'go.mod'
+    if gomod.is_file() and not gomod.is_symlink() and gomod.stat().st_size <= MAX_SOURCE_BYTES:
+        text = _read_bounded_text(gomod)
+        if text:
+            mod_m = re.search(r'^\s*module\s+(\S+)', text, re.MULTILINE)
+            go_m = re.search(r'^\s*go\s+(\S+)', text, re.MULTILINE)
+            deps = re.findall(r'^\s*([a-zA-Z0-9._-]+/[a-zA-Z0-9._/-]+)\s+v\S+', text, re.MULTILINE)
+            manifests['go.mod'] = {
+                'module': mod_m.group(1) if mod_m else None,
+                'go': go_m.group(1) if go_m else None,
+                'dependencies': list(dict.fromkeys(deps))[:30],
+            }
     return manifests
 
 
 def _internal_edges(modules):
     paths = {mod['path'] for mod in modules}
-    # Every dotted-name suffix of a module path ("a/b/c.py" -> c, b.c, a.b.c) maps to that module.
     by_suffix = {}
     for path in sorted(paths):
         parts = list(Path(path).with_suffix('').parts)
-        if parts[-1] == '__init__':
+        if parts[-1] in ('__init__', 'index', 'mod', 'lib'):
             parts.pop()
+        if not parts:
+            continue
         for start in range(len(parts)):
             by_suffix.setdefault(tuple(parts[start:]), []).append(path)
 
-    def relative_targets(source, imp):
+    def py_relative_targets(source, imp):
         level = len(imp) - len(imp.lstrip('.'))
         base = Path(source).parent
         for _ in range(level - 1):
@@ -128,8 +245,42 @@ def _internal_edges(modules):
                 return [candidate.as_posix()]
         return []
 
-    def absolute_targets(imp):
-        parts = tuple(imp.split('.'))
+    def js_relative_targets(source, imp):
+        raw = Path(source).parent / imp
+        parts = []
+        for part in raw.parts:
+            if part == '.':
+                continue
+            if part == '..':
+                if parts:
+                    parts.pop()
+            else:
+                parts.append(part)
+        stem = Path(*parts) if parts else Path('.')
+        candidates = [stem.as_posix()]
+        for ext in ('.ts', '.tsx', '.js', '.jsx', '.mjs', '.cjs'):
+            candidates.append(stem.with_suffix(ext).as_posix())
+            candidates.append((stem / f'index{ext}').as_posix())
+        return [c for c in candidates if c in paths][:1]
+
+    def rust_targets(source, imp):
+        base = Path(source).parent
+        if imp.startswith('mod::'):
+            name = imp[5:]
+            for cand in ((base / f'{name}.rs').as_posix(), (base / name / 'mod.rs').as_posix()):
+                if cand in paths:
+                    return [cand]
+        if imp.startswith('crate::'):
+            parts = tuple(p for p in imp[7:].split('::') if p and p != '*')
+            for size in range(len(parts), 0, -1):
+                hits = by_suffix.get(parts[:size])
+                if hits:
+                    return [h for h in hits if h.endswith('.rs')]
+        return []
+
+    def absolute_targets(imp, lang):
+        sep = '/' if lang == 'go' else '.'
+        parts = tuple(p for p in imp.split(sep) if p)
         for size in range(len(parts), 0, -1):
             hits = by_suffix.get(parts[:size])
             if hits:
@@ -139,8 +290,16 @@ def _internal_edges(modules):
     edges, seen = [], set()
     for mod in modules:
         source = mod['path']
+        lang = mod.get('language', 'python')
         for imp in mod.get('imports', []):
-            targets = relative_targets(source, imp) if imp.startswith('.') else absolute_targets(imp)
+            if lang in ('javascript', 'typescript'):
+                targets = js_relative_targets(source, imp) if imp.startswith('.') else []
+            elif lang == 'rust':
+                targets = rust_targets(source, imp)
+            elif lang == 'python':
+                targets = py_relative_targets(source, imp) if imp.startswith('.') else absolute_targets(imp, lang)
+            else:
+                targets = absolute_targets(imp, lang)
             for target in targets:
                 key = (source, target, imp)
                 if target == source or key in seen:
@@ -148,6 +307,75 @@ def _internal_edges(modules):
                 seen.add(key)
                 edges.append({'from': source, 'to': target, 'import': imp})
     return edges[:200]
+
+
+def _structural_analysis(modules, edges):
+    """Deterministic GraphRAG-style community clustering and hub ranking over internal edges."""
+    mod_paths = [m['path'] for m in modules]
+    in_deg = {p: 0 for p in mod_paths}
+    out_deg = {p: 0 for p in mod_paths}
+    adj = {p: set() for p in mod_paths}
+    for edge in edges:
+        src, dst = edge['from'], edge['to']
+        if src in adj and dst in adj:
+            out_deg[src] += 1
+            in_deg[dst] += 1
+            adj[src].add(dst)
+            adj[dst].add(src)
+
+    visited = set()
+    raw_components = []
+    for path in sorted(mod_paths):
+        if path in visited:
+            continue
+        stack, comp = [path], []
+        visited.add(path)
+        while stack:
+            cur = stack.pop()
+            comp.append(cur)
+            for nxt in sorted(adj[cur]):
+                if nxt not in visited:
+                    visited.add(nxt)
+                    stack.append(nxt)
+        raw_components.append(sorted(comp))
+
+    raw_components.sort(key=lambda c: (-len(c), c[0]))
+    communities = []
+    mod_community = {}
+    for idx, comp in enumerate(raw_components, 1):
+        cid = f'C{idx}'
+        for path in comp:
+            mod_community[path] = cid
+        hub = min(comp, key=lambda p: (-(in_deg[p] + out_deg[p]), -in_deg[p], p))
+        communities.append({'id': cid, 'size': len(comp), 'hub': hub, 'modules': comp[:20]})
+
+    ranked = sorted(
+        mod_paths,
+        key=lambda p: (-(in_deg[p] + out_deg[p]), -in_deg[p], p),
+    )
+    top_hubs = [
+        {
+            'path': p,
+            'in_degree': in_deg[p],
+            'out_degree': out_deg[p],
+            'degree': in_deg[p] + out_deg[p],
+            'community': mod_community[p],
+        }
+        for p in ranked[:10]
+        if (in_deg[p] + out_deg[p]) > 0
+    ]
+    languages = {}
+    for mod in modules:
+        lang = mod.get('language', 'python')
+        languages[lang] = languages.get(lang, 0) + 1
+    orphans = sum(1 for p in mod_paths if in_deg[p] + out_deg[p] == 0) if len(mod_paths) > 1 else 0
+    return {
+        'languages': dict(sorted(languages.items())),
+        'communities': communities[:25],
+        'top_hubs': top_hubs,
+        'orphan_modules': orphans,
+        '_mod_community': mod_community,
+    }
 
 
 def map_project(project):
@@ -159,17 +387,26 @@ def map_project(project):
     modules = []
     entrypoints = []
     for rel, path in files:
-        if path.suffix == '.py':
+        suffix = path.suffix.lower()
+        parsed = None
+        if suffix == '.py':
             parsed = _parse_python(rel, path)
-            if parsed:
-                modules.append(parsed)
-                if parsed['entrypoint']:
-                    entrypoints.append(rel)
+        elif suffix in _JS_EXTS:
+            parsed = _parse_js_ts(rel, path)
+        elif suffix == '.go':
+            parsed = _parse_go(rel, path)
+        elif suffix == '.rs':
+            parsed = _parse_rust(rel, path)
+        if parsed:
+            modules.append(parsed)
+            if parsed['entrypoint']:
+                entrypoints.append(rel)
     manifests = _manifest_summary(root)
     if 'pyproject.toml' in manifests:
         for script_name, target in manifests['pyproject.toml'].get('scripts', {}).items():
             entrypoints.append(f'{script_name} -> {target}')
     edges = _internal_edges(modules)
+    analysis = _structural_analysis(modules, edges)
     summary = graphify_summary(root)
     return {
         'schema': 'aiwh-map/1',
@@ -179,32 +416,45 @@ def map_project(project):
         'truncated': truncated,
         'entrypoints': sorted(dict.fromkeys(entrypoints)),
         'manifests': manifests,
+        'languages': analysis['languages'],
         'modules': modules,
         'edges': edges,
+        'communities': analysis['communities'],
+        'top_hubs': analysis['top_hubs'],
+        'orphan_modules': analysis['orphan_modules'],
         **({'graphify': summary} if summary else {}),
     }
 
 
 def project_map_markdown(mapping):
     """Render a compact Markdown summary of the project map."""
+    lang_summary = ', '.join(f'{k}: {v}' for k, v in (mapping.get('languages') or {}).items()) or 'none'
     lines = [
         f'# Project Map — {Path(mapping["project"]).name}',
         '',
         f'Generated: {mapping["generated_at"]}',
         f'Files scanned: {mapping["files_scanned"]}' + (' (truncated)' if mapping['truncated'] else ''),
-        f'Python modules: {len(mapping["modules"])} | Internal edges: {len(mapping["edges"])}',
+        f'Modules: {len(mapping["modules"])} ({lang_summary}) | Internal edges: {len(mapping["edges"])} | '
+        f'Communities: {len(mapping.get("communities", []))}',
         '',
         '## Entrypoints',
         '',
     ]
     lines += [f'- `{ep}`' for ep in mapping['entrypoints']] or ['- None detected.']
+    hubs = mapping.get('top_hubs') or []
+    if hubs:
+        lines += ['', '## Architecture Hubs & Communities', '']
+        lines += [
+            f'- `{h["path"]}` (degree {h["degree"]}: in {h["in_degree"]}, out {h["out_degree"]}, {h["community"]})'
+            for h in hubs
+        ]
     lines += ['', '## Modules', '']
     for mod in mapping['modules'][:80]:
         symbols = mod['classes'] + mod['functions']
         preview = ', '.join(symbols[:6]) + ('...' if len(symbols) > 6 else '')
         lines.append(f'- `{mod["path"]}` ({mod["lines"]}L)' + (f': {preview}' if preview else ''))
     if not mapping['modules']:
-        lines.append('- No Python AST modules parsed.')
+        lines.append('- No supported source modules parsed.')
     if mapping['edges']:
         lines += ['', '## Internal dependencies', '']
         lines += [f'- `{e["from"]}` -> `{e["to"]}` (`{e["import"]}`)' for e in mapping['edges'][:50]]
@@ -233,12 +483,19 @@ def project_map_to_graph(mapping):
     def node_id(path):
         return re.sub(r'[^a-z0-9]+', '_', Path(path).with_suffix('').as_posix().lower()).strip('_')
 
+    community_of = {}
+    for comp in mapping.get('communities') or []:
+        for path in comp.get('modules') or []:
+            community_of[path] = comp['id']
     nodes, links, known = [], [], {}
     for mod in mapping['modules']:
         nid = node_id(mod['path'])
         known[mod['path']] = nid
-        nodes.append({'id': nid, 'label': Path(mod['path']).name, 'file_type': 'code',
-                      'source_file': mod['path'], 'source_location': None})
+        node = {'id': nid, 'label': Path(mod['path']).name, 'file_type': 'code',
+                'source_file': mod['path'], 'source_location': None}
+        if mod['path'] in community_of:
+            node['community'] = community_of[mod['path']]
+        nodes.append(node)
         for symbol in mod.get('classes', []) + mod.get('functions', []):
             sid = f'{nid}_{re.sub(r"[^a-z0-9]+", "_", symbol.lower()).strip("_")}'
             nodes.append({'id': sid, 'label': symbol, 'file_type': 'code',

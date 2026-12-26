@@ -192,7 +192,8 @@ class IntelligenceTests(unittest.TestCase):
         caps = semantic_capabilities()
         self.assertEqual(caps['hybrid_ready'], caps['sqlite_vec'] and caps['fastembed'])
         if caps['fts5']:
-            with sqlite3.connect(':memory:') as connection:
+            import contextlib
+            with contextlib.closing(sqlite3.connect(':memory:')) as connection:
                 connection.execute('CREATE VIRTUAL TABLE probe USING fts5(body)')
 
     def test_semantic_fts5_fallback_without_optional_extras(self):

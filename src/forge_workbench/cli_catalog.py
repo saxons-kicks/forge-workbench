@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import sqlite3
 import sys
 from collections import Counter
 
@@ -76,7 +77,7 @@ def run_curate(args, home, *, load_github, refresh_report):
             try:
                 from .semantic import refresh_existing_index
                 refresh_existing_index(home, sources=('references',))
-            except (OSError, ValueError):
+            except (OSError, ValueError, sqlite3.Error):
                 pass
         return 1 if failures else 0
     incoming = []
@@ -136,7 +137,7 @@ def run_references(args, home, *, refresh_report):
             try:
                 from .semantic import refresh_existing_index
                 refresh_existing_index(home, sources=('references',))
-            except (OSError, ValueError):
+            except (OSError, ValueError, sqlite3.Error):
                 pass
         print(json.dumps(result, indent=2, ensure_ascii=False))
         return 0
@@ -258,6 +259,12 @@ def run_skills(args):
         print(json.dumps({'written': str(args.write) if args.write else None, 'provider': cfg['providers'][0],
                           'tests': len(cfg['tests']), 'skills_with_evals': meta['aiwh_skills_with_evals'],
                           'skills_skipped': len(meta['aiwh_skills_skipped'])}, indent=2, ensure_ascii=False))
+        return 0
+    if args.skills_action == 'score':
+        from .skill_evals import score_markdown, score_skills
+        report = score_skills(args.skill_names)
+        print(json.dumps(report, indent=2, ensure_ascii=False) if args.json else score_markdown(report),
+              end='\n' if args.json else '')
         return 0
     if args.skills_action == 'import':
         from .skilltools import import_skills

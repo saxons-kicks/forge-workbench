@@ -22,7 +22,7 @@ from pathlib import Path
 
 from .workbench import _continuity_state, continuation_markdown, inspect_project, state_gaps
 
-FORMATS = ('json', 'toon', 'markdown', 'claude-memory', 'wiki', 'slides')
+FORMATS = ('json', 'toon', 'markdown', 'claude-memory', 'memory', 'wiki', 'slides')
 
 
 def _slug(text):
@@ -169,6 +169,76 @@ def export_handoff(project, fmt, output=None):
                   '**How to apply:** verify against the repository before acting; it may be stale.\n')
         files = {f'{slug}.md': memory,
                  'MEMORY.md': f'- [{name} continuity]({slug}.md) — exported Forge Workbench handoff\n'}
+    elif fmt == 'memory':
+        # Portable cross-agent Markdown memory pack (inspired by EverMind-AI/EverOS):
+        # readable by Codex, Claude Code, Antigravity, Hermes and OpenClaude with zero path leaks.
+        rev = data.get('head_commit') or 'unknown'
+        front = ('---\n'
+                 'schema: aiwh-memory/1\n'
+                 f'project: {name}\n'
+                 f'branch: {data["branch"]}\n'
+                 f'revision: {rev}\n'
+                 f'generated_at: {data["generated_at"]}\n'
+                 'agents: [codex, claude, antigravity, hermes, openclaude]\n'
+                 '---\n\n')
+        open_tasks = [t for t in state['tasks'] if t.get('status') not in ('completed', 'cancelled')]
+        decisions = state.get('decisions', [])
+        hypotheses = state.get('hypotheses', [])
+        rejections = state.get('rejections', [])
+        gaps = state_gaps(data, state)
+        files = {
+            'MEMORY_INDEX.md': front + '\n'.join([
+                f'# {name} — Shared Agent Memory',
+                '',
+                f'- Profiles: {", ".join(data["profiles"])}',
+                f'- Open tasks: {len(open_tasks)} (see [tasks.md](tasks.md))',
+                f'- Recorded decisions: {len(decisions)} (see [decisions.md](decisions.md))',
+                f'- Hypotheses: {len(hypotheses)} (see [hypotheses.md](hypotheses.md))',
+                f'- Rejected findings: {len(rejections)} (see [rejections.md](rejections.md))',
+                f'- Known gaps: {len(gaps)} (see [gaps.md](gaps.md))',
+                '',
+                'Verify every memory entry against the current working tree and Git revision before acting.',
+                '',
+            ]),
+            'tasks.md': front + '\n'.join(
+                [f'# {name} — Active Tasks', '']
+                + ([
+                    f'- `{t["id"]}` [{t["status"]}] {t["title"]}'
+                    + (f' (owner: {t["claimed_by"]})' if t.get('claimed_by') else '')
+                    + (f' — blocked by: {", ".join(t["blockers"])}' if t.get('blockers') else '')
+                    + (f' — depends on: {", ".join(t["depends_on"])}' if t.get('depends_on') else '')
+                    for t in open_tasks
+                ] or ['- No open tasks recorded.'])
+            ) + '\n',
+            'decisions.md': front + '\n'.join(
+                [f'# {name} — Decisions', '']
+                + ([
+                    f'- `{d["id"]}` '
+                    + ('[RETRACTED] ' if d.get('retracted') else '')
+                    + f'{d["text"]} — {d["rationale"]}'
+                    + (f' (retracted: {d["retraction_reason"]})' if d.get('retracted') else '')
+                    + (f' [confidence: {d["confidence"]}]' if d.get('confidence') else '')
+                    for d in decisions
+                ] or ['- No approved decisions recorded.'])
+            ) + '\n',
+            'hypotheses.md': front + '\n'.join(
+                [f'# {name} — Investigation Hypotheses', '']
+                + ([
+                    f'- `{h["id"]}` [{h.get("status", "open")}] {h.get("text", "")}'
+                    + (f' — evidence: {h["evidence"]}' if h.get('evidence') else '')
+                    for h in hypotheses
+                ] or ['- No hypotheses recorded.'])
+            ) + '\n',
+            'rejections.md': front + '\n'.join(
+                [f'# {name} — Rejected Findings', '']
+                + ([f'- `{r["id"]}` {r["text"]} — {r["rationale"]}' for r in rejections]
+                   or ['- No rejected findings recorded.'])
+            ) + '\n',
+            'gaps.md': front + '\n'.join(
+                [f'# {name} — Known Gaps', '']
+                + ([f'- {g}' for g in gaps] or ['- No scan gaps detected.'])
+            ) + '\n',
+        }
     elif fmt == 'slides':
         files = {'slides.html': _slides_html(name, data, state)}
     else:

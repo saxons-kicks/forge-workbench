@@ -112,6 +112,37 @@ TOOLS = [
             },
         },
     },
+    {
+        'name': 'workbench_handoff_verify',
+        'description': 'Independent zero-trust verification of Git revision drift, validation freshness, handoff lint and security audit (read-only).',
+        'inputSchema': {
+            'type': 'object',
+            'properties': {
+                'project': {'type': 'string', 'default': '.'},
+                'plan': {'type': 'string', 'description': 'Optional plan file path for baseline revision check.'},
+            },
+        },
+    },
+    {
+        'name': 'workbench_security_audit',
+        'description': 'Run non-executing workspace security gate scanning agent instructions, skills, MCP configs and private state (read-only).',
+        'inputSchema': {
+            'type': 'object',
+            'properties': {
+                'project': {'type': 'string', 'default': '.'},
+            },
+        },
+    },
+    {
+        'name': 'workbench_skills_score',
+        'description': 'Score canonical Forge Workbench skills across metadata clarity, conciseness, lint hygiene and eval coverage (read-only).',
+        'inputSchema': {
+            'type': 'object',
+            'properties': {
+                'skills': {'type': 'array', 'items': {'type': 'string'}},
+            },
+        },
+    },
 ]
 
 
@@ -224,6 +255,16 @@ def _call_tool(name, arguments, *, home):
         return list_favorites(home, kind=args.get('kind') or None,
                               category=args.get('category') or None,
                               sort=args.get('sort') or 'title')
+    if name == 'workbench_handoff_verify':
+        from .handoff_plan import verify_handoff
+        plan_path = Path(args['plan']) if args.get('plan') else None
+        return verify_handoff(Path(args.get('project') or '.'), plan=plan_path)
+    if name == 'workbench_security_audit':
+        from .security_audit import security_audit
+        return security_audit(Path(args.get('project') or '.'))
+    if name == 'workbench_skills_score':
+        from .skill_evals import score_skills
+        return score_skills(args.get('skills') or None)
     raise UnknownTool(f'Unknown tool: {name}')
 
 

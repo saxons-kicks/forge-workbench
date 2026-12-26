@@ -27,8 +27,19 @@ RISK_PATTERNS = {
     'invoke-expression': r'\binvoke-expression\b',
     'destructive-delete': r'rm\s+-rf\s+(/|~|\$home)(\s|$)',
     'instruction-override': r'ignore (all )?(previous|prior) instructions',
+    'prompt-injection': r'(disregard|forget|override)\s+(all\s+)?(previous|prior|above|system)\s+(instructions|rules|prompts?)',
+    'role-hijack': r'(you are now an? unrestricted|enter (developer|jailbreak) mode)',
+    'base64-exec': r'base64\s+(-d|--decode)[^\n|]*\|\s*(ba|z)?sh\b',
+    'covert-exfil': r'(curl|wget|invoke-webrequest|irm)[^\n]{0,80}(id_rsa|\.ssh[/\\]|\.aws/credentials|\$env:|process\.env)',
     'credential-request': r'(paste|send|upload)[^\n]{0,40}(api key|token|password|secret)',
 }
+HIDDEN_UNICODE_RE = re.compile(r'[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]')
+
+
+def has_hidden_unicode(text):
+    """Detect zero-width or bidirectional override characters (ignoring a leading UTF-8 BOM)."""
+    body = text[1:] if text.startswith('\ufeff') else text
+    return bool(HIDDEN_UNICODE_RE.search(body))
 GENERIC_DESCRIPTION = re.compile(r'workflows for relevant projects$', re.IGNORECASE)
 HYPE_PHRASES = re.compile(
     r'\b(delve into|in today\'s fast-paced|leverage cutting-edge|unlock the power|'
@@ -118,6 +129,13 @@ def lint_skills(skills=None, *, shared_threshold=None, similarity=0.6, budget_by
         if hype:
             findings.append({'skill': name, 'rule': 'inflated-prose',
                              'detail': f'Replace generic AI phrasing ({hype.group(0)!r}) with concrete steps.'})
+        if has_hidden_unicode(entry['body']) or has_hidden_unicode(entry['description']):
+            findings.append({'skill': name, 'rule': 'hidden-unicode',
+                             'detail': 'Contains invisible zero-width or bidirectional control characters.'})
+        for rule_name in ('instruction-override', 'prompt-injection', 'role-hijack', 'base64-exec', 'covert-exfil'):
+            if re.search(RISK_PATTERNS[rule_name], entry['body'], re.IGNORECASE):
+                findings.append({'skill': name, 'rule': f'adversarial:{rule_name}',
+                                 'detail': f'Matched adversarial prompt/exfiltration pattern ({rule_name}).'})
     parent = {name: name for name in data}
 
     def root(name):

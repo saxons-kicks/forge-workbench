@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 from .secret_scan import scan_text
-from .skilltools import RISK_PATTERNS
+from .skilltools import RISK_PATTERNS, has_hidden_unicode
 
 MAX_AUDIT_FILES = 200
 MAX_AUDIT_BYTES = 512 * 1024
@@ -78,6 +78,8 @@ def security_audit(project):
             add('secret-exposure', rel,
                 f'Potential credential or token literal detected ({kinds}) on line(s) {lines}.')
         if not rel.startswith(tuple(f'{d}/' for d in STATE_DIRS)):
+            if has_hidden_unicode(text):
+                add('hidden-unicode', rel, 'File contains invisible zero-width or bidirectional control characters.')
             for rule, raw_pat in RISK_PATTERNS.items():
                 if re.search(raw_pat, text, re.IGNORECASE):
                     add(f'risky-pattern:{rule}', rel, f'Matched {rule} pattern.')
